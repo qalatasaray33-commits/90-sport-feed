@@ -67,4 +67,5 @@ def pick_team(title):
     return "Genel"
 
 
-def is_football_relevant(title, link, team
+def is_football_relevant(title, link, team):
+    

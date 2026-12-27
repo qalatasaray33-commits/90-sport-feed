@@ -7,55 +7,49 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import quote_plus
 
-QUERIES = [
-    ("Global Transfer", "football transfer news OR confirmed signing", "en-US", "US", "US:en"),
-    ("Global Football", "Champions League OR Premier League OR La Liga", "en-US", "US", "US:en"),
-    ("TR Futbol", "Süper Lig transfer OR Galatasaray OR Fenerbahçe OR Beşiktaş", "tr", "TR", "TR:tr"),
+TR_QUERIES = [
+    ("TR Transfer", "futbol transfer haberleri OR bonservis OR kiralık"),
+    ("Süper Lig", "Süper Lig OR Galatasaray OR Fenerbahçe OR Beşiktaş OR Trabzonspor"),
+    ("Avrupa Futbolu", "Şampiyonlar Ligi OR Avrupa Ligi OR milli takım futbol"),
 ]
 
 FEEDS = [
-    ("BBC Sport", "https://feeds.bbci.co.uk/sport/football/rss.xml"),
-    ("Sky Sports", "https://www.skysports.com/rss/11095"),
-    ("Guardian", "https://www.theguardian.com/football/rss"),
-    ("ESPN", "https://www.espn.com/espn/rss/soccer/news"),
-    ("UEFA", "https://www.uefa.com/rssfeed/uefachampionsleague/rss.xml"),
-] + [
     (
         src,
-        f"https://news.google.com/rss/search?q={quote_plus(q)}&hl={hl}&gl={gl}&ceid={ceid}",
+        f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=tr&gl=TR&ceid=TR:tr",
     )
-    for src, q, hl, gl, ceid in QUERIES
+    for src, q in TR_QUERIES
 ]
 
 TEAMS = [
     "Galatasaray", "Fenerbahçe", "Beşiktaş", "Trabzonspor",
-    "Arsenal", "Liverpool", "Manchester City", "Manchester United",
-    "Chelsea", "Tottenham", "Real Madrid", "Barcelona",
-    "Atletico Madrid", "Bayern Munich", "Dortmund", "PSG",
-    "Inter", "AC Milan", "Juventus", "Napoli",
+    "Başakşehir", "Samsunspor", "Göztepe", "Eyüpspor",
+    "Konyaspor", "Alanyaspor", "Rizespor", "Gaziantep",
+    "Kayserispor", "Adana Demirspor", "Bodrum", "Antalyaspor",
+    "Sivasspor", "Kasımpaşa", "Hatayspor",
 ]
 
 TRANSFER_WORDS = [
-    "transfer", "imza", "bonservis", "kiralık", "teklif", "anlaştı", "sözleşme",
-    "signing", "signed", "loan", "bid", "deal", "fee", "contract", "medical", "fabricio",
+    "transfer", "imza", "bonservis", "kiralık", "teklif",
+    "görüşme", "anlaştı", "ayrıldı", "sözleşme", "resmi", "kadrosuna",
 ]
 
 FOOTBALL_WORDS = TRANSFER_WORDS + [
-    "futbol", "süper lig", "şampiyonlar ligi", "derbi", "gol", "maç", "tff", "uefa",
-    "football", "soccer", "premier league", "la liga", "serie a", "bundesliga",
-    "champions league", "europa league", "goal", "match", "manager", "coach",
+    "futbol", "süper lig", "1. lig", "şampiyonlar ligi", "avrupa ligi",
+    "konferans ligi", "derbi", "teknik direktör", "gol", "maç", "ilk 11",
+    "puan durumu", "hakem", "tff", "fifa", "uefa", "milli takım",
 ]
 
 BAD_WORDS = [
-    "satranç", "koşu", "maraton", "atletizm", "yıldırım", "basketbol", "voleybol",
-    "hentbol", "tenis", "güreş", "boks", "yüzme", "ralli", "formula", "ufc", "nba",
-    "chess", "marathon", "tennis", "basketball", "golf", "cricket", "rugby", "f1",
+    "satranç", "koşu", "maraton", "atletizm", "yıldırım", "basketbol",
+    "voleybol", "hentbol", "tenis", "güreş", "boks", "yüzme", "ralli",
+    "formula", "ufc", "nba", "euroleague",
 ]
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
     "Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
-    "Accept-Language": "en-US,en;q=0.9,tr;q=0.8",
+    "Accept-Language": "tr-TR,tr;q=0.9",
 }
 
 OUT = Path(__file__).resolve().parent.parent / "data.json"
@@ -89,7 +83,7 @@ def is_football_relevant(title, link, team):
     text = f"{title} {link}".lower()
     if any(w in text for w in BAD_WORDS):
         return False
-    if team != "Genel" or "/football" in link.lower() or "/soccer" in link.lower() or "/futbol" in link.lower():
+    if team != "Genel" or "/futbol" in link.lower():
         return True
     return any(w in text for w in FOOTBALL_WORDS)
 
@@ -122,11 +116,11 @@ def fetch_one(source, url, cutoff):
                 "id": abs(hash(f"{source}:{link}:{i}")) % 900000000 + 100000000,
                 "type": "transfer" if is_tr else "news",
                 "player": title[:140],
-                "from": "Transfer / RSS" if is_tr else "Press / RSS",
+                "from": "Transfer / RSS" if is_tr else "Basın / RSS",
                 "to": team,
                 "team": team,
-                "tier": "official" if source in ("UEFA", "BBC Sport") else "rumor",
-                "fee": "Transfer news" if is_tr else "Club news",
+                "tier": "rumor",
+                "fee": "Transfer haberi" if is_tr else "Kulüp haberi",
                 "source": source,
                 "time": t_str,
                 "url": link,

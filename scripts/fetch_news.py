@@ -94,8 +94,4 @@ def _try_google_gtx(text):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     raw = urllib.request.urlopen(req, timeout=8).read().decode("utf-8", errors="ignore")
     data = json.loads(raw)
-    return "".join(part[0] for part in data[0] if part and part[0]).strip()
-
-
-def translate_tr(text):
-    text = (text or "").
+    return "".join(part

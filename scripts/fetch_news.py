@@ -87,11 +87,21 @@ def _try_mymemory(text):
 
 
 def _try_google_gtx(text):
-    url = (
-        "https://translate.googleapis.com/translate_a/single"
-        f"?client=gtx&sl=en&tl=tr&dt=t&q={quote_plus(text[:280])}"
-    )
+    url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=tr&dt=t&q={quote_plus(text[:280])}"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     raw = urllib.request.urlopen(req, timeout=8).read().decode("utf-8", errors="ignore")
     data = json.loads(raw)
-    return "".join(part
+    return "".join(part[0] for part in data[0] if part and part[0]).strip()
+
+
+def translate_tr(text):
+    text = (text or "").strip()
+    if not text:
+        return ""
+    if text in TR_CACHE:
+        return TR_CACHE[text]
+
+    for name, fn in (("mymemory", _try_mymemory), ("gtx", _try_google_gtx)):
+        try:
+            translated = fn(text)
+            if translated and translated.lower() != text.lower

@@ -27,4 +27,4 @@ def fetch_feed(source, url, cutoff):
     items = []
     try:
         with urllib.request.urlopen(req, timeout=15) as r: root = ET.fromstring(r.read())
-        for i, e in enumerate(root.findall(".//item"))
+        for i, e in enumerate(root.findall(".//item")):

@@ -1,0 +1,15 @@
+{
+  "players": [
+    {
+      "name": "Kenan Yıldız",
+      "shortName": "K. Yıldız",
+      "aliases": ["kenan yildiz", "kenan yıldız"],
+      "club": "Juventus",
+      "number": 10,
+      "nationality": "Türkiye",
+      "primaryPos": "Sol Kanat",
+      "altPos": ["Ofansif Orta Saha"],
+      "radar": { "huc": 82, "tek": 85, "fiz": 74, "sav": 38, "pas": 79 }
+    }
+  ]
+}

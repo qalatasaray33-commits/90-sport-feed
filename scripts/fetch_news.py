@@ -5,41 +5,59 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from urllib.parse import quote_plus
+
+QUERIES = [
+    ("Global Transfer", "football transfer news OR confirmed signing", "en-US", "US", "US:en"),
+    ("Global Football", "Champions League OR Premier League OR La Liga", "en-US", "US", "US:en"),
+    ("TR Futbol", "Süper Lig transfer OR Galatasaray OR Fenerbahçe OR Beşiktaş", "tr", "TR", "TR:tr"),
+]
 
 FEEDS = [
-    ("TRT Spor", "https://www.trtspor.com.tr/rss/anasayfa.xml"),
-    ("TRT Spor", "https://www.trtspor.com.tr/rss/futbol.xml"),
-    ("NTV Spor", "https://www.ntvspor.net/rss"),
-    ("NTV Spor", "https://www.ntvspor.net/rss/spor"),
-    ("beIN SPORTS", "https://tr.beinsports.com/rss"),
-    ("AA Spor", "https://www.aa.com.tr/tr/rss/default?cat=spor"),
+    ("BBC Sport", "https://feeds.bbci.co.uk/sport/football/rss.xml"),
+    ("Sky Sports", "https://www.skysports.com/rss/11095"),
+    ("Guardian", "https://www.theguardian.com/football/rss"),
+    ("ESPN", "https://www.espn.com/espn/rss/soccer/news"),
+    ("UEFA", "https://www.uefa.com/rssfeed/uefachampionsleague/rss.xml"),
+] + [
+    (
+        src,
+        f"https://news.google.com/rss/search?q={quote_plus(q)}&hl={hl}&gl={gl}&ceid={ceid}",
+    )
+    for src, q, hl, gl, ceid in QUERIES
 ]
+
 TEAMS = [
     "Galatasaray", "Fenerbahçe", "Beşiktaş", "Trabzonspor",
-    "Başakşehir", "Samsunspor", "Göztepe", "Eyüpspor",
-    "Konyaspor", "Alanyaspor", "Rizespor", "Gaziantep",
-    "Kayserispor", "Adana Demirspor", "Bodrum", "Antalyaspor",
-    "Sivasspor", "Kasımpaşa", "Hatayspor",
+    "Arsenal", "Liverpool", "Manchester City", "Manchester United",
+    "Chelsea", "Tottenham", "Real Madrid", "Barcelona",
+    "Atletico Madrid", "Bayern Munich", "Dortmund", "PSG",
+    "Inter", "AC Milan", "Juventus", "Napoli",
 ]
+
 TRANSFER_WORDS = [
-    "transfer", "imza", "bonservis", "kiralık", "teklif",
-    "görüşme", "anlaştı", "ayrıldı", "sözleşme", "resmi", "kadrosuna",
+    "transfer", "imza", "bonservis", "kiralık", "teklif", "anlaştı", "sözleşme",
+    "signing", "signed", "loan", "bid", "deal", "fee", "contract", "medical", "fabricio",
 ]
+
 FOOTBALL_WORDS = TRANSFER_WORDS + [
-    "futbol", "süper lig", "1. lig", "şampiyonlar ligi", "avrupa ligi",
-    "konferans ligi", "derbi", "teknik direktör", "gol", "maç", "ilk 11",
-    "puan durumu", "hakem", "tff", "fifa", "uefa", "milli takım",
+    "futbol", "süper lig", "şampiyonlar ligi", "derbi", "gol", "maç", "tff", "uefa",
+    "football", "soccer", "premier league", "la liga", "serie a", "bundesliga",
+    "champions league", "europa league", "goal", "match", "manager", "coach",
 ]
-EXCLUDE_WORDS = [
-    "satranç", "koşu", "basketbol", "voleybol", "hentbol",
-    "tenis", "güreş", "boks", "yüzme", "ralli", "formula",
+
+BAD_WORDS = [
+    "satranç", "koşu", "maraton", "atletizm", "yıldırım", "basketbol", "voleybol",
+    "hentbol", "tenis", "güreş", "boks", "yüzme", "ralli", "formula", "ufc", "nba",
+    "chess", "marathon", "tennis", "basketball", "golf", "cricket", "rugby", "f1",
 ]
+
 HEADERS = {
-    "User-Agent": "Mozilla/5.0",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
     "Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
-    "Accept-Language": "tr-TR,tr;q=0.9",
-    "Referer": "https://www.google.com/",
+    "Accept-Language": "en-US,en;q=0.9,tr;q=0.8",
 }
+
 OUT = Path(__file__).resolve().parent.parent / "data.json"
 
 
@@ -69,9 +87,9 @@ def pick_team(title):
 
 def is_football_relevant(title, link, team):
     text = f"{title} {link}".lower()
-    if any(w in text for w in EXCLUDE_WORDS) and team == "Genel":
+    if any(w in text for w in BAD_WORDS):
         return False
-    if team != "Genel" or "/futbol" in link.lower() or "transfer" in text:
+    if team != "Genel" or "/football" in link.lower() or "/soccer" in link.lower() or "/futbol" in link.lower():
         return True
     return any(w in text for w in FOOTBALL_WORDS)
 
@@ -89,10 +107,9 @@ def fetch_one(source, url, cutoff):
         entries = root.findall(".//item") or root.findall(f".//{ns}entry")
         for i, el in enumerate(entries):
             title = clean(el.findtext("title") or el.findtext(f"{ns}title"))
-            link_el = el.find(f"{ns}link")
-            link = (el.findtext("link") or (link_el.attrib.get("href", "") if link_el is not None else "")).strip()
-            raw_dt = el.findtext("pubDate") or el.findtext(f"{ns}updated") or ""
-            dt = parse_dt(raw_dt)
+            le = el.find(f"{ns}link")
+            link = (el.findtext("link") or (le.attrib.get("href", "") if le is not None else "")).strip()
+            dt = parse_dt(el.findtext("pubDate") or el.findtext(f"{ns}updated") or "")
             if not title or not link or (dt and dt < cutoff):
                 continue
             team = pick_team(title)
@@ -105,11 +122,11 @@ def fetch_one(source, url, cutoff):
                 "id": abs(hash(f"{source}:{link}:{i}")) % 900000000 + 100000000,
                 "type": "transfer" if is_tr else "news",
                 "player": title[:140],
-                "from": "Transfer / RSS" if is_tr else "Basın / RSS",
+                "from": "Transfer / RSS" if is_tr else "Press / RSS",
                 "to": team,
                 "team": team,
-                "tier": "official" if source == "TRT Spor" else "rumor",
-                "fee": "Transfer haberi" if is_tr else "Kulüp haberi",
+                "tier": "official" if source in ("UEFA", "BBC Sport") else "rumor",
+                "fee": "Transfer news" if is_tr else "Club news",
                 "source": source,
                 "time": t_str,
                 "url": link,
@@ -133,7 +150,7 @@ def main():
     if not items:
         print("[WARN] Kayit yok, mevcut data.json korundu")
         return
-    payload = {"updatedAt": now.isoformat(), "items": items[:120]}
+    payload = {"updatedAt": now.isoformat(), "items": items[:150]}
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"[DONE] {len(payload['items'])} kayit")
 

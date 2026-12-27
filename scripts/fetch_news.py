@@ -104,4 +104,4 @@ def translate_tr(text):
     for name, fn in (("mymemory", _try_mymemory), ("gtx", _try_google_gtx)):
         try:
             translated = fn(text)
-            if translated and translated.lower() != text.lower
+            if translated and translated.lower() != text.lower():

@@ -1,33 +1,33 @@
 name: Update Feed
-
 on:
   schedule:
     - cron: "0 */2 * * *"
   push:
     branches: [ "main" ]
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - name: Kodu cek
         uses: actions/checkout@v4
-
       - name: Python kur
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-
       - name: Haberleri cek
-        run: python scripts/fetch_news.py
-
+        run: python -u scripts/fetch_news.py
       - name: data.json guncelle
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data.json
-          git diff --cached --quiet || (git commit -m "chore: update feed" && git push)
+          git status --short
+          git add -f data.json
+          if git diff --staged --quiet; then
+            echo "data.json degismedi"
+          else
+            git commit -m "chore: update data.json"
+            git push
+          fi

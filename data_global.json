@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T20:28:54.733436+00:00",
+  "updatedAt": "2026-12-27T22:31:08.137824+00:00",
   "items": [
     {
-      "id": 262129014,
+      "id": 143030480,
       "type": "transfer",
       "player": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior - ESPN Global",
-      "player_tr": "Transfer söylentileri, haberler: Arsenal, Real Madrid'in oyuncusu Vinícius Júnior'u kiralamayı düşünüyor - ESPN Global",
+      "player_tr": "Transfer söylentileri, haberler: Arsenal, Real Madrid'in oyuncusu Vinícius Júnior'u kiralık olarak kadrosuna katmayı düşünüyor - ESPN Global",
       "from": "Transfer / RSS",
       "to": "Arsenal",
       "team": "Arsenal",
@@ -16,66 +16,38 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN0Radmx5bjFaZThrc0R5MFdRU1ZzYTd2RXAyY1pPdHo5Qnp3VUJsc3BIV014anhKbU90TV9NMXJOYWZZQ1E3aVd6SkJxN0tDNGQ4WDhOVU5YMnI3LWh4SFFtc1pCRjJUQkt5VlFPcDBzYW1fUnoxMW1adkJhTk9QNk50NXpkMDFWMURFczlwQzVQMHJodW5leDd1RWhlYVZHNEZIR1RhNHp3UQ?oc=5"
     },
     {
-      "id": 405007212,
+      "id": 341458088,
       "type": "transfer",
-      "player": "French giants ready to battle to sign ‘really special’ Liverpool talent in January deal - SPORTbible",
-      "player_tr": "Fransız devleri, Ocak ayında \"gerçekten özel\" bir Liverpool yeteneğini kadrosuna katmak için mücadeleye hazır - SPORTbible",
-      "from": "Transfer / RSS",
-      "to": "Liverpool",
-      "team": "Liverpool",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Global Transfer",
-      "time": "27.12 20:24",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR3ZkRlNBX29iZy1UcHBjMmJmZ01yeXNhd0g5b09aUWhDRmFWa2xfQlRIam0zNE1CSEJyRU9BR3EzZnZtcGFVcVhQUW9kNVJSQTBza2U3Mk82UlV5NDF6M3VnSmw1bDNzSFRnSjdmNmlQWGp4b19hOGZsMVdGSXhxS1p3V3M5VXUtcE93YjRjVXl1T0tSazB6RDVqV0hhdXg1REJ6SW1PWjFuUkRNQncxQ0J4Y2xPNWFOekNnWjZTdmNhb0tIRjZ5YTZoVWo?oc=5"
-    },
-    {
-      "id": 564741573,
-      "type": "transfer",
-      "player": "Chelsea receive transfer proposal for Xabi Alonso's €40m 'fighter' - FootballTransfers.com",
-      "player_tr": "Chelsea'ye Xabi Alonso'nun 40 milyon avroluk \"savaşçısı\" için transfer teklifi geldi - FootballTransfers.com",
+      "player": "‘It’s clear’: Aston Villa confirm Alejandro Garnacho transfer decision amid uncertain Chelsea future - Yahoo Sports",
+      "player_tr": "\"Belli oldu\": Aston Villa, Chelsea'deki geleceği belirsiz olan Alejandro Garnacho'nun transferiyle ilgili kararını açıkladı - Yahoo Sports",
       "from": "Transfer / RSS",
       "to": "Chelsea",
       "team": "Chelsea",
       "tier": "rumor",
       "fee": "Transfer haberi",
       "source": "Global Transfer",
-      "time": "27.12 17:30",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOXhBZVR6QVdWS1dtaVgzUzZlYXZzNlFlR19VWXh3OHZNd1dBNHNnQUhfRmE4SkVTLUZibEFCcTBiRlRCRVF3a19OUHBkNGJ2MGtldFVQLW1USGpicktYSmtwSjFEaVJpZnU0SmI2TW5VTDloQnFrRm5qbmpNNlFEWlNaTFZKUFVNMHBuU05rS0JDTk51Vng4Q3FfN1ZGdWIzLUFxcW90N053ckg2c192S0ExR0dqdFVxZVVaTXRmRlo4X0hCSTBwODN3ajctWlZLT2ZRVWw4Skg4dw?oc=5"
+      "time": "26.12 19:01",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdkpSYURjOTNYejRJX1dhZWlyZ3BkZWpDb09HZG5LRXM3UHdmTmpYTUFpUjBsek1DQVRJR1BQZFZHaVRnTjB0UjVGdkJGeW1tZVBzdTRXVlh2Zk9sQUJBVW5jYmNLN3RlbWl2Umxyc1AtVHpNT1hnWGFtZ3d2M3Y1Nlg2Uy1PUnh6bmlNOA?oc=5"
     },
     {
-      "id": 284278598,
+      "id": 356324447,
       "type": "transfer",
-      "player": "Arsenal transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-      "player_tr": "Arsenal transfer haberleri, söylentiler ve dedikodular: Anlaşmalar, imzalar, kiralık oyuncular ve sözleşmelerle ilgili canlı güncellemeler v",
+      "player": "Chelsea receive transfer proposal for Xabi Alonso's €40m 'fighter' - www.footballtransfers.com",
+      "player_tr": "Chelsea, Xabi Alonso'nun 40 milyon avroluk \"savaşçısı\" için transfer teklifi aldı - www.footballtransfers.com",
       "from": "Transfer / RSS",
-      "to": "Arsenal",
-      "team": "Arsenal",
+      "to": "Chelsea",
+      "team": "Chelsea",
       "tier": "rumor",
       "fee": "Transfer haberi",
       "source": "Global Transfer",
-      "time": "25.12 23:32",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZE55eDRGUF9sdGtWcnF0MkNGU19ZYkpkQWN1U0dHakxncEpSQlpOTkFHMjYzQmk2MVdLZkZLeWtNRU4wb1ltX0w5bW4xdS11eVIwaVpvTzlUTUFSdUJPdDllYW1DaEdjbFJLaWozWUFoczg3Qm1Od2NMYUxOZnVrajBaWUljSm5PX2Zpb3d6VUNGRnRyX0pqQ0dqYWxJdGV1cmJtdGxJU1VleXRub2x1Rl9RY1QwTEZNXzlBUnR1TjFvaFltTHdtX3pHT3lTV3NNbHVDcnN5ZFNjY3lSMmdYLUplRDdONWE1Q2d4bA?oc=5"
+      "time": "27.12 17:50",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdElfdTVwMGlGZnVITU1RbmxWc01hVWVNWmo2YXBDbTktcGctRHNOVmlzZzB3aWV6WE96Q0VRM1VvTU9taVlXLTV1WkpZYWtxSERBQWtRR2Z2MUFqeGctcFVEdDNjalgxdXFNMUV6NE9GMXhKWW0wcnBNanhORVRWSU5INF9lTXNtWU5nMGlweHNteWo0NDFKaWxtbFlwa1ZKNV9YT2tyLTdpN1QyOHZZYm43REtVS1NsZEpOYnFhckE1YnpCclBwYXFONmJCa2lWc1RrcEozU0tjVkRzVDFRMU9R?oc=5"
     },
     {
-      "id": 388227917,
-      "type": "transfer",
-      "player": "Tottenham transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-      "player_tr": "Tottenham transfer haberleri, söylentileri ve dedikoduları: Anlaşmalar, imzalar, kiralık oyuncular ve sözleşmelerle ilgili canlı güncellemel",
-      "from": "Transfer / RSS",
-      "to": "Tottenham",
-      "team": "Tottenham",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Global Transfer",
-      "time": "26.12 21:19",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWVp3WUhtRmhYc2JBU3ZFTjB6bzlqWTYwcEE1T2tCeVIySGtjTzljdTNVQ3pjSkdqbXY2b1lsT0tNWEk5cW9NRmNfS1RRVy11cFJxT082dEFDdld3X1QxQmhENXJMMzAxOEIyQ3hsSzhtLWNhWXVqa1lWazZKYThqT2J6bHFuQVRhdTk0a1ByaFhOMEZUYjlPVmRHX1BYdDE0WUpGVXNXcTFyRmcwNGJpc0tZVFV0VVQ5OG1QR090bktnRUp1TzZZT3FST0hpX3k5eGVIYkFFbHFsVEtXcXc3b2ZOWVJ5ZzdRQW9QT0pCRQ?oc=5"
-    },
-    {
-      "id": 998938462,
+      "id": 203116849,
       "type": "transfer",
       "player": "Arsenal transfer news: Mikel Arteta agrees to 'decision' about loan deal as Gunners ponder January changes in attack - Sports Mole",
-      "player_tr": "Arsenal transfer haberleri: Mikel Arteta, Gunners hücum hattında Ocak ayında değişiklik yapmayı düşünürken kiralık anlaşma \"kararını\" kabul ",
+      "player_tr": "Arsenal transfer haberleri: Mikel Arteta, Gunners hücum hattında Ocak ayında değişiklikler yapmayı düşünürken kiralık anlaşmasıyla ilgili \"k",
       "from": "Transfer / RSS",
       "to": "Arsenal",
       "team": "Arsenal",
@@ -86,7 +58,7 @@
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQazFabldPZ1dMSGtybjRtVEU4R2syZ1VISlFOdnpTUGlYSGp2VElkQzVjc29Zb1J2ZmYwdFQwZjhRb3A2TlMyQ0NPNW1zQ0RERUx1U1VIV21ZazZXNllueDVrZmJqall0c1NOQzBVQ2dQbjBpM0pNQUt5NUY3bmQ4V2dZbUp1MUs2Q0NvNEdnbmxVVW1jWFFEV2pRWHk2VEZXVU16bjRtQkJpWENCWkV5QTVWbkRYWGU3ZkpiakE3T2t4eThIOUFLRVlNaERuM2p5MlF6YjFlRlVZVzg?oc=5"
     },
     {
-      "id": 191772701,
+      "id": 222817252,
       "type": "transfer",
       "player": "Man United's Patrick Dorgu transfer stance deals double blow to Juventus and Roma - Sports Mole",
       "player_tr": "Manchester United'ın Patrick Dorgu transferi konusundaki tutumu Juventus ve Roma'ya çifte darbe vurdu - Sports Mole",
@@ -100,7 +72,7 @@
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSVZLaEhtYmpkOHBRdTc1YlIxOWNOb2ZQMGxfV0JUUm5NQVhod3VGT2JBRDkyZzNxR0QtSVRLb1NVR25Ia0NEWGw5SV9sSVZsdjZ4Z2ktZ0RKY3Btc3BGTVpHSVROWDRzSW5NR21iUW5CLTdhUnFFUzhSdFk3Q19pYnlELUU0Y2pWZU1ValRzdktBclB2bGRoY2cwUXdFYzgzZURtMHoyMnN5OHNBd25fVldjOHpVQnYzV0o5S3UzRlBaTDR2cWdLbWtyM1I2NDJWa1lQWjEyTHVPWkkxbDdkWkNucGtoUVlvaVdwaWhkSQ?oc=5"
     },
     {
-      "id": 892036838,
+      "id": 288497020,
       "type": "transfer",
       "player": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White - ESPN",
       "player_tr": "Transfer söylentileri, haberler: Liverpool, Manchester United ve Barcelona, Arsenal'den Ben White'ı takip ediyor - ESPN",
@@ -114,10 +86,10 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd2xZbG01R1VMYWVjMnU0Z2Y4WDExdzhURWJOakV5MlVmY29VMHpTYUlUaEtYUGpjVVBabGtlR3FfRWQtMzJYQ2UwV3QyN054YTE4QXpSTTZqaS1ZT21iYzFsU242aHlBTEJXTk1HdVE0X3pXNTVrSlI1cFkzSmNqNXVOMkxFX2xISWxlel9BYV9tUEZkaEZVM081U19XckcxS0dubXhDaw?oc=5"
     },
     {
-      "id": 622621462,
+      "id": 701887036,
       "type": "transfer",
       "player": "Transfer news LIVE: Arsenal in £84m Nusa talks; Man Utd triple deal; Chelsea, Liverpool latest - London Evening Standard",
-      "player_tr": "Transfer haberleri CANLI: Arsenal'in Nusa için 84 milyon £'luk görüşmeleri; Man Utd'nin üçlü anlaşması; Chelsea, Liverpool'dan son haberler ",
+      "player_tr": "Transfer haberleri CANLI: Arsenal'in Nusa için 84 milyon £'luk görüşmeleri; Man Utd'nin üçlü anlaşması; Chelsea, Liverpool son haberler - Lo",
       "from": "Transfer / RSS",
       "to": "Arsenal",
       "team": "Arsenal",
@@ -128,21 +100,21 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSkh3TTlWNllqQjQ2d2cyYzVYZ2tSdjBZUmVBUVNQMTN4MEt0cTFYMWY5RkxsdU1BNmZubXpwcVlncXFucnVWMHJ0VmZLQ0lHZlgzTVVTbmJBZ0dRdldWX0haV2M1RTVfU2hOa2dha2R3b2dfRXFEZkg3cmtIRTQwV3VxNjBYZER5UnVDVDdWZndIUHlrZ3B6aGlvYURtU0lybTlaODFDWWpCVVhsRWNoRUl0OUE2QWMxYUZJcTZxZ2xKV1dIRnhZOFVFc2xITEVjakxDRQ?oc=5"
     },
     {
-      "id": 293127386,
+      "id": 248710385,
       "type": "transfer",
-      "player": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest - Football365",
-      "player_tr": "Liverpool: Barcelona'nın yıldızı Balde, Man Utd'nin ilgisi nedeniyle Reds'e transfer konusunda fikrini değiştirdi - Football365",
+      "player": "Transfer Rumors: Real Madrid Make Haaland Decision; Man Utd, Liverpool Battle for White - Sports Illustrated",
+      "player_tr": "Transfer Söylentileri: Real Madrid Haaland Hakkında Kararını Verdi; Manchester United ve Liverpool White İçin Yarışıyor - Sports Illustrated",
       "from": "Transfer / RSS",
       "to": "Liverpool",
       "team": "Liverpool",
       "tier": "rumor",
       "fee": "Transfer haberi",
       "source": "Premier League",
-      "time": "27.12 17:33",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeHlDLVgxeFM0N1YtX3JNVXlRMkFkXzV6NzFkUGQ4RzByYkZLbFhKQ3Vyak51STU0c2ZvVDZCX3FaRnBtSHZOYnBUVjNndHE0eW9VRGktTmRhRlpaOHJqbm1tOGFxbUU0cXV5ZmMxTmg2NXVBdFJxa2NqdEN2QlF0Y2dSWW9CSFlJOFF0WDI2YlE3S2NR?oc=5"
+      "time": "26.12 03:09",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVW8xQ0JFLWdBZmJqQy13TC1xTko4dUJJSU1pby1POTEyck5sOXMxb1VZcFppUWF6MEUxTmdlWWhRbWRkVFVzVU9pcGpSYlo0VUxKQ2c4WUFuUVpwZDI2NjRjLVRLZ043Wi1ENzJTa0lnVnhNajBIb3pVYTFmZm5WSUd0ZzZoYUxzOHEyZGpoRGVjUlNSUks1X01n?oc=5"
     },
     {
-      "id": 133375214,
+      "id": 576753309,
       "type": "transfer",
       "player": "Liverpool make decision on signing £25m former Arsenal star in January - Liverpool FC",
       "player_tr": "Liverpool, Ocak ayında Arsenal'in eski yıldızını 25 milyon £ karşılığında transfer etme kararı aldı - Liverpool FC",
@@ -156,21 +128,35 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGhNbmpGSVBEdHk3OFI0R3dJVk54ZVR6a3h1NE9zdllqRUZWS2NpZUtfVXVMbXZvY2ZoZ1RZTlR4VUloMTBXeUhoQmhpMzhCb0oyaEdIWW5lRExuQ2c5TUYtQjM4OWg3TDJTOHl2YnZvMnB3NkVTZEowbmpoUElmemQ1M1Via3NkWUV3dXRYWnJHRVN3NThBN21uT3h6U1FNWHhtOFg0Y1Y?oc=5"
     },
     {
-      "id": 865583765,
+      "id": 793917295,
       "type": "transfer",
-      "player": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior - ESPN",
-      "player_tr": "Transfer söylentileri, haberler: Arsenal, Real Madrid'in oyuncusu Vinícius Júnior'u kiralamayı düşünüyor - ESPN",
+      "player": "Mikel Arteta's January transfer plea as Arsenal eye Premier League title defense - Yahoo Sports",
+      "player_tr": "Arsenal Premier Lig şampiyonluğunu korumayı hedeflerken Mikel Arteta'dan Ocak ayı transferi talebi - Yahoo Sports",
       "from": "Transfer / RSS",
       "to": "Arsenal",
       "team": "Arsenal",
       "tier": "rumor",
       "fee": "Transfer haberi",
       "source": "Premier League",
-      "time": "25.12 23:20",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0o3c2psaFFNSVZnUlljZzJkZEJZd084Vzl0M2lkdkJLOTJ2VXFEVGNUUkc2RTUyMUkyTERnWk9FVU1kMzFZQ0xOT1NtZnV0dnZkTURVU29INWhRR3V4SW9KN3dTazhfN1hUbC1NQzBGMFNZV2I4MkswU1FqSkFmRmY5WWNSTlY4czhmZzVMNFdXMUlCQUpNS1hCWHFrNm9rVkJn?oc=5"
+      "time": "27.12 23:01",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVcyS2hycFY5WXpDb1JIYklTc0otTG5tWFUzT1o4R3UzaWpLcE95T0xqcGw1MW13R09rV0h1NDZOX0h2VURiaGwzN3hZNFpjdUx4R3VpQmt0NVNhaVVNOWpvdWlGdmtlTEJuODZXWlFzLURUUzRkVW5RanlfcHgwZkZjZ3AtRTB2NncyUjlHSGp5VGdRMkE?oc=5"
     },
     {
-      "id": 518113530,
+      "id": 682115624,
+      "type": "transfer",
+      "player": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest - Football365",
+      "player_tr": "Liverpool: Barcelona'nın yıldızı Balde, Man Utd'nin ilgisi nedeniyle Reds'e transfer konusunda fikrini değiştirdi - Football365",
+      "from": "Transfer / RSS",
+      "to": "Liverpool",
+      "team": "Liverpool",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "Premier League",
+      "time": "27.12 17:33",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeHlDLVgxeFM0N1YtX3JNVXlRMkFkXzV6NzFkUGQ4RzByYkZLbFhKQ3Vyak51STU0c2ZvVDZCX3FaRnBtSHZOYnBUVjNndHE0eW9VRGktTmRhRlpaOHJqbm1tOGFxbUU0cXV5ZmMxTmg2NXVBdFJxa2NqdEN2QlF0Y2dSWW9CSFlJOFF0WDI2YlE3S2NR?oc=5"
+    },
+    {
+      "id": 266291067,
       "type": "transfer",
       "player": "Manchester City Waiting for Permanent Transfer Offers in January for Want-Away Defender - Yahoo Sports",
       "player_tr": "Manchester City, Gitmek İsteyen Defans Oyuncusu İçin Ocak Ayında Kalıcı Transfer Teklifleri Bekliyor - Yahoo Sports",
@@ -184,21 +170,7 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcU5TWENTQ19NUGRNWE85YXB3cV9Qc0VJSlRQbnhlRkZqQk15Y0Y1eHRWNmpXNFc0dHVLNUxSbUJCanE2WDVKenpiOU1jendoMWRjMjRhTXVpM2xXOHM2Y1RrQks3REdqdWtPM25PR3BPNE84TDZndlFMSjZlQkxoNEp4eGluYmNFRUNUdlhHa19Ya3F5NVZFUzRaa2VncDQ?oc=5"
     },
     {
-      "id": 256715658,
-      "type": "transfer",
-      "player": "Who are Manchester United’s top five January transfer window targets? - Al Jazeera",
-      "player_tr": "Manchester United'ın Ocak ayı transfer dönemi için ilk beş hedefi kimler? - Al Jazeera",
-      "from": "Transfer / RSS",
-      "to": "Manchester United",
-      "team": "Manchester United",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Premier League",
-      "time": "27.12 01:28",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmVfdG1MMVRVU1FXNTBJbFJlaVFNZ2xLU1F6bXVWblllemxjN1gwUHBfS3lHRERWdmdxZ2pRUVN5MUFnQ0VmZVJ1QnNFZl9tcTN0amZURVRXMldlNVZTa25UVi0xSG1jZFdNLWhUOWhyUkpTTDIwY05GMEFCTjJMM0t3V2g4Q0REa0FwaFFDR21fcWZZQ1hQNVZ5STlIWVpVZy1id2wzSHBvNHdFR19XStIBtgFBVV95cUxNZGxYMDdaMWthUFV2R1RwTjVGVFA1b1B2XzIwNmdZcGhEVlpjdHZ6Q2VEN2RRRDZrQUwzSkpEQ1lMVWtzQWdZblNDWnRveGEyRUFlMkNueUcyUEt2VnNfMjc5Y2IzVVdybmUyR1NKRUJNQnB5cW9QUXBNZHFjcFFVZlFDeXBwenJRaDNSWXlnTExseEFHeEo4b2ZoLUNMUWt6VDBsYnJoMEFtdUpnTTZ6UU5ZQ0JGZw?oc=5"
-    },
-    {
-      "id": 931380455,
+      "id": 903769595,
       "type": "transfer",
       "player": "'I think he will leave' - Croatia boss Slaven Bilic tips Mateo Kovacic for Manchester City exit as AC Milan eye free transfer - Goal.com",
       "player_tr": "\"Ayrılacağını düşünüyorum\" - Hırvatistan Teknik Direktörü Slaven Bilić, Mateo Kovačić'in Manchester City'den ayrılacağını ve AC Milan'ın bed",
@@ -212,7 +184,21 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLTY4VTJVXzlDRURCSC04dElKeElWUElXeVp6ZG1RTnlLUWRXdm1rbGtJTmxvd08xNzMyM1hhNEJLcFNPREd6akNLYjBFUFlrNU9HOHNWclRYUE9Kd1ctVk5rVm0wS2tTa2V6bTJtUUZEMWdjTENndXpzUHpGR3AwOU5iR2hYeTM4MXVLWGRpX2NaUUdESmRWV20tX0ktS1VpamctdWR0ODF2TkM4YVJXTTh1UXU3RmhnbFpN?oc=5"
     },
     {
-      "id": 844556545,
+      "id": 795772084,
+      "type": "transfer",
+      "player": "Who are Manchester United’s top five January transfer window targets? - Al Jazeera",
+      "player_tr": "Manchester United'ın Ocak ayı transfer dönemi için ilk beş hedefi kimler? - Al Jazeera",
+      "from": "Transfer / RSS",
+      "to": "Manchester United",
+      "team": "Manchester United",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "Premier League",
+      "time": "27.12 01:28",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmVfdG1MMVRVU1FXNTBJbFJlaVFNZ2xLU1F6bXVWblllemxjN1gwUHBfS3lHRERWdmdxZ2pRUVN5MUFnQ0VmZVJ1QnNFZl9tcTN0amZURVRXMldlNVZTa25UVi0xSG1jZFdNLWhUOWhyUkpTTDIwY05GMEFCTjJMM0t3V2g4Q0REa0FwaFFDR21fcWZZQ1hQNVZ5STlIWVpVZy1id2wzSHBvNHdFR19XStIBtgFBVV95cUxNZGxYMDdaMWthUFV2R1RwTjVGVFA1b1B2XzIwNmdZcGhEVlpjdHZ6Q2VEN2RRRDZrQUwzSkpEQ1lMVWtzQWdZblNDWnRveGEyRUFlMkNueUcyUEt2VnNfMjc5Y2IzVVdybmUyR1NKRUJNQnB5cW9QUXBNZHFjcFFVZlFDeXBwenJRaDNSWXlnTExseEFHeEo4b2ZoLUNMUWt6VDBsYnJoMEFtdUpnTTZ6UU5ZQ0JGZw?oc=5"
+    },
+    {
+      "id": 575518828,
       "type": "transfer",
       "player": "Manchester City seal deal: Barcelona miss out on 'precious gem' who played for Real Madrid - Goal.com",
       "player_tr": "Manchester City anlaşmayı imzaladı: Barcelona, Real Madrid'de oynamış olan \"değerli cevheri\" kaçırdı - Goal.com",
@@ -226,10 +212,24 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONm9JQWM0QnNfV2pwSmtCRG5mVHdUWVFILXk1bTJtUnl5dzVYa0MyTlB0RE5sbWQwTGdObWR5cDJWa2U2MEF6RVpaRDdYTmQ2NFh3WGd5MXNNSjBuTHhCU21ZS1BGLURIOVlHTk1kTFJUT0lDZnhiZEJZN1JDUG9Ya2RyN0VNQzNXeVJsRmFGazNkcEFudzJLUTJSbDZ4MnlveEdTQjd0a0JTQlVaNE1oUC1vUVBiYmdSa0tWQ3NnOUtkZVdHbXJ4TUR0V21jWmxKSnc?oc=5"
     },
     {
-      "id": 272391945,
+      "id": 622694269,
+      "type": "transfer",
+      "player": "Marcus Rashford transfer news: Mauricio Pochettino says Man Utd exit 'not on the table' amid Bayern Munich interest - Sky Sports",
+      "player_tr": "Marcus Rashford transfer haberleri: Mauricio Pochettino, Bayern Münih'in ilgisi sürerken Man Utd'den ayrılmanın \"gündemde olmadığını\" söylüy",
+      "from": "Transfer / RSS",
+      "to": "Bayern Munich",
+      "team": "Bayern Munich",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "Premier League",
+      "time": "27.12 23:17",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSEd4YW92M0U3SlVEMEprODd3SE85czVWMi1EenotZmdheGl6MmVkTENKSVh2MUIzV1pweThSQmFYWnBwY1dobFJWcHVyem1wWlE5ck14TlZUbkhiUVZRMm9ObHFUWFo5SzkzNzk2VXk0N2h4QWc4SW5sbjdFMjExRi0xNURuUGFKNzRaZVZKaU80YlFzaldYTTB0aUw0cWROYlBpV0puZGdNc3d4bURIN3A0UGwwY3ExeTRZZ2IzRS1qMVp6MWdia0I3dlZtNklwVUpoa1BxQ3hnVGphZ2o4YnVta3hTS1dqSDBkcFFQSUtabk0?oc=5"
+    },
+    {
+      "id": 532619299,
       "type": "transfer",
       "player": "Xabi Alonso raises concern over João Pedro and deals Manchester City a blow - Goal.com",
-      "player_tr": "Xabi Alonso, João Pedro konusunda endişelerini dile getirdi ve Manchester City'ye bir darbe vurdu - Goal.com",
+      "player_tr": "Xabi Alonso, João Pedro konusunda endişelerini dile getirdi ve Manchester City'ye bir darbe indirdi - Goal.com",
       "from": "Transfer / RSS",
       "to": "Manchester City",
       "team": "Manchester City",
@@ -240,7 +240,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNl9BR1FwU0tldnNBMGVTTmNXWUtYd3dIaHJhbDN3RjlxWjZ0ZFpic2RhOHFhNjl3WU1sak5YS2lGNktJLS1RVzUzQnNXb3hlbF80QXlxam5xdFYzR3gwVWgybGxnRURiV2hQNklPdDhlUHRocVcwQ1ZGTUUtVnc2S2JBUlRqV0lYZWdXa2piZzl5T0t6Z3lxT2pHTHdkdTNSTVBrZWJseTZtS3hLSUZndGpHdlFwVmt6WkYzcFVxSk15QQ?oc=5"
     },
     {
-      "id": 227539609,
+      "id": 278076893,
       "type": "transfer",
       "player": "Real Madrid Hold ‘Two Concerns’ Over Potential Michael Olise Transfer - Sports Illustrated",
       "player_tr": "Real Madrid'in Michael Olise'nin Olası Transferiyle İlgili \"İki Endişesi\" Var - Sports Illustrated",
@@ -254,24 +254,10 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkV4RWZfSk82SzR0dmx2bVFQX0xBS3BJTU42OUxxWXNVUjAtYnFlUGFpOUVNS21ndUd5NWpuaE51WVZJcHFoeHVWVjNEWDJsNHhLQjhITDdXa1l2cWNpSVNJTXYzNmxEZlVyeXlIUkFNRFdwQ1l1Z3psTnVZMmpDR2JNbEpibXc0ZzM4?oc=5"
     },
     {
-      "id": 218660631,
-      "type": "transfer",
-      "player": "Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves - ESPN",
-      "player_tr": "Transfer söylentileri, haberler: Real Madrid, Vinícius Júnior ayrılırsa Haaland ve Olise'yi istiyor - ESPN",
-      "from": "Transfer / RSS",
-      "to": "Real Madrid",
-      "team": "Real Madrid",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Europe Top 5",
-      "time": "27.12 13:24",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVFhnbUkxWUJjU28ydkt1WE5XYmpYWHFWVEtCMTVLT3BXRXEtRGFNdlNKQkdJa3V4Mmc1VzR2WGlWY0dlaUNnUnQ2MHpkbHYzaHhqVDJTeTQ3SFRHemNKOXBRaUYxRkJqWnBWQWxwc1l2S0x1TE5wVXE2UEVkdXR0ZEdHaG5Eck1FZmlaSFRmbXBwLVNJY2EySFdRS2pvaVdXMVBzdmpDNFljZkpV?oc=5"
-    },
-    {
-      "id": 776679123,
+      "id": 391130406,
       "type": "transfer",
       "player": "Endrick risks Real Madrid wrath as Brazilian starlet uses wife to drop major AC Milan transfer hint - Goal.com",
-      "player_tr": "Brezilyalı genç yıldız Endrick, eşini kullanarak AC Milan'a büyük bir transfer imasıda bulunarak Real Madrid'in gazabını çekme riskini göze ",
+      "player_tr": "Brezilyalı genç yıldız Endrick, eşini kullanarak AC Milan'a büyük bir transfer iması göndermesi nedeniyle Real Madrid'in gazabına uğrama ris",
       "from": "Transfer / RSS",
       "to": "Real Madrid",
       "team": "Real Madrid",
@@ -282,10 +268,10 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRmRFTFI1VzM5dnFWdXJvcFhTWEw4Rjl1MTNERV9Jd3dGT2ZHTUI1Znk1aWh5bi1HRjVEekR5OVYtUTRLdnVmM0NKTktXNEFoNlVkLUZ3TXpNeHFUMWFZekpuNFVELVNmRXlwVlAxWF90ZEFZNGZMTXNHcnBxdHhzcTBLV1h3aEV1WEJaaEZ1TlFaVkpoZWpnekdoUGdFd01OX0puMlgxbWlOTjYyMzEtQ0R4cw?oc=5"
     },
     {
-      "id": 269408054,
+      "id": 875801743,
       "type": "transfer",
       "player": "Only one Real Madrid player allowed to leave the club on loan – report - Yahoo Sports",
-      "player_tr": "Real Madrid'den yalnızca bir oyuncunun kiralık olarak ayrılmasına izin verildi - Haber - Yahoo Sports",
+      "player_tr": "Sadece bir Real Madrid oyuncusunun kulüpten kiralık olarak ayrılmasına izin verildi - Haber - Yahoo Sports",
       "from": "Transfer / RSS",
       "to": "Real Madrid",
       "team": "Real Madrid",
@@ -296,7 +282,21 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcmsxendFUW8yOGFwUnBwQk9vTVIzRHl1U0w4V19uelVEdjNHZUN1VnpvREtnZTB1b1FobTJXUkRxLWRyNHYwY2hINEtFc25VRzhnMGMzdU5iSlR6TzJVcFR3WVhHTWh6TUhyUDNrNW5jQkhTZDlFTnlVQXAxUnExdVdzRTVqU0JrQXlz?oc=5"
     },
     {
-      "id": 455571431,
+      "id": 899088272,
+      "type": "transfer",
+      "player": "Mauricio Pochettino sends message to Bayern Munich over Marcus Rashford transfer - Metro.co.uk",
+      "player_tr": "Mauricio Pochettino, Marcus Rashford'un transferiyle ilgili olarak Bayern Münih'e mesaj gönderdi - Metro.co.uk",
+      "from": "Transfer / RSS",
+      "to": "Bayern Munich",
+      "team": "Bayern Munich",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "Europe Top 5",
+      "time": "27.12 23:15",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWRNUDZsakpPb055MmtJNFY0Zzc3R2p2VWtGWUVSbWp1ZkFVdy0zeC1SdE94dW1FNExFWE9TLVB2aFNja1pfXzhNcTRnSXE1M19leFFMcllZRG02aEFhOUlTWk1nUmJycHFvMk1JT1JCQ1p6YlI3NUNnQXcwSXdPQVMzYkpBZnVBYVRfbTFhMm82N1MwcHo3UVRfM0s5dUVUdjNpejZhbVZsLThPdWRQVjZnQdIBuAFBVV95cUxNUlE5amo2T3ZBX3Yya3JZMlZ5N1hzcDk2Y2dWZTFJQ1NPNU5tQzRJNm9vcl9sMlJFVk42ZV9uVkZvVW1KNFQzdlNlUElMMXFQZ0ZkZEV0Y3V6dnNnaVljVzc0MHg4d1pSeHRUR1pWVG1uNnNJc3I4X3ppZXlqMVQxZlk4TS1hWTMwSkJWN3F4QzZCR0ljZ2UxQ0JFRElfWm44SmROZi1DT043UWZMZDJJWjRWWXZoVEU5?oc=5"
+    },
+    {
+      "id": 838803680,
       "type": "transfer",
       "player": "Transfer news LIVE: Alexander-Arnold considers Madrid future, Arsenal back in for Vinicius JR - Transfermarkt",
       "player_tr": "Transfer haberleri CANLI: Alexander-Arnold Madrid'de bir gelecek düşünüyor, Arsenal Vinicius JR için yeniden harekete geçti - Transfermarkt",
@@ -310,7 +310,7 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV05rU1k5Z1VQMWM1Q1JQXzA5MjFEUE8tNUJtWWhIQjFIY1hOT1RDT21QdTI4RU9RblB6WVpZLU9iU1RLUTRzd1VhQWlFcVFoSEswU1hPNkRUN0VfMFhiOWdWdEx5ZEl2U05vbE9ROVJyemJaUlFKdVZmSTZKVGFreVNob2tSVzN4anlERXVUTlFHS0JBRDZ2NnhXN1E2ZUJDWENvM0pBQ0VCQW1VSFBpSVhSZzhkeVpOU1U4UllVUno1Zk0xWkFWM1RZTnlGLURLdzRR?oc=5"
     },
     {
-      "id": 711048989,
+      "id": 855787444,
       "type": "transfer",
       "player": "Transfer news December 27th: MU dreams of Karl, PSG competes for Vinicius. - Vietnam.vn",
       "player_tr": "27 Aralık transfer haberleri: MU Karl'ı hayal ediyor, PSG Vinicius için yarışıyor. - Vietnam.vn",
@@ -324,10 +324,10 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdF92TWFZZk5sNmJmRFZWUFNNNEhTS21PTFpraFZxcEp4ejhSXy1EN2Z2aDc4ZDZGSVRnMGNtaklvRmMwRzZucW5YYUdrdlNXRmg3OW9wRTFBQTBDTnFZQV9SY0Q5QjJTRHpLQXVzMUxxTGRaYWV0SE9acHZpdGw5VkxzZS1lV0NBS3YzVGZUTQ?oc=5"
     },
     {
-      "id": 616532254,
+      "id": 898704955,
       "type": "transfer",
       "player": "Bayern Munich make approach to sign Man Utd star in January transfer - Metro.co.uk",
-      "player_tr": "Bayern Münih, Ocak ayındaki transfer döneminde Man Utd'nin yıldız oyuncusunu kadrosuna katmak için harekete geçti - Metro.co.uk",
+      "player_tr": "Bayern Münih, Ocak ayındaki transfer döneminde Man Utd yıldızını kadrosuna katmak için harekete geçti - Metro.co.uk",
       "from": "Transfer / RSS",
       "to": "Bayern Munich",
       "team": "Bayern Munich",
@@ -338,7 +338,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjQzR2wxWnZHQ1pwTzZLUEFCNmlPNVhwSVpjR09NWkpPUXNRNllBbVBuT2xuYi1mTkhaRjczNkxheW5mZWFQMVZtd1dTanNpQVhxZFJBS0tpeFFIMWFKYnZGcmpnTjNodm5pbVJrMjQ4VktpOFJESElkRlZLdkc0TUFFaUppZ2poUkpLM1F3eWxGU3Q3U0pNeEZaUmktMDhBLUFLYUFR0gGrAUFVX3lxTE4yM0xUQU1WSExuTGJmYl9QZkhEdHNVeVdHakF3ZjhqbnVJWi1qbG1mNF92RDRmMy0wZXNSS1dYYnVodl9jblY2VTZPcEk1NG1OMk1UMVdKNGNVTUpHUjRmLXdvOFVhdjNUTUQ4OWhWLWJFNk0zdkF4b0kxRFNRRFhQUU9ISXZ5VWd2NDNjTnNWTGFid2Y2UFpLNDBUa1NCWlk3OWg2M1RXMExvRQ?oc=5"
     },
     {
-      "id": 238641647,
+      "id": 815335849,
       "type": "transfer",
       "player": "Man Utd react to Bayern Munich enquiry for Marcus Rashford transfer in January - TEAMtalk",
       "player_tr": "Manchester United, Bayern Münih'in Ocak ayında Marcus Rashford'u transfer etme talebine yanıt verdi - TEAMtalk",
@@ -352,7 +352,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNam9HRWM2aFZKUjNoeXRiNEViZ2tjdWZrUGVOWXlYVENWS29OcWZaLUhoQ0VmU1RfRU54bU5EeGh3b0tXWFJuZGVwRHRaVHdiLWJ4cmpYYkxvMlBtcUpxVVg5WkRrbnZUZENYVGpoUnpjZFJoRUdlY1Zac0Y5RXNVUVE4c08wc0Y2TU84RVdfWHQ2TWNab3BDWGozVEZWR2wwTlVzWFJIZUs0NTlQZlB6Ng?oc=5"
     },
     {
-      "id": 753482932,
+      "id": 783160197,
       "type": "transfer",
       "player": "Real Madrid Targets Bayern Munich Winger Michael Olise for 2027 Summer Transfer Window - Soy Futbol",
       "player_tr": "Real Madrid, 2027 Yaz Transfer Dönemi İçin Bayern Münih'in Kanat Oyuncusu Michael Olise'yi Hedefliyor - Soy Futbol",
@@ -366,10 +366,10 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ01BZUM2d29rcGtjM3ZRQ0MtWTBmUnZxZkhUbzV4d2pNa0k0ZFdKSHVDbHU1b1ZMbURIOWNFNDVadFczTXlDa1Zsa0l0NTdiYUtTcjBuUzZHRlpoQ3pDNTBuZlRxdVM0T0NQaFlhdmhqdUhteW56YVJLWExQTmx5dlgwT3hQa2tITE1YcEE4YV9KMjBCZ2NoLXhDLVE2NW44T3B0dk9rTnQ3TFRaZXhsT3NmeUhBb3JsSURDNnhaTEVreE9CQkFGV1hwc3VtTDZ1SEE2MUdB?oc=5"
     },
     {
-      "id": 945420149,
+      "id": 820585719,
       "type": "transfer",
       "player": "PSG Targets Kenan Yildiz in Potential €100 Million Transfer Offensive Against Juventus - Soy Futbol",
-      "player_tr": "PSG, Juventus'a Karşı Potansiyel 100 Milyon Avroluk Transfer Hamlesiyle Kenan Yıldız'ı Hedefliyor - Soy Futbol",
+      "player_tr": "PSG, Juventus'a Karşı Olası 100 Milyon Avroluk Transfer Hamlesiyle Kenan Yıldız'ı Hedefliyor - Soy Futbol",
       "from": "Transfer / RSS",
       "to": "PSG",
       "team": "PSG",
@@ -380,7 +380,21 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRFF6a3l5VjVSel9yWkxGVGMxbk9FdlBIc0FmVmZrREMxbTVBZkZ2Z1IwWDRWclF2eG5ycmt3Ym1CV1hOZ0RjdHVTekxyMEhsVC1SMkRXVFFSaW1ES3J2ZDU3X2tMZEpuUkJUQnIydldSS0VwcGwtUEhYeUtYVGs2VFhxVkNVSFBILUU4S2pvWXlWX3dBejFhalZyQi1XeW1KMkZwQlFQbjA4RnR6ekdyMXEzRjdjdzRydXZUUHF0OG9pY2hXT28tY0lMajNLN2ItSDdxcA?oc=5"
     },
     {
-      "id": 306772330,
+      "id": 188281187,
+      "type": "transfer",
+      "player": "Transfer Rumors: Real Madrid Make Haaland Decision; Man Utd, Liverpool Battle for White - LiveScore",
+      "player_tr": "Transfer Söylentileri: Real Madrid Haaland Hakkında Karar Verdi; Manchester United ve Liverpool White İçin Yarışıyor - LiveScore",
+      "from": "Transfer / RSS",
+      "to": "Liverpool",
+      "team": "Liverpool",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "Europe Top 5",
+      "time": "26.12 03:34",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa3BaZWNHVXZULW1EZmJtaF9KekhoTElSZm9aeUJOai1jZWhhemMtelEtMTRyLWxmQldscnE0ejg0eFFRelVSYUdNdXk0dTRsbTNlMlc1RW5hYWdWb1dONnVxUDBnR1ZiTnk0LWJZRjhuU0lmRUNCRWIzdlRacGNtWGYyQ3MzTmpMcVRWTXhRUkhNbjRBemdvMWpUdThteGJJbUxmLTZxRnhYTXNPME9xSS1jeXRhOFlwdUQ4bFBRMnZnOW11MWJXMHNUcldMYnNQbXJSUk5pRGRjX0hSVUxj?oc=5"
+    },
+    {
+      "id": 135207305,
       "type": "transfer",
       "player": "Arsenal Targets Nico Williams as Athletic Faces Transfer Interest - cwibc.co.id",
       "player_tr": "Arsenal, Athletic'in Transfer İlgi Alanıyla Karşı Karşıya Kaldığı Nico Williams'ı Hedefliyor - cwibc.co.id",
@@ -394,24 +408,10 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hUExvNlJ4cFNrT3l6a2FZeEdLOUVEUjRCOUtzX2ZGUlQxcmxneXN5bzF6TkxpRURNNkRINDhwelVpel9DM0FyUHUwaVRTZEVPTXB3QlNxSlVhdFgybzJGU0NJdzBEb3RzeXMyazFR?oc=5"
     },
     {
-      "id": 734815394,
-      "type": "transfer",
-      "player": "Transfer Rumors: Real Madrid Make Haaland Decision; Man Utd, Liverpool Battle for White - LiveScore",
-      "player_tr": "Transfer Söylentileri: Real Madrid Haaland Hakkında Kararını Verdi; Manchester United ve Liverpool White İçin Yarışıyor - LiveScore",
-      "from": "Transfer / RSS",
-      "to": "Liverpool",
-      "team": "Liverpool",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Europe Top 5",
-      "time": "26.12 03:34",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa3BaZWNHVXZULW1EZmJtaF9KekhoTElSZm9aeUJOai1jZWhhemMtelEtMTRyLWxmQldscnE0ejg0eFFRelVSYUdNdXk0dTRsbTNlMlc1RW5hYWdWb1dONnVxUDBnR1ZiTnk0LWJZRjhuU0lmRUNCRWIzdlRacGNtWGYyQ3MzTmpMcVRWTXhRUkhNbjRBemdvMWpUdThteGJJbUxmLTZxRnhYTXNPME9xSS1jeXRhOFlwdUQ4bFBRMnZnOW11MWJXMHNUcldMYnNQbXJSUk5pRGRjX0hSVUxj?oc=5"
-    },
-    {
-      "id": 469703618,
+      "id": 236455249,
       "type": "transfer",
       "player": "Pochettino wants Man Utd players to ignore transfer rumours",
-      "player_tr": "Pochettino, Man Utd oyuncularından transfer söylentilerini dikkate almamasını istiyor",
+      "player_tr": "Pochettino, Manchester United oyuncularından transfer söylentilerini dikkate almamasını istiyor",
       "from": "Transfer / RSS",
       "to": "Genel",
       "team": "Genel",
@@ -422,10 +422,10 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": 252285155,
+      "id": 679013865,
       "type": "transfer",
       "player": "Transfer Rumors: Man Utd Brace for Rashford Bid; Vinicius Jr’s Premier League Loan - Sports Illustrated",
-      "player_tr": "Transfer Söylentileri: Manchester United Rashford Teklifine Hazırlanıyor; Vinicius Jr.'ın Premier Lig'e Kiralık Gidişi - Sports Illustrated",
+      "player_tr": "Transfer Söylentileri: Manchester United, Rashford Teklifine Hazırlanıyor; Vinicius Jr.'ın Premier Lig'e Kiralık Gidişi - Sports Illustrated",
       "from": "Transfer / RSS",
       "to": "Genel",
       "team": "Genel",
@@ -436,7 +436,7 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSkhkRE1NZ012SUVTOGg3ZnN6TmllSnVRTXVkVDREdjJBdk92c0E2bFRKOEJORExsT2NBUFpuUl9kYU1VT0xvWUdSejdEeFhOSjVTQk9PdWRHWEVCenhhTU9aZDdWUTV0NEpWeEZGamRtUFpxNmtJbm5wYmhkZmNFM3RKX2N1TnpHVWlZcVlIeGljSnBzZTRBRjVn?oc=5"
     },
     {
-      "id": 867211554,
+      "id": 463243787,
       "type": "transfer",
       "player": "Brighton January Transfer DealSheet: Latest on Cozier-Duberry and other loans ahead of window - The Athletic - The New York Times",
       "player_tr": "Brighton Ocak Transfer Listesi: Transfer dönemi öncesinde Cozier-Duberry ve diğer kiralık oyuncularla ilgili son gelişmeler - The Athletic -",
@@ -450,21 +450,7 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1IUjVSOUI4S0RBYTA4ekpCUHlhTkJ6bXJPZkZNclgwQ2k2bzZXWm5HNzR1YjZwLVF3MzV2S08tdjhnM05CT3JNbVJRZnVGTV9PMmdjVkRFTnE2NnJfaDlEdThQbW5yQWdHU3BBT2lVOGprRlFPcXZ0SlExcFlfb0pXeUpkUjdieTRjNw?oc=5"
     },
     {
-      "id": 313966043,
-      "type": "transfer",
-      "player": "Thiago Pitarch set to join Racing Santander on loan deal -report - Managing Madrid",
-      "player_tr": "Thiago Pitarch'ın Racing Santander'e kiralık olarak katılacağı bildirildi - Managing Madrid",
-      "from": "Transfer / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Global Transfer",
-      "time": "27.12 19:18",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT2ZLSms3VVpELUJreWd5a0t6Q09xbmVicGhtYnFmNUVYYXY4cG9CTkRRNHNBOE5hM2FOc0VPTWNtREJ1MzB5RjZGNzFPMzUycjA3eDV1eVQ1VmpvbWJJRGNjd1V3d1FBLXZLdVBIWVUzYXdEdE9YczAxX0Y4ZTBsVTIwQ0hsZzNPaFpzOXRIaw?oc=5"
-    },
-    {
-      "id": 803642237,
+      "id": 861980462,
       "type": "transfer",
       "player": "Alejandro Garnacho transfer latest as Unai Emery gives blunt seven-word update - The Mirror",
       "player_tr": "Unai Emery'nin açık sözlü yedi kelimelik açıklamasının ardından Alejandro Garnacho transferiyle ilgili son gelişmeler - The Mirror",
@@ -478,38 +464,24 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWRHUG8tVjF4cHlIaU9vYW9ESnNXV09HcHFWZFhsYVhnY2JXUUcxcm5QSmNZSU96WlZBb21FNHh1UUlTXzQ1RWZXck5xQVBtNFItMEpvSHpIYVNYUnJpY3hNbWJEeVpoUFlUNmo3eVl4Tm92cFAtWlJyOXd3cjdhdHVNWUJpT3pyWUNoaDBGN2dBYTIxLVVyMnJqbEtTSmRLOG9CQtIBqgFBVV95cUxNcU9tb0d5VFdJYVY2YjNOLVlqUU9TcmYtYjJ3dmVJdzNKRThtVW10V0wtQVg2SGRjcjRzVjd0R2drNGE1ZHViX09ZSG9ZY2c1N1RQMTJzdWpTaC1vMlQ5ODhpbEYxYXM3RzM4NHJvUFQxZUpuVjUyNW1uWEFHel9xSFF4aHEyOE1JejhSVFR6THRpblBJMmdac1F4NURtaEVhWlhxNDVrYVQyZw?oc=5"
     },
     {
-      "id": 290428631,
+      "id": 821205569,
       "type": "transfer",
-      "player": "Bournemouth news: Julian Araujo joins Mexican side CF Monterrey on loan - BBC",
-      "player_tr": "Bournemouth haberleri: Julian Araujo kiralık olarak Meksika takımı CF Monterrey'e katılıyor - BBC",
+      "player": "Thiago Pitarch set to join Racing Santander on loan deal -report - Managing Madrid",
+      "player_tr": "Thiago Pitarch'ın Racing Santander'e kiralık olarak katılacağı bildirildi - Managing Madrid",
       "from": "Transfer / RSS",
       "to": "Genel",
       "team": "Genel",
       "tier": "rumor",
       "fee": "Transfer haberi",
       "source": "Global Transfer",
-      "time": "27.12 21:56",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NOC1qRVR1LTBhN1hQQTZtcHF3ZUxIMnd6bnlDbVhWdW1sWEdWRzVMbEtLYTFsU0hQTW9Wd0k2eG54RDJGSDVVYkpCaE1BMFhKdWd3NTNMNmFmSGtPRDdXQmoyaXZKdU1vTkpr?oc=5"
+      "time": "27.12 19:18",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT2ZLSms3VVpELUJreWd5a0t6Q09xbmVicGhtYnFmNUVYYXY4cG9CTkRRNHNBOE5hM2FOc0VPTWNtREJ1MzB5RjZGNzFPMzUycjA3eDV1eVQ1VmpvbWJJRGNjd1V3d1FBLXZLdVBIWVUzYXdEdE9YczAxX0Y4ZTBsVTIwQ0hsZzNPaFpzOXRIaw?oc=5"
     },
     {
-      "id": 279809812,
-      "type": "transfer",
-      "player": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
-      "player_tr": "Transfer Merkezi CANLI! Futbol transfer haberleri, güncellemeleri ve söylentileri - Sky Sports",
-      "from": "Transfer / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Global Transfer",
-      "time": "27.12 18:27",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5"
-    },
-    {
-      "id": 747963964,
+      "id": 432127186,
       "type": "transfer",
       "player": "Man Utd transfer news: Fabrizio Romano reveals chances of signing Calvin Bassey after 'contact' made - Sports Mole",
-      "player_tr": "Manchester United transfer haberleri: Fabrizio Romano, kurulan \"temas\"ın ardından Calvin Bassey'le sözleşme imzalama şansını açıkladı - Spor",
+      "player_tr": "Manchester United transfer haberleri: Fabrizio Romano, kurulan \"temas\"ın ardından Calvin Bassey ile sözleşme imzalama şansını açıkladı - Spo",
       "from": "Transfer / RSS",
       "to": "Genel",
       "team": "Genel",
@@ -520,91 +492,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRlBtV1pJRlVrRV91WmhGdW5oTGZ5YUVzVGhQdk5RM2VvaUFJeUZlZDRTeExWd1JmNnZHa0trV2RsbnNuZ3VRMFFDUGFVNkpVRzBValZJT3BPOVMzUWhpTmctOU55ME1rT1FtTkE5OVB3OVV5X2dUSVlEbDlmNGpCbkxldFNTMVR1aDVDd0JnaDJMak9Jc2x3QlRJOTlsOG1scVp5MS02UmhnRk1rTDJLZm1JU0JKVHhpMWU1OEFhWkg5ODVPaFkwbEFoYndlTllqb2RzNDNQVGFUZUk4NFE?oc=5"
     },
     {
-      "id": 992290130,
-      "type": "transfer",
-      "player": "Crystal Palace transfers, latest news, rumours and gossip: Live updates, goals and highlights - Sky Sports",
-      "player_tr": "Crystal Palace transferleri, en son haberler, söylentiler ve dedikodular: Canlı güncellemeler, goller ve önemli anlar - Sky Sports",
-      "from": "Transfer / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Global Transfer",
-      "time": "26.12 11:39",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTWdqUjMtVWh1alMtV0FiLWoxNjN2MzVWQ2V5VWE4eXN1ZmxxYzNaQWthdktxeG0yVktQZ0g4NEstV0VZQzc5cTJ6OFgzRXJlS2xhcFpxQ1FvYk15QUNmYnlyLVdJM1dPQXZvQXdVczUxRFdoQ0g4ZUhPT2w2Y1dvRmNQUWhhMVpheFZyZmF2UEV6M0lubDJpLVFjMFJKNGpSNzA1QWNCNmRTWVB5dVdyNllJR1Q4dXljVmVhcE9MUU9VcTF0T1pQbU80bDZ2ejU3S2tVLXJSUDRqdW8?oc=5"
-    },
-    {
-      "id": 784377625,
-      "type": "transfer",
-      "player": "Hull City transfers, latest news, rumours and gossip: Live updates, goals and highlights - Sky Sports",
-      "player_tr": "Hull City transferleri, son haberler, söylentiler ve dedikodular: Canlı güncellemeler, goller ve önemli anlar - Sky Sports",
-      "from": "Transfer / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Global Transfer",
-      "time": "27.12 00:07",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSEt5MVJXa0ZrZWRROUtnMVdEeUJ5OGJKMjRvX2hIVVRyWHl1TDJnOFpXS0o5eEEwaGtXZ2RMamNEMDZXdUZRMGozeVdVSUpWblpwQkhKQy1ILVM5b2hrZVlTRHVFRnhGY2Z5ck94dkQ3dXFySzRxWUE3dkdqclFjTUQtUW9pNkdrTFZRd2k5UXhQS1hlMksxNVF6czh4dzJXZThDaE5JMmtyOV9aSDZXaDJMMXRtWmF3bzlEZXU5MW1aYjEtN0h1ekJWbzZnSkkxdTRZcw?oc=5"
-    },
-    {
-      "id": 491029264,
-      "type": "transfer",
-      "player": "Fulham transfers, latest news, rumours and gossip: Live updates, goals and highlights - Sky Sports",
-      "player_tr": "Fulham transferleri, en son haberler, söylentiler ve dedikodular: Canlı güncellemeler, goller ve önemli anlar - Sky Sports",
-      "from": "Transfer / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Global Transfer",
-      "time": "26.12 22:04",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcXpaTFpBek9qVWl3Ui1zWTZrWnRibUFacURicW1xTGpkVTVQdEhCSkZwT0VHSnZLN0JNV1FxSl9zZ1V1OHlqTEpGUExEbWhmTUhNSFRILWNDOEJkZ01yT1hyd2NDZUhvVy1HR2pxS0JrMW9GcmM3NFdrWjFlcWVBXzRRWS0ycHhBV2JtbkVQRHRqazVUQUNsdXUzbXZNeFR0SnNmbEpkQjFySTZjUmdHX0tFT01pX2V6RDVGR0p2MHV6UkVSTjRkOWlUUU1hQ1pq?oc=5"
-    },
-    {
-      "id": 188928332,
-      "type": "transfer",
-      "player": "Brentford transfers, latest news, rumours and gossip: Live updates, goals and highlights - Sky Sports",
-      "player_tr": "Brentford transferleri, en son haberler, söylentiler ve dedikodular: Canlı güncellemeler, goller ve önemli anlar - Sky Sports",
-      "from": "Transfer / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Global Transfer",
-      "time": "26.12 21:10",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQVBUZXpaSE00dWtkQTFNZ2U1QmZHRG04djlRLWNUWlQwb25vbnBkQnJfVWZOMEdXckswRDZRU2wtQi1POHk4ZUo5MDBfQVVDWWNJQ01uLV81cUpUYVA5R2dJZmRhX2VaRTFtbDNLWEthLVp4VVdodXdSNTE1MlZ5NmRSMHNZbUlRZHlxWWpQSVNnbnEzS0VRdTJBUnRaVDM3bEdGd1dEX21pSEpKZ281Vm1Hd19UTnBmU2FCUlhHVllBRHlzcmkxdllsbmZMb1RWeW50Uw?oc=5"
-    },
-    {
-      "id": 301860109,
-      "type": "transfer",
-      "player": "Championship news, transfer latest and gossip plus EFL updates from League One and League Two - Sky Sports",
-      "player_tr": "Şampiyona haberleri, transferle ilgili son gelişmeler ve dedikodular artı EFL'den League One ve League Two güncellemeleri - Sky Sports",
-      "from": "Transfer / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Global Transfer",
-      "time": "25.12 15:41",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb2VkdWxmNGtNRDdpWXJfbDgwakQxYmV4eE1GNDdFbmdaVy0yeGJYQTQ5MXJETXVObW1xcW1FSUFOU2NxRU5ydzQzalk2REJ3YjRzdEFCNjRIbktsWmh5a1pGZ0JNUDdxa2ZYMW5qZnY0NGlBbE1PRFJ6NXpUWVJhUVpTUWhwOG1NRFQwamFpU0VMam9kakR3ZHRYSHhhajJBcGowSzgxTHJDYWxXRkFQbktRZFVfRW9xU18tQmt3bWtGVnpGcXRLVEFwa2o2REx3TVpWeDRrdE9hNmRIZ1lz?oc=5"
-    },
-    {
-      "id": 991351580,
-      "type": "transfer",
-      "player": "French media: Valencia close to signing Ilias Akhomach, deal could be wrapped up in days - 懂球帝",
-      "player_tr": "Fransız medyası: Valencia, İlias Akhomach ile sözleşme imzalamaya çok yakın, anlaşma birkaç gün içinde tamamlanabilir - 懂球帝",
-      "from": "Transfer / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Global Transfer",
-      "time": "27.12 17:39",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56MzkwS19DZUtSajB1TlQxdFBGeVNOdkF0SU5UMXRsNGFOS0dWM1ZvQlZqWWZyNTVSSnNzQmNsTkxxcG42U3lhSFFNSGY1NldEMHhURm8wMA?oc=5"
-    },
-    {
-      "id": 502176686,
+      "id": 663787860,
       "type": "transfer",
       "player": "Wolves’ £80m transfer prediction - if they get promoted in 2027 - 3 Added Minutes",
       "player_tr": "Wolves'un 80 milyon £'luk transfer tahmini - 2027'de lige yükselirlerse - 3 Added Minutes",
@@ -618,10 +506,10 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ2dQSDhpMG95ZEd2eTQ0WHdURng0TnZhbEJyNldqdmcwcXotd1VRZmozX2hnckpZZmpoZ1ZBS2cxODE3aWVLWENjd0JPanJLcWVONGRoS3FoTUxHaDNnQzZJa2lBcklvZVdVU2dXVlVqZUVFRjdaYm1Ib25DeGlUMnFqWVVXVjdfbGtFMmoybllsOGQyMUhGUVNrRzZ2SjZXWTJYcjlFdjlfSTI0NXFhTDU2OHcwQ1E?oc=5"
     },
     {
-      "id": 433714100,
+      "id": 570791845,
       "type": "transfer",
       "player": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern? - ESPN",
-      "player_tr": "Transfer söylentileri, haberler: Man United'dan Marcus Rashford, Bayern'de Harry Kane'e katılacak mı? - ESPN",
+      "player_tr": "Transfer söylentileri, haberler: Manchester United'dan Marcus Rashford, Bayern'de Harry Kane'e katılacak mı? - ESPN",
       "from": "Transfer / RSS",
       "to": "Genel",
       "team": "Genel",
@@ -632,7 +520,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbFNmbFByUkZwU0tyb3FZX1g5czU1WC13TklrT2RGMnh3dGtoMXF0ZFRBMVZiTWFjM2RmNmZKOVdXTXNLLWYwUmowbGFFeWpEWVg4QjhHQy1VTHAzcmxZc0JtUWtzZDU1REVNR2tHX09lQlFTaWtDWW8xRlRPdHNiNHd1eVNyeFZCUVVNSEFmT2NieW84OGstaXZOWTdoMU13UGt6N2l3?oc=5"
     },
     {
-      "id": 267044182,
+      "id": 662942224,
       "type": "transfer",
       "player": "Transfer Rumors: Man Utd Brace for Rashford Bid; Vinicius Jr’s Premier League Loan - FotMob",
       "player_tr": "Transfer Söylentileri: Manchester United, Rashford Teklifine Hazırlanıyor; Vinicius Jr.'ın Premier Lig'e Kiralık Gidişi - FotMob",
@@ -646,7 +534,7 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeWVXemRMdVhjbzFlS05JU01qLS1KNDl2SkdwWk5pQTFwcTdrZGhKTEYtYndscmlrN3JxRUllLXN4UTJEMldObjV3MlBMT3lTQkRSU3ktM0d5MzROOFR6TFY2a2s4enZuYmdzd0Zvc3VjdU9TT0QtX0wyc3FRb0padUs3Qm5Tb0hteFJNaHgwUjlqU19iZTF2SmFheUp4dUNORG9Qb3M0VlBCRjdJYXh1NEM5ajlpXzZsZTZ3elRlcw?oc=5"
     },
     {
-      "id": 635676225,
+      "id": 232425870,
       "type": "transfer",
       "player": "Transfer news LIVE: Madrid plan Haaland move, Bayern eye up January move for Rashford - Transfermarkt",
       "player_tr": "Transfer haberleri CANLI: Madrid, Haaland transferini planlıyor, Bayern Rashford'u Ocak ayında transfer etmeyi düşünüyor - Transfermarkt",
@@ -656,25 +544,11 @@
       "tier": "rumor",
       "fee": "Transfer haberi",
       "source": "Premier League",
-      "time": "27.12 22:28",
+      "time": "28.12 01:19",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQkRROTU4clZPcjY1YWdnNWFlcDV6TFVRaHJoVHBQdm5kUmxTbTF6U3hwTWEtRWp5LWRDeFBWQXkteTBSRTZlaU1JN0stZENCU1JCZXQzeHBSNU9QZTlaRVB3WE5IdE4ydEUwQnpkYWlPbDNhTm9kMTBNNDdHZ0taeW9UeUJ2MVNrZXFyOXpLN3ZGSXp0UnAxV2xwQmdOa2JRUWNnUjc5a1E2bzM3YkNfTThJNXZneFFlUUc4Y00yRnpRR1VUdTV1Q3hB?oc=5"
     },
     {
-      "id": 589882287,
-      "type": "transfer",
-      "player": "January transfer window: Which areas do Premier League clubs need to strengthen in? - NBC Sports",
-      "player_tr": "Ocak ayı transfer dönemi: Premier Lig kulüplerinin hangi bölgeleri güçlendirmesi gerekiyor? - NBC Sports",
-      "from": "Transfer / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Premier League",
-      "time": "26.12 11:00",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZlY4U1V3Vjl1Q1otaVZQR3Exc003TkFOekRzWkJmQ2tIQ3lBcmdxRVNDMC1FWVc1aFRGZTlkc2UwTDdtOHFKMHNDMU50WTB2SlNqLWJrcTRZT0c3WnJmRy1uc1ZOOHliUVk0bDVsM05WaHV3UVB1TGt5anlyVmdia1RudTRLZ18tTVBfRGVCRFJFeVNSVG16N1VQVU1PeDI2Vk9LT3ZWbVJhMng2TFpwNnd0LUM5blNYclRn?oc=5"
-    },
-    {
-      "id": 142014843,
+      "id": 407776701,
       "type": "transfer",
       "player": "Three Man City stars facing uncertain futures ahead of January transfer window - Yahoo Sports",
       "player_tr": "Manchester City'nin üç yıldızı Ocak ayı transfer dönemi öncesinde belirsiz bir gelecekle karşı karşıya - Yahoo Sports",
@@ -688,10 +562,10 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd011X2FkYUdWT09UbmdfQU5haDVHMTN4S2FsOEl3TnlhU1lKVUU5ejdFbmhrWVJzSV9HR3VnUkFLNU5iOWVFVk5VM041U1hPaUlhbkdMaUpZN2pYN0xwOGlsMnJGdmw3b2J5TFJMU3N6STZiUy12ZjFpUExoc0E3ajU1OG5xSVdaaFNv?oc=5"
     },
     {
-      "id": 857322275,
+      "id": 506664366,
       "type": "transfer",
       "player": "£25m Man Utd transfer given green light as shock Serie A target comes to the fore - Football365",
-      "player_tr": "25 milyon £'luk Man Utd transferi, Serie A'dan şaşırtıcı bir transfer hedefinin gündeme gelmesiyle yeşil ışık aldı - Football365",
+      "player_tr": "25 milyon £'luk Man Utd transferine yeşil ışık yakıldı; Serie A'dan şaşırtıcı bir transfer hedefi gündeme geldi - Football365",
       "from": "Transfer / RSS",
       "to": "Genel",
       "team": "Genel",
@@ -702,21 +576,35 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaVlJNjN3MEczZVV2SWFWMHhLN2JiZDBfb0lwdFd3M1R3MmZ6cThZb283dXNvcHZQOEtObHJkdFFEd0llZGZjV0x3eV9TNDFoUHNXQUFGRWJJUmhGS3VZcEJ4Xzg4aFJJVWdLNm5Ccm9ndXVUZXA5YnA0WnAxY21BeDdn?oc=5"
     },
     {
-      "id": 858546455,
+      "id": 483419338,
       "type": "news",
-      "player": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-      "player_tr": "Hakem \"art arda birçok hata yaptı\" - Liverpool, Hull'un golüne kızgın",
+      "player": "Disasi header earns Palace deserved draw against Arsenal",
+      "player_tr": "Disasi'nin kafa golüyle Palace, Arsenal karşısında hak ettiği beraberliği aldı",
       "from": "Basın / RSS",
-      "to": "Liverpool",
-      "team": "Liverpool",
+      "to": "Arsenal",
+      "team": "Arsenal",
       "tier": "official",
       "fee": "Kulüp haberi",
       "source": "BBC Sport",
-      "time": "27.12 00:16",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss"
+      "time": "28.12 00:32",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": 576232564,
+      "id": 396123374,
+      "type": "news",
+      "player": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+      "player_tr": "Chelsea, Coventry'yi mağlup ederken Joao Pedro hat-trick yaptı",
+      "from": "Basın / RSS",
+      "to": "Chelsea",
+      "team": "Chelsea",
+      "tier": "official",
+      "fee": "Kulüp haberi",
+      "source": "BBC Sport",
+      "time": "28.12 00:32",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 829884255,
       "type": "news",
       "player": "Contentious Hull equaliser earns draw with Liverpool",
       "player_tr": "Tartışmalı Hull beraberliği Liverpool'a puan kazandırdı",
@@ -730,21 +618,77 @@
       "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": 441867703,
+      "id": 310530733,
       "type": "news",
-      "player": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
-      "player_tr": "Manchester United ve Barcelona Mateta'yı izliyor - Pazar dedikoduları",
+      "player": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+      "player_tr": "Disasi meydan okuyor, Tzolis zorlanıyor - Palace - Arsenal maçının puanlamaları",
       "from": "Basın / RSS",
-      "to": "Barcelona",
-      "team": "Barcelona",
+      "to": "Arsenal",
+      "team": "Arsenal",
       "tier": "official",
       "fee": "Kulüp haberi",
       "source": "BBC Sport",
-      "time": "26.12 23:21",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss"
+      "time": "28.12 00:09",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": 881249015,
+      "id": 146833476,
+      "type": "news",
+      "player": "Inter weigh up Donnarumma move - Monday's gossip",
+      "player_tr": "Inter, Donnarumma transferini değerlendiriyor - Pazartesi dedikoduları",
+      "from": "Basın / RSS",
+      "to": "Inter",
+      "team": "Inter",
+      "tier": "official",
+      "fee": "Kulüp haberi",
+      "source": "BBC Sport",
+      "time": "27.12 23:48",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 638074503,
+      "type": "news",
+      "player": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "player_tr": "Hakem \"art arda birçok hata yaptı\" - Liverpool, Hull'un golüne kızgın",
+      "from": "Basın / RSS",
+      "to": "Liverpool",
+      "team": "Liverpool",
+      "tier": "official",
+      "fee": "Kulüp haberi",
+      "source": "BBC Sport",
+      "time": "27.12 00:16",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 556279967,
+      "type": "news",
+      "player": "Arsenal goal was handball - Frank",
+      "player_tr": "Arsenal'in golü elle atıldı - Frank",
+      "from": "Basın / RSS",
+      "to": "Arsenal",
+      "team": "Arsenal",
+      "tier": "official",
+      "fee": "Kulüp haberi",
+      "source": "BBC Sport",
+      "time": "28.12 00:50",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 468910788,
+      "type": "news",
+      "player": "Arteta unhappy with 'messy' Arsenal performance",
+      "player_tr": "Arteta, Arsenal'in \"dağınık\" performansından memnun değil",
+      "from": "Basın / RSS",
+      "to": "Arsenal",
+      "team": "Arsenal",
+      "tier": "official",
+      "fee": "Kulüp haberi",
+      "source": "BBC Sport",
+      "time": "28.12 00:50",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 395981720,
       "type": "news",
       "player": "The reasons behind Liverpool's curious running stats",
       "player_tr": "Liverpool'un ilginç koşu istatistiklerinin ardındaki nedenler",
@@ -758,24 +702,24 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": 380037793,
+      "id": 777276508,
       "type": "news",
-      "player": "Crystal Palace v Arsenal: Premier League – live",
-      "player_tr": "Crystal Palace - Arsenal: Premier Lig – canlı",
+      "player": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
+      "player_tr": "Havertz'in tartışmalı ilk golünden sonra Disasi, Crystal Palace'a Arsenal karşısında puan kazandırdı",
       "from": "Basın / RSS",
       "to": "Arsenal",
       "team": "Arsenal",
       "tier": "rumor",
       "fee": "Kulüp haberi",
       "source": "Guardian",
-      "time": "27.12 23:14",
-      "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live"
+      "time": "28.12 00:25",
+      "url": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report"
     },
     {
-      "id": 188465201,
+      "id": 533212324,
       "type": "news",
-      "player": "Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest",
-      "player_tr": "Tielemans ve Rashford'un Nottingham Forest'ı yere sermesiyle Manchester United dibin üstüne çıktı",
+      "player": "Manchester United off bottom after Tielemans and Rashford floor Nottingham Forest",
+      "player_tr": "Tielemans ve Rashford Nottingham Forest'ı yere serince Manchester United dibi gördü",
       "from": "Basın / RSS",
       "to": "Manchester United",
       "team": "Manchester United",
@@ -786,10 +730,10 @@
       "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report"
     },
     {
-      "id": 332982689,
+      "id": 864468166,
       "type": "news",
       "player": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
-      "player_tr": "João Pedro hat-trick yaptı ancak Chelsea'nin Coventry'yi yendiği maçta yine sakatlandı",
+      "player_tr": "João Pedro hat-trick yaptı ancak Chelsea'nin Coventry'yi mağlup ettiği maçta yine sakatlandı",
       "from": "Basın / RSS",
       "to": "Chelsea",
       "team": "Chelsea",
@@ -800,7 +744,7 @@
       "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report"
     },
     {
-      "id": 867975521,
+      "id": 856217244,
       "type": "news",
       "player": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
       "player_tr": "Donnarumma'nın bir başka hatasından sonra Doku, Manchester City'ye Newcastle karşısında galibiyeti getirdi",
@@ -814,7 +758,7 @@
       "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report"
     },
     {
-      "id": 772313601,
+      "id": 911910261,
       "type": "news",
       "player": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
       "player_tr": "Egan'ın tartışmalı golüyle Hull'a puan kazandırması Liverpool'un teknik direktörü Iraola'yı çileden çıkardı",
@@ -828,7 +772,7 @@
       "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report"
     },
     {
-      "id": 299304229,
+      "id": 591870973,
       "type": "news",
       "player": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
       "player_tr": "Mikel Arteta seyir zevki sunmayı hedefliyor ancak Arsenal'in savunmada \"tam kontrol\"e ihtiyacı var",
@@ -840,6 +784,62 @@
       "source": "Guardian",
       "time": "27.12 01:30",
       "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league"
+    },
+    {
+      "id": 964873691,
+      "type": "news",
+      "player": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
+      "player_tr": "Özgürlük ve arzu: Pochettino, Manchester United'ın hücum hattına yeni bir inanç aşıladı | Will Unwin",
+      "from": "Basın / RSS",
+      "to": "Manchester United",
+      "team": "Manchester United",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Guardian",
+      "time": "27.12 22:37",
+      "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack"
+    },
+    {
+      "id": 231848708,
+      "type": "news",
+      "player": "Bayern Munich offered Alejandro Garnacho per report - Bavarian Football Works",
+      "player_tr": "Haberlere göre Bayern Münih, Alejandro Garnacho'ya teklifte bulundu - Bavarian Football Works",
+      "from": "Basın / RSS",
+      "to": "Bayern Munich",
+      "team": "Bayern Munich",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Global Transfer",
+      "time": "27.12 20:30",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMjJYMnJPREF5SFlkQnVQSXRTSVAxZmRObE1PRXlCWERHLWFjM2ZDS2N5elBhZlVGUm1UWk1JLW9CNVNvb2NyY3E0aFI4ZGhaYVZKMGgyYmhYNWt3WXZaMUhxSzBrczhzT0FjWnpOeVhuNE1lcFVRYnZSbkdheWxKZTBLUWZabUIwckNBRURoLW5meEl0S2VCR3pRMFBoeXAyS2ZwOVhTbllKR1NLZEczR1RsZXJjR3c3empncmF4Wnl2WXhqR2EtRk1xNFF2VHVra3QyVWJ5TkUwWXhqbFJza2kycVcwZw?oc=5"
+    },
+    {
+      "id": 915170394,
+      "type": "news",
+      "player": "Alejandro Garnacho offered to Bayern Munich as Unai Emery confirms player already wants to leave Villa - talkSPORT",
+      "player_tr": "Unai Emery, Alejandro Garnacho'nun Villa'dan ayrılmak istediğini doğruladı; oyuncu Bayern Münih'e önerildi - talkSPORT",
+      "from": "Basın / RSS",
+      "to": "Bayern Munich",
+      "team": "Bayern Munich",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Global Transfer",
+      "time": "26.12 18:50",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZjkwQTMxMzdXVTFhYVRZWFNDYjZCckdLZm90clk5Q0IxcnVaT1M1ZUFOUnA1NjQwWXRrNkg3YWYyQW5wZzh6TlEzc3NYcmtRV1BZdVJDc1RaV2lQalhYVFRXTXFzQWxZalp3b3VIZ0FGVFJVMGZLNnZkVlhFSUdZX2dPSElnTTBqMnROOXVvRDgxZk9NaGpOZmVVeWFYMDQ?oc=5"
+    },
+    {
+      "id": 567838665,
+      "type": "news",
+      "player": "Arsenal sources react to Vinicius Junior Real Madrid contact claims - TEAMtalk",
+      "player_tr": "Arsenal kaynakları, Vinicius Junior'ın Real Madrid ile temasa geçtiği iddialarına tepki gösterdi - TEAMtalk",
+      "from": "Basın / RSS",
+      "to": "Arsenal",
+      "team": "Arsenal",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Global Transfer",
+      "time": "26.12 12:37",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWhlcXQ3RENsVndfaGJvUm8yclM0eW1zeERnWllOX0NKdjhfQ25NMzZCVV9fWlJIZzdhV2tfNU9JTDFnQWxGY3E2czlKWkFwclN4UkU0ZWxjckotdDVqbTVSZzRKVUhlbTlQWl9RcFNvWnY3R2tkQUREWGpnYllweEJtSmtvSnlFR09tdnRaZzFfeFZZNWpv?oc=5"
     }
   ]
 }

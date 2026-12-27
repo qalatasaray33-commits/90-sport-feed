@@ -35,9 +35,9 @@ EXCLUDE_WORDS = [
     "tenis", "güreş", "boks", "yüzme", "ralli", "formula",
 ]
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "User-Agent": "Mozilla/5.0",
     "Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
-    "Accept-Language": "tr-TR,tr;q=0.9,en-US;q=0.8,en;q=0.7",
+    "Accept-Language": "tr-TR,tr;q=0.9",
     "Referer": "https://www.google.com/",
 }
 OUT = Path(__file__).resolve().parent.parent / "data.json"
@@ -68,4 +68,75 @@ def pick_team(title):
 
 
 def is_football_relevant(title, link, team):
-    
+    text = f"{title} {link}".lower()
+    if any(w in text for w in EXCLUDE_WORDS) and team == "Genel":
+        return False
+    if team != "Genel" or "/futbol" in link.lower() or "transfer" in text:
+        return True
+    return any(w in text for w in FOOTBALL_WORDS)
+
+
+def fetch_one(source, url, cutoff):
+    req = urllib.request.Request(url, headers=HEADERS)
+    out = []
+    try:
+        raw = urllib.request.urlopen(req, timeout=15).read()
+        head = raw.lstrip()[:200].decode("utf-8", errors="ignore").lower()
+        if "<html" in head or "<!doctype html" in head:
+            raise ValueError("HTML dondu")
+        root = ET.fromstring(raw)
+        ns = "{http://www.w3.org/2005/Atom}"
+        entries = root.findall(".//item") or root.findall(f".//{ns}entry")
+        for i, el in enumerate(entries):
+            title = clean(el.findtext("title") or el.findtext(f"{ns}title"))
+            link_el = el.find(f"{ns}link")
+            link = (el.findtext("link") or (link_el.attrib.get("href", "") if link_el is not None else "")).strip()
+            raw_dt = el.findtext("pubDate") or el.findtext(f"{ns}updated") or ""
+            dt = parse_dt(raw_dt)
+            if not title or not link or (dt and dt < cutoff):
+                continue
+            team = pick_team(title)
+            if not is_football_relevant(title, link, team):
+                continue
+            is_tr = any(w in title.lower() for w in TRANSFER_WORDS)
+            tr_tz = timezone(timedelta(hours=3))
+            t_str = dt.astimezone(tr_tz).strftime("%d.%m %H:%M") if dt else ""
+            out.append({
+                "id": abs(hash(f"{source}:{link}:{i}")) % 900000000 + 100000000,
+                "type": "transfer" if is_tr else "news",
+                "player": title[:140],
+                "from": "Transfer / RSS" if is_tr else "Basın / RSS",
+                "to": team,
+                "team": team,
+                "tier": "official" if source == "TRT Spor" else "rumor",
+                "fee": "Transfer haberi" if is_tr else "Kulüp haberi",
+                "source": source,
+                "time": t_str,
+                "url": link,
+            })
+        print(f"[OK] {source}: {len(out)}")
+    except Exception as e:
+        print(f"[WARN] {source}: {e}")
+    return out
+
+
+def main():
+    now = datetime.now(timezone.utc)
+    cutoff = now - timedelta(hours=72)
+    seen, items = set(), []
+    for source, url in FEEDS:
+        for row in fetch_one(source, url, cutoff):
+            if row["url"] not in seen:
+                seen.add(row["url"])
+                items.append(row)
+    items.sort(key=lambda x: (0 if x["type"] == "transfer" else 1, 0 if x["team"] != "Genel" else 1))
+    if not items:
+        print("[WARN] Kayit yok, mevcut data.json korundu")
+        return
+    payload = {"updatedAt": now.isoformat(), "items": items[:120]}
+    OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"[DONE] {len(payload['items'])} kayit")
+
+
+if __name__ == "__main__":
+    main()

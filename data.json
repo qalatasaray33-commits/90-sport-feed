@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-29T05:48:48.940111+00:00",
+  "updatedAt": "2026-12-29T07:10:31.974227+00:00",
   "items": [
     {
-      "id": 117241209,
+      "id": 624780356,
+      "type": "transfer",
+      "player": "Beşiktaş'tan şampiyonluk hamlesi: Taraftarı heyecanlandıracak transfer - Yeni Şafak",
+      "player_tr": "Beşiktaş'tan şampiyonluk hamlesi: Taraftarı heyecanlandıracak transfer - Yeni Şafak",
+      "from": "Transfer / RSS",
+      "to": "Beşiktaş",
+      "team": "Beşiktaş",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "TR Transfer",
+      "time": "29.12 09:18",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcGhaYUV6dkk0dWVfUDMwOTY2MVFnbXJ6WnZSV3pGMHpLcUduUnNWT0RMOFM3Ul9qMEhQUk5YNW1WZmh0MzVOb25mRkkzdTc4UEYxV3VMSk9CdkZhYkdRWGpMeWE2VmRnbldrS2lydXEzY0tzVXQ0d1Q3SS1XX2pickpZRy1XTTZJZnlTVWlhSTdBVjBLbmVpNXI2ZW5BX1Q2aHV6aXNXTjk3OHc?oc=5"
+    },
+    {
+      "id": 120784418,
       "type": "transfer",
       "player": "Madrid'de dev transfer yarışı! Beşiktaş, Fenerbahçe ve Galatasaray'dan Diaz atağı - A Spor",
       "player_tr": "Madrid'de dev transfer yarışı! Beşiktaş, Fenerbahçe ve Galatasaray'dan Diaz atağı - A Spor",
@@ -16,7 +30,7 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNTlDRkkzWUtxMlgwS040amJTOE9peWpFbUxvV09pa3RERFVTdkVxX2JYcHYtMWp3bGRtUS1JS1hZY1hLSDJKYktIRTJIZVN5RXRSMTdmekh2T1pDWVdQVWpjWGZfSE1hblFaQV9Bb19oblhwdmhSMFdLOUxWVUpjOHI3dFVBS0lOWkZNWEFyQ3A1TWRVM1l5NWtrYzFrbnBncHJKZ1lwTU5ZR0VqVXhqWVJCZTZibW1UWUMzYdIBwgFBVV95cUxOZl85UHFYRHVhSUtBSFNfcE5LbkstZ1J6Ujcyc2ZaMWpvU2hZQnZ3Y0tYY0pxdzgwV0dGSGhvVjZwcXNmT3dNTmZzT29xYWRHSTIzYXg2LVJxQXlzZkFwQkRBa1JqVFVnYUZjZXN1aWp3U1JtZGpLUU1wWW5iVnhmVElDeHVYTWpwaHhTOGllR0FsZWN2RU5zNFhCcjd0bDV0b3lFN2xFMmxQSXdjUkFKenRtUXRWN0NWWUtRdDFlbWV6QQ?oc=5"
     },
     {
-      "id": 245407465,
+      "id": 410865971,
       "type": "transfer",
       "player": "Fenerbahçe'den forvete gol makinesi! İstatistikleri inanılmaz | Transfer Hattı - NTVSpor",
       "player_tr": "Fenerbahçe'den forvete gol makinesi! İstatistikleri inanılmaz | Transfer Hattı - NTVSpor",
@@ -30,35 +44,7 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVlNZU1pURWlYMVBYX3hkX3lYVjRKRkNPLXl3dU1SOEpoVEFQVzcwbldmUGkxMGh5N1VmQlhRSG1OZE5RYm1jVklGRTNhSVZYczE5ZDBDN3BMX0pPQVAwbmtFZFZhdU41UGs0eWhfZ1NCUVZKd09GNGFKTE96RS02bUhGN2xvTzdpcjA4MnhVLWxtVmRrWnJrVlBEYXlVbXdzaERuUjJkams5eW1YVy1KZEJfQ29LQzRmRWtR0gHAAUFVX3lxTFBDb3FKc0hpWm9PbUZtNzhXaGk4ZVAtaW5GSHRlYTFsT0pJN285VnJMNGdYaWtQbU9jSkRwdkpBVWdzLWdPUDVtTnJaUEV5ZzZzU3hEbVMzX2Ryenc5czlvQmU1czh1ZmNXcjg2VVlSZEI5cUpiVEVtRGNvZ2JhcGxlVkVjaVpHc194aWRNZEwtYXhOTTV3VDZxTXZWMmNBX0d3aG1SWk5tbkFhckdrLUZTQ0hYbEwyaFNRcFBqS3Mzbg?oc=5"
     },
     {
-      "id": 612420622,
-      "type": "transfer",
-      "player": "Beşiktaş Fenerbahçeli yıldızın peşine düştü: Transfer görüşmeleri başladı - Yeni Şafak",
-      "player_tr": "Beşiktaş Fenerbahçeli yıldızın peşine düştü: Transfer görüşmeleri başladı - Yeni Şafak",
-      "from": "Transfer / RSS",
-      "to": "Fenerbahçe",
-      "team": "Fenerbahçe",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "TR Transfer",
-      "time": "28.12 10:39",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTWJHZzBwOEhyN19RbGM1R05DaWxxcU1lOXdOaXNCYkp4XzlqVUZUcjhSUGdMbUwzMUlkVzFjTS1kaEVFczI5NnVBRDk5ZDZUaDRsdHZnRTJkQmhwVW5zcVJ3OERURzlRcWZoNjY5Q3MzSGNHcVUtNUI1VkRmNDY1UjhPQzZCZlREWWNWaWhwQ0l4dmZEVVFyTE9Za3gxZU1uTnFRR0lUYzY2YXpMRWRBTA?oc=5"
-    },
-    {
-      "id": 716528090,
-      "type": "transfer",
-      "player": "Yüksek Yıldırım duyurdu! Samsunspor'da transfer başlıyor - Fanatik",
-      "player_tr": "Yüksek Yıldırım duyurdu! Samsunspor'da transfer başlıyor - Fanatik",
-      "from": "Transfer / RSS",
-      "to": "Samsunspor",
-      "team": "Samsunspor",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "TR Transfer",
-      "time": "28.12 10:55",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWW9RbjVBMV9TRnBLeVozTlNZbHZyOGhkT2VNMFdJa0p6TmhEcDgtVVRuZjRoSXUtMVMzeFB3THZVNUVkeTFPaDRqbjVoUXdha3JxQVNBdnNkUFZWS3NRQzBmYjZlWmJPZzZIeTBJNWdMOGJENTRUancyX2hxVHZHbXo2YlFKd2pWOC1kZ2x5YUJnR3RBWGVGdDFvVG9vODA?oc=5"
-    },
-    {
-      "id": 362243007,
+      "id": 889465565,
       "type": "transfer",
       "player": "Trabzonspor'dan Scott McTominay hamlesi! Napoli'nin istediği bonservis dudak uçuklattı - CNN Türk",
       "player_tr": "Trabzonspor'dan Scott McTominay hamlesi! Napoli'nin istediği bonservis dudak uçuklattı - CNN Türk",
@@ -72,7 +58,35 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbjBBU2pIc3NWMkpySnpqbDY5Ul94VlljWUtNY1ZqMGo5Z0ZNNU13Zk8zd1NoLTJXUXBFNHlUUG1QdlJIUERDdDluWUhRYWo2Ym4yX1lCRFFYWGVIVDhLc2prbVZ3MUlXbG5Gc21DSEhlUkU0WC00a0pPMG9yeE1LQ0t4Yk9LdnRSOVVWdGJLUlFqVnIyTnJHSlV3S3ZuWm40V2lrckdrLVVFa1QyV29ZUXFWYVF4WUVzZUp2VVp4TE43TmdiRmc?oc=5"
     },
     {
-      "id": 380296435,
+      "id": 905995138,
+      "type": "transfer",
+      "player": "Yüksek Yıldırım duyurdu! Samsunspor'da transfer başlıyor - Fanatik",
+      "player_tr": "Yüksek Yıldırım duyurdu! Samsunspor'da transfer başlıyor - Fanatik",
+      "from": "Transfer / RSS",
+      "to": "Samsunspor",
+      "team": "Samsunspor",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "TR Transfer",
+      "time": "28.12 10:55",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWW9RbjVBMV9TRnBLeVozTlNZbHZyOGhkT2VNMFdJa0p6TmhEcDgtVVRuZjRoSXUtMVMzeFB3THZVNUVkeTFPaDRqbjVoUXdha3JxQVNBdnNkUFZWS3NRQzBmYjZlWmJPZzZIeTBJNWdMOGJENTRUancyX2hxVHZHbXo2YlFKd2pWOC1kZ2x5YUJnR3RBWGVGdDFvVG9vODA?oc=5"
+    },
+    {
+      "id": 541695443,
+      "type": "transfer",
+      "player": "Galatasaray’da gece yarısı transfer hareketliliği: Yönetim kararını verdi - Yeni Şafak",
+      "player_tr": "Galatasaray’da gece yarısı transfer hareketliliği: Yönetim kararını verdi - Yeni Şafak",
+      "from": "Transfer / RSS",
+      "to": "Galatasaray",
+      "team": "Galatasaray",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "TR Transfer",
+      "time": "29.12 09:33",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVW11RG5iWXpYeWtlaFU0aFRKOWNUM1NDbm5ZZjA5UkpmUzNQdzhRbjhxd0dfZTFveFd6d1dITXNtWmZ3RUVfbzluUjJJemZmQWR6anZyNkNsRE0tbTJXZTl2UWZnaFNUZmVpSkpCcEw0WnZyS2R1anJuTENlT1k3WGN0TXd6OWNOTWU2UkVsUmNaZmNqNmhIODZHYktDd0M5RG9wUTlkTkJjWWpUWmF5OE9EaV9iNkZ6?oc=5"
+    },
+    {
+      "id": 433998244,
       "type": "transfer",
       "player": "Hadj Moussa'da işlem tamam! Beşiktaş'ın teklifini kabul etti - NTVSpor",
       "player_tr": "Hadj Moussa'da işlem tamam! Beşiktaş'ın teklifini kabul etti - NTVSpor",
@@ -86,35 +100,21 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbk5SMVUwempkNUxfYTNZY3JvcGduVzE2QVdTd0RkampTN3BvYzF5LUpTbVoteXdocllMQ01sRU5LRjFVWFhKdWY4QW00djMzUUhRQUpBQ0JGNDgyV0FYdkFlZmh6b3lOc3FXNUV2NDRYTFJBT0FVT0tod0JDM2dMOHhSSmVqZlZfV1RrbUsweHdRRFpDRmxaNm15MmRMVW93TTRHTtIBqgFBVV95cUxPRXdmM0NpZkFrX0Z0X3VWeWtrcDdWQ2cyZWw1NEItYno3UGpWVGhHWm5URzdoTm16MGdyZnV2ZXBqWVkwaTdxR3duWW5RaUNCNlVHQlJ4QUZJdXNhblg0Z3VXOTd4X2UxWUNicHN4U3dxaUZHaDZUX2pYWXFZeXVMeGJ6QVp6VHl4THBHYUJ3aTNpWWN5N0ZwaFFMN3ZubEk1dEhkRllRa2x0dw?oc=5"
     },
     {
-      "id": 538269959,
+      "id": 592349352,
       "type": "transfer",
-      "player": "Fenerbahçe'ye transferde kötü haber: Takımıyla sözleşme imzaladı - Yeni Şafak",
-      "player_tr": "Fenerbahçe'ye transferde kötü haber: Takımıyla sözleşme imzaladı - Yeni Şafak",
+      "player": "Beşiktaş Fenerbahçeli yıldızın peşine düştü: Transfer görüşmeleri başladı - Yeni Şafak",
+      "player_tr": "Beşiktaş Fenerbahçeli yıldızın peşine düştü: Transfer görüşmeleri başladı - Yeni Şafak",
       "from": "Transfer / RSS",
       "to": "Fenerbahçe",
       "team": "Fenerbahçe",
       "tier": "rumor",
       "fee": "Transfer haberi",
       "source": "TR Transfer",
-      "time": "28.12 16:27",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTG1jOUVMSU5TQVhhejR2VlNIVHZ6bGl5RGtCc2lGd0NCVTBWZW92MWowaV9ZZ0dnTUZsNHVneWlURVp5ZmFmUFpWZ2N0U05OSTlja2dYOVN6ejU5NFlzSVRncFFxcGsxSElfYldiSWNGS21GU3BDYjA3aV9DUTJxY3ZST1lkV1VSc1UyNERESS0zZ1o0LVpZZFMzb0hPMjRNOG5ONVI3NVFWTzBm?oc=5"
+      "time": "28.12 10:39",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTWJHZzBwOEhyN19RbGM1R05DaWxxcU1lOXdOaXNCYkp4XzlqVUZUcjhSUGdMbUwzMUlkVzFjTS1kaEVFczI5NnVBRDk5ZDZUaDRsdHZnRTJkQmhwVW5zcVJ3OERURzlRcWZoNjY5Q3MzSGNHcVUtNUI1VkRmNDY1UjhPQzZCZlREWWNWaWhwQ0l4dmZEVVFyTE9Za3gxZU1uTnFRR0lUYzY2YXpMRWRBTA?oc=5"
     },
     {
-      "id": 653450638,
-      "type": "transfer",
-      "player": "Fenerbahçe'den transfer sürprizi: Emre Belözoğlu eski Galatasaraylıyı listeye ekledi - Yeni Şafak",
-      "player_tr": "Fenerbahçe'den transfer sürprizi: Emre Belözoğlu eski Galatasaraylıyı listeye ekledi - Yeni Şafak",
-      "from": "Transfer / RSS",
-      "to": "Galatasaray",
-      "team": "Galatasaray",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "TR Transfer",
-      "time": "28.12 10:29",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQkdwbzRFTGNRNlJydXFsTVhHSEZBdWtTQ3l0Y2dieXhoczhRQm1iQXRQNWtxNE41R0NZNkVnVmZjYWdXZEF5ZnBxNkp2RVNGdHNKcnBJaHJhV3NQd0p0Q0hEM1RCaTV4aVpEcnJLWlhSaFgxQmpFTTFQZ3kzaFJVSzFxUndzMThqYVc1NlBnUFlwV3hWWl9nUVM2eThBVnBsR3FOcXp4eXRpWVNfRnpSMmdnOGxOdENHZk9OYjR4RkY2b3BrbHo0?oc=5"
-    },
-    {
-      "id": 525719925,
+      "id": 102189249,
       "type": "transfer",
       "player": "Fenerbahçe'de Mert Hakan Yandaş ile yollar ayrıldı! Duygusal veda - Hürriyet",
       "player_tr": "Fenerbahçe'de Mert Hakan Yandaş ile yollar ayrıldı! Duygusal veda - Hürriyet",
@@ -128,7 +128,35 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOEJzU2ppMEM1dF95S3FzeU1CRW5UQy1zR2hBVFNBRmNQd2UwaWtzVTVVS3kwWXlMazQ0YWh2YjVJQ3NKNU5HNnltNUQ3bmVwMjhUME41YnF3V0ZLYmJPTGdINjN5aWd1X3IzX29kY1kyWGU0eW1yaGIxUnFybF9yTmplWDV5Z3Z1b2ZHUlBiWklzSU81M2RTOXpfNm8?oc=5"
     },
     {
-      "id": 548816960,
+      "id": 322269239,
+      "type": "transfer",
+      "player": "Fenerbahçe'ye transferde kötü haber: Takımıyla sözleşme imzaladı - Yeni Şafak",
+      "player_tr": "Fenerbahçe'ye transferde kötü haber: Takımıyla sözleşme imzaladı - Yeni Şafak",
+      "from": "Transfer / RSS",
+      "to": "Fenerbahçe",
+      "team": "Fenerbahçe",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "TR Transfer",
+      "time": "28.12 16:27",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTG1jOUVMSU5TQVhhejR2VlNIVHZ6bGl5RGtCc2lGd0NCVTBWZW92MWowaV9ZZ0dnTUZsNHVneWlURVp5ZmFmUFpWZ2N0U05OSTlja2dYOVN6ejU5NFlzSVRncFFxcGsxSElfYldiSWNGS21GU3BDYjA3aV9DUTJxY3ZST1lkV1VSc1UyNERESS0zZ1o0LVpZZFMzb0hPMjRNOG5ONVI3NVFWTzBm?oc=5"
+    },
+    {
+      "id": 263733111,
+      "type": "transfer",
+      "player": "Fenerbahçe'den transfer sürprizi: Emre Belözoğlu eski Galatasaraylıyı listeye ekledi - Yeni Şafak",
+      "player_tr": "Fenerbahçe'den transfer sürprizi: Emre Belözoğlu eski Galatasaraylıyı listeye ekledi - Yeni Şafak",
+      "from": "Transfer / RSS",
+      "to": "Galatasaray",
+      "team": "Galatasaray",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "TR Transfer",
+      "time": "28.12 10:29",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQkdwbzRFTGNRNlJydXFsTVhHSEZBdWtTQ3l0Y2dieXhoczhRQm1iQXRQNWtxNE41R0NZNkVnVmZjYWdXZEF5ZnBxNkp2RVNGdHNKcnBJaHJhV3NQd0p0Q0hEM1RCaTV4aVpEcnJLWlhSaFgxQmpFTTFQZ3kzaFJVSzFxUndzMThqYVc1NlBnUFlwV3hWWl9nUVM2eThBVnBsR3FOcXp4eXRpWVNfRnpSMmdnOGxOdENHZk9OYjR4RkY2b3BrbHo0?oc=5"
+    },
+    {
+      "id": 338023073,
       "type": "transfer",
       "player": "Romelu Lukaku Fenerbahçe'den ayrılıyor: Transferi açıkladılar - Yeni Şafak",
       "player_tr": "Romelu Lukaku Fenerbahçe'den ayrılıyor: Transferi açıkladılar - Yeni Şafak",
@@ -142,7 +170,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFFWOUV4RUxydTY4OHh0T2pnZ202eXdNWkpmUlhKdkNQZWVyeU1VNUpaUXY3WkhDNEV0bGZYeTBHcWp1UmtGQUdRc2xrem9nQnA0TkJhbm5WeE9iTjRHaklldURsa0lLTXBjQThQb2gwX0pSb2dUS2ctTFBiZDRRQVlTZGFjeW9XdTVWT0FUanlod1lURW5oZ29sWXJlQ1VYSVZCRk9rc0M?oc=5"
     },
     {
-      "id": 400484348,
+      "id": 641573289,
       "type": "transfer",
       "player": "Fenerbahçe’den sürpriz transfer: Genç yıldız için harekete geçildi - Yeni Şafak",
       "player_tr": "Fenerbahçe’den sürpriz transfer: Genç yıldız için harekete geçildi - Yeni Şafak",
@@ -156,7 +184,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRjBrb2dZM1UxNUFtTXAzajBTWld3eUtYYTkwWHlNbTZOT1Q0ZHFBQkRKU1BBWnlheWdnNkxXajVKWlp0STUyMUZGdUh5clExMkVzWlA3SktFX1hiUXNnb3h1OFBqN2xZVno0QlBVb0lNUGNkalN6LUI1bTJHUFdiYzUyU0JsOFlGVzFKZkMtNWM0TTR3czJ0eXoyd0lwdTBRYnVBRlRR?oc=5"
     },
     {
-      "id": 251208745,
+      "id": 252263464,
       "type": "transfer",
       "player": "Samsunspor Başkanı Yıldırım'dan gece yarısı transfer mesajı - Yeni Şafak",
       "player_tr": "Samsunspor Başkanı Yıldırım'dan gece yarısı transfer mesajı - Yeni Şafak",
@@ -170,21 +198,7 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVlo4WmsyU1JKeEx3OWFZa3RDSmFvV2pudWFFZVpsYnZTVDdxOTQtTElTQ2V6Z0V6U0p6YjJRQVdKTkZNNWZlSXVSSThjVEhPVjRfVk5zSUQ3U1pMNlRCR3BzYnFXTVdQSl9USXJ0cUNabjBpb3d1di1FQnRLOWMxZ3NlVGJiQjdBS3M1Q1lkV1N1Qktad1FndXZuZ1dMUQ?oc=5"
     },
     {
-      "id": 248708595,
-      "type": "transfer",
-      "player": "Fenerbahçe'den transfer ısrarı! Tam 30 milyon Euro istendi - Sabah",
-      "player_tr": "Fenerbahçe'den transfer ısrarı! Tam 30 milyon Euro istendi - Sabah",
-      "from": "Transfer / RSS",
-      "to": "Fenerbahçe",
-      "team": "Fenerbahçe",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "TR Transfer",
-      "time": "28.12 09:04",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQblNrb1g5NWZ6d0dOMXZkc1FPTlg5M3U2STRtUXNtbm9CZjJzenFTWnNnZnhsRGp3MWdHR1lsRWVtY1hZZlFzNmZaMm5ER1hzTzlpQ0djcFpnZjhvZnZfY1NLall3MS15SXVRTW1SaENzeDl5cjZEbmRNREZOWVVId3R0YmJVd0NkaGU1OWZUY19sb2R2SzREdHE4WFZXTDVWcVB2bHhDSdIBqgFBVV95cUxNT1NmaUkzMDVnYXR0VmxuZVkwSkRIS1RHa200NHFyLWhNV3g0WERmSEhYNy1heEw4amZ3ODg3UEdhOEx5dXZTT0pjcWRyTjJ4Q1V4bjNMWjVTWnYxNFdNVm5nbTRMUFBfdldvVkw2N0dEcWtsclVqTTVWWEM0eTM2OVk5Y0pEZlRrWnhMaU5OVUsyOExGUW5oQ180NWpvVTZZbGpRdkRjVzZkdw?oc=5"
-    },
-    {
-      "id": 522327569,
+      "id": 944046077,
       "type": "transfer",
       "player": "Trendyol Süper Lig 17. hafta programları açıklandı - Trabzonspor Kulübü Resmi Web Sitesi",
       "player_tr": "Trendyol Süper Lig 17. hafta programları açıklandı - Trabzonspor Kulübü Resmi Web Sitesi",
@@ -198,7 +212,7 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbWNKekFOY1N3VzE0OUZtczdQVGxVbFlKWlZrSERadmotbXYwb3VxWkF6SGR1TXF0eGZsYVRTSW4xTXRrUXBVYVFiMllpaDBfLXFQQURTc1ZIVjlyNm9EUnZtaFhMbF9hd0FTa2pBRjRURndnVDc1T2JXQnByN0hmM0ZubncxTHZkNWVSVC1yanZIM3JMTHZSQnZNZ0M?oc=5"
     },
     {
-      "id": 906699686,
+      "id": 444315984,
       "type": "transfer",
       "player": "Ara transfer dönemi ne zaman başlıyor, ne zaman bitiyor? Galatasaray, Beşiktaş, Fenerbahçe, Trabzonspor son dakika transfer gelişmeleri - Fa",
       "player_tr": "Ara transfer dönemi ne zaman başlıyor, ne zaman bitiyor? Galatasaray, Beşiktaş, Fenerbahçe, Trabzonspor son dakika transfer gelişmeleri - Fa",
@@ -212,7 +226,7 @@
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORlU2OEN6RGVyZXNEYnZWRGlQRW5meFZwNzl0OUJ5eE5SOF9hS2NGcW4weDk0dmZNSGNnMThUNV84UlI5Z19mTVlVUU9yZUg3aDRwb0FndF9kTEZnYTV2RVBRWUI4SkFWYmN5YWFjTkF4NDFMWlhmNnNZNXl6eUhUcWtiTDMtdWZVMDJ2RmdadmxIQzdJNDkzTFFENXB0VEJFX2pnM1cwZ2dpVkVnVnh6NER6T0VoUTZyTkpJc0RpempNZEtsVHNuM3V6eTB3Q28zbkJLS3lBOW5CYWhHN0o5UGJkQk50aDZkMFE2STQycGhNZGlO?oc=5"
     },
     {
-      "id": 938323715,
+      "id": 551995159,
       "type": "transfer",
       "player": "Süper Lig devinden Scott McTominay hamlesi! Bonservisi belli oldu - Trabzonspor - Spor Haberleri - Milliyet",
       "player_tr": "Süper Lig devinden Scott McTominay hamlesi! Bonservisi belli oldu - Trabzonspor - Spor Haberleri - Milliyet",
@@ -226,35 +240,21 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaGhlcVN2RkhHR1o1MTFrT2xnd0lwTk13Yklmb0lSaVlmM216SWlhWWZJdDJFRHdjUE9PWG55aHlzSHhDeTRsbWVCNDg3X3NkS2NEc0Q0QmdBbnZTcGVkMXlmcWpKNFltYmczajJhaTBlZG9OVzBwX3B3MDNoLVNXT3BUek8xWGZNeGhEbUg0Q09OOUlGdngzSDF0Z1JZY294cHFVQWpBcmJSU2s?oc=5"
     },
     {
-      "id": 554244126,
+      "id": 208126900,
       "type": "transfer",
-      "player": "Görüşmeler başladı: Süper Lig takımı, Galatasaraylı genç yıldızı istiyor - T24",
-      "player_tr": "Görüşmeler başladı: Süper Lig takımı, Galatasaraylı genç yıldızı istiyor - T24",
+      "player": "Beşiktaş ve Galatasaray transferde karşı karşıya - NTV Haber",
+      "player_tr": "Beşiktaş ve Galatasaray transferde karşı karşıya - NTV Haber",
       "from": "Transfer / RSS",
       "to": "Galatasaray",
       "team": "Galatasaray",
       "tier": "rumor",
       "fee": "Transfer haberi",
       "source": "Süper Lig",
-      "time": "28.12 16:44",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUHRMLWJfY2NlM2VIYzNGb2xKbzhsMTBCUklHYV9ZcktPMWszOExHM2hQSHM1V2FXWEZBRGlUMU5aSDlzWmVjMFAxUlNiZ01yZUFDWE9QYXhXeHlNUENrcFVFOVVYS0oxUWRaUy1NNWNUNFBCZ3plaWxlZkRlRGU2VjFPT1dtUXB0TG9WUEd6V2tMakF6Ml9wTTVjTmZIeDdfWTJvMQ?oc=5"
+      "time": "29.12 08:39",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdzJvX2VMbjNRSFd6OUlpM1k4Rms5Y205TGIzVXJQd1JBYkhhTjVXalJoWERkY29FdHg4RnRkcTh1VHd3bkdpSE5raFFYQ0pPYWlkV0tSN09LR1RpQzRXLVBXLTh0a3pBX2xmSjQ2OWMzWUFNc2lpbmRlMGFvb0VJcGF4NkJ4eldMN1A4Sm9BTExwODVYZmhUbWtKMA?oc=5"
     },
     {
-      "id": 399012059,
-      "type": "transfer",
-      "player": "Matvey Kislyak transferinde iki engel çıktı - Galatasaray'ın planı sekteye uğrayabilir - Transfermarkt",
-      "player_tr": "Matvey Kislyak transferinde iki engel çıktı - Galatasaray'ın planı sekteye uğrayabilir - Transfermarkt",
-      "from": "Transfer / RSS",
-      "to": "Galatasaray",
-      "team": "Galatasaray",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Süper Lig",
-      "time": "28.12 18:33",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSHJZQkdVa3dOVXZqMnVtZVU0WVJBNUUwY2NzM3hFcW8tZVhaclhuS19TTlFFWjhkTUcxYmZoam5BTWZMb1hZeFJtbmpKX1kyaUZOdDl0Q3VtTjhIa3VYU1BLQkVqQ2U4VFhZbk4zUW9UelV1TlQ4ZXc4N1hIYmJkM0hWWnU1RW1keXo5Vk1XcG1BV0FuT1MzcnZEZHpOT05KREZ1cFM1NDd3RVdhWkZrdHZGZTkwU29UWWJ1SzgydFI2RkNHbXFuRmlaUEI1UQ?oc=5"
-    },
-    {
-      "id": 176355445,
+      "id": 130152786,
       "type": "transfer",
       "player": "Beşiktaş, Fenerbahçe ve Trabzonspor isteyince apar topar imza attırıldı - Nefes Gazetesi",
       "player_tr": "Beşiktaş, Fenerbahçe ve Trabzonspor isteyince apar topar imza attırıldı - Nefes Gazetesi",
@@ -268,7 +268,21 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdHFTRnNvMXMxaFlvMGhDNldBN3lkQThkODFtNTBYcEZ3X3MxMXd5bE9DRm9OZl9yX0R1cEt5ZGdNREhQY3ltRHZJRWpKR0k5LWpGYlpaU1oxVUJvOWZVX0tBTkQ0YUJqOUF3T2pWOWVoVld0VUpKbnRsX2wyWklPalZTWUg4VUxGVFdkeXc5MWhFYzRvMFhvdHhwWlgwVlAyT3BsTQ?oc=5"
     },
     {
-      "id": 559122523,
+      "id": 609737620,
+      "type": "transfer",
+      "player": "Matvey Kislyak transferinde iki engel çıktı - Galatasaray'ın planı sekteye uğrayabilir - Transfermarkt",
+      "player_tr": "Matvey Kislyak transferinde iki engel çıktı - Galatasaray'ın planı sekteye uğrayabilir - Transfermarkt",
+      "from": "Transfer / RSS",
+      "to": "Galatasaray",
+      "team": "Galatasaray",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "Süper Lig",
+      "time": "28.12 18:33",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSHJZQkdVa3dOVXZqMnVtZVU0WVJBNUUwY2NzM3hFcW8tZVhaclhuS19TTlFFWjhkTUcxYmZoam5BTWZMb1hZeFJtbmpKX1kyaUZOdDl0Q3VtTjhIa3VYU1BLQkVqQ2U4VFhZbk4zUW9UelV1TlQ4ZXc4N1hIYmJkM0hWWnU1RW1keXo5Vk1XcG1BV0FuT1MzcnZEZHpOT05KREZ1cFM1NDd3RVdhWkZrdHZGZTkwU29UWWJ1SzgydFI2RkNHbXFuRmlaUEI1UQ?oc=5"
+    },
+    {
+      "id": 444017720,
       "type": "transfer",
       "player": "Trabzonspor'da ilk ayrılık resmileşti! Sezon başında imza atmıştı, veda etti - NTVSpor",
       "player_tr": "Trabzonspor'da ilk ayrılık resmileşti! Sezon başında imza atmıştı, veda etti - NTVSpor",
@@ -282,7 +296,7 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORlh5SHhsWDZBTVh1WTQ3UWM5dkZQRTUzV2ZMa0xuOEdOd24xcHBsb0pPV3l6MjhuemRLRlNHV1VfbFd5djBZemZYbHNxTUgtalhBWE1FRjBfLVhlc2U2a3ExeTloeGcyaWZ0a1ZYYzlMRVY3TmFhQUpvNUhlWkRDWUhPMTBiZFpWWWdCQnNCVXpMSDRuZWllRzNJcVBQSlhRRFBtWXR1RVZKLThqaFpHcWNKUzfSAboBQVVfeXFMUE5CT3FHWGpzbUk3bGYxbHJLUGFTN2g2LURIRTFMcEtFbWd3cGh6R21CcUhEbXZsQkw5U3NIQTBGcmJvUlNmakZsZUVFNmNkN29OS2RwSEdBNkZHbnU3SHhkNURjUS04Si1tbVlyZHM1eUZxdjEzYVhzU0NyYmc5UUhVM3dvM0d1X3NZVkhsTmxnbGZLVzd5WEJ1OFJtSWwzbnE3WEduSEZtZm1iNHczZDVpS2cyTkhPNmt3?oc=5"
     },
     {
-      "id": 958007291,
+      "id": 661913631,
       "type": "transfer",
       "player": "Okan Buruk transfere onay verdi! Galatasaray yönetimi forveti Suudi Arabistan'dan getirecek - A Spor",
       "player_tr": "Okan Buruk transfere onay verdi! Galatasaray yönetimi forveti Suudi Arabistan'dan getirecek - A Spor",
@@ -296,49 +310,7 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMmhMRkNCWHBTWHZlZ2ZYbHJDUmNJY3YwT0pzTHpMN2tDNzFwTHQzSjJaeDJpaXZMenl4SC1HQXNySFJxVFNwbUxzNDlNdjhiRFdjdUJqSEVfN2xQTTFjQmJYM09XRVdpOEJ4c2FyU20tTUxaejZicncxeS02N2ZmaTRacC1MSXRFeGE5Wi1adG1NMEk2TFhJVkZaMU9sdk1sT0xDdUE0RFpSVFc5em9FYVotaTJzZ0ZxZTRmT1NCZVdNVjJ2cjgxSkJWd2laNnd0aFFV0gHYAUFVX3lxTFBRZ0w5dDJyX1M5eDl6Vl9rUC1ranJ4RXBsM3ctbGhha3cyU0tRUGN3OU9GTTY2Qno4WWUxVkh6MnhGUjZrRm9JOW1ra3RaSnYxRDZyVEFpTU9BSTZQS1NsQkFoVXlyNlJnOE1fZWZHR1JfbllpeTVGVHI2RHJseS1ieDlweGY1YkpBZS1BN1VwUEw1UW9HYmk4WjVnRnl4dkRxT3pjOTd3YWJqSVREc0dEMTV2QmVVUEZOa0JSeXJ1WF9uVWxLMm83RllsUjFmUkh0cFd5Ujhrdw?oc=5"
     },
     {
-      "id": 171431026,
-      "type": "transfer",
-      "player": "Beşiktaş yeniden harekete geçti! Kulübü bu rakamın altındaki teklifleri kabul etmeye hazır - NTVSpor",
-      "player_tr": "Beşiktaş yeniden harekete geçti! Kulübü bu rakamın altındaki teklifleri kabul etmeye hazır - NTVSpor",
-      "from": "Transfer / RSS",
-      "to": "Beşiktaş",
-      "team": "Beşiktaş",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Süper Lig",
-      "time": "29.12 01:04",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcXFpTGpqV3ZjOFhLV2hDS015cDVya2ZtNzNsYmNiR2M0TkFuUno3VW9mN2NNOTl2STJuVVpVZ3Bvd1FzczBtdzhWd3lRbjVGdWRfVWx2cmh4NDd0NXBIZWpKZldUcUtHVG5yZ1BwZlpCdlIta2R1Z25GemtVX2VCNVAtMVNBQXVZTWN0N2F2SDRRQTFpUjFpbF9SeVNaVWo3b2tUNm9hYjhYdjJYRWRfZlZGSlBPaUxSNlRidkhGSHc0SUxnemlJZE5pUV95MzTSAdQBQVVfeXFMUDBhb1RtUkxIMktua3pvN3hjVkxqX1pyakxqQkh2ZUhUYWIxWVpaOTZvRTRpNTJKeXA3NTdFU3Bmcmo2emgtcmVIYlZxTk9EdWYzaDlLT2JQa185U1FPN0dZeGkyOG5BcHBmMXFUVXJhTVF2bVNKaVVyQkdQdnA4Tk50bHAtbmhTUTdvcmFFSThQekdaYnpqLWhHNUlrYkxtWlYzdGdmN2tDQWl2T0ViTDFKTGJ3eGU5NmhIUTA1cHZWWmV4SkdKQk13R1hkTHhDdDByM0k?oc=5"
-    },
-    {
-      "id": 620965522,
-      "type": "transfer",
-      "player": "Galatasaray, transferde Fenerbahçe'nin yıldızını gözüne kestirdi! - Fotomaç",
-      "player_tr": "Galatasaray, transferde Fenerbahçe'nin yıldızını gözüne kestirdi! - Fotomaç",
-      "from": "Transfer / RSS",
-      "to": "Galatasaray",
-      "team": "Galatasaray",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Süper Lig",
-      "time": "29.12 06:50",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0ybTl3Zi1qdmtUV1c4aDkyY0RnX1R6cHl2S0xMSTF4SkxEYkxyRnNSYUR1eUxmUWExTklOX09GZXFYTlBmY0F5bS11SnM0Q2lPZE84X2VhUHRLUF8tN3cxLTJadUZlT1lDbXhoeXhUU05Ld9IBd0FVX3lxTFB1cFNWWVFodGFPOXNlSlFHTG5wdllBX182UzVlOEROUnlJWmpQc1JZZlh4a2tJaFZpaVFKTVc5YUJSdUdtc0l5R3NJejU1NGNrdXU2cXM5MWpFQ2kxQVBkclJUcVhtV3Y5OFRmYVFfb055Q0dEMEdZ?oc=5"
-    },
-    {
-      "id": 387827088,
-      "type": "transfer",
-      "player": "Fenerbahçe'de yıldız isim 15 milyon Euro'luk transfer teklifini geri çevirdi! - Fotomaç",
-      "player_tr": "Fenerbahçe'de yıldız isim 15 milyon Euro'luk transfer teklifini geri çevirdi! - Fotomaç",
-      "from": "Transfer / RSS",
-      "to": "Fenerbahçe",
-      "team": "Fenerbahçe",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Süper Lig",
-      "time": "29.12 06:50",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTGZKS1JPWjNUZ2pBQmZNaVkxMVB5ZnBqUzZ6NTJEWkdUX241aFNOYjlUSEgxWXlHSnFuQ2tmRmdZUV9nRVlyeHZIWVFyLXpNX2ozZlNQREp0Wmd4T2tsRkppTjIta0xQYjI4VnNlMGNuUWFhZGhSN1daWldubFFaZk0wcWJBZWNJQXdtbEZfOHpCbFhjTzdiMkZZU05xZzQ1bEZIeWxtUUowYVRSV0M0N2tJc9IBuAFBVV95cUxNZElObmpzbFM1cHk0YzU3TzJwMEo1cXplU3JFOEYtcXJRd1dENWh4c2lkbU9Pb3h1S2NZVkNFUXN3TzNQZ0o4cnMyeGlDMlVPbGVyTlJiWVRyOHBsd0NERFFteFpKeENHMGs1NW1BZ29JcE9YWmthX0JPeVQ5ZVhfU09taWpyQ25YNVM2VHhQSkx3NXhkSW93aWx6aXJMNUhydWtSWlBrSVZGWDJuQ0UzUUdqQm9XSFox?oc=5"
-    },
-    {
-      "id": 770264684,
+      "id": 497342052,
       "type": "transfer",
       "player": "Erzurumspor FK'ya Brezilyalı golcü! Transfer olursa ortalık karışır - Gazete Vatan",
       "player_tr": "Erzurumspor FK'ya Brezilyalı golcü! Transfer olursa ortalık karışır - Gazete Vatan",
@@ -352,7 +324,7 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR2RlOG53MU95UWE0QTFJSUs5TS1PVmM5UlIwMnl3NV81akFpNUE3WGtOUlBnT0VHZXVQY3ZvbGdSdTZpcG4yM1QyN3JTYS1EZFNmdm5BUE9mVHZTYjdBU2tIckx5UzVlSzFLRXRTNGpoZGtEbG9kQS12dzhVRUlobTZ0dmpBUjZKeVd4RDFxaXU0VnFOMTQzb0VFZDktNjgyaGtGdUpEbEZOOGxh?oc=5"
     },
     {
-      "id": 721912690,
+      "id": 344759304,
       "type": "transfer",
       "player": "TRANSFER HABERLERİ SON DAKİKA: Kenan Yıldız transferinde yeni gelişme! Türk futbol tarihinin rekoru kırılabilir - İstanbul Ticaret Gazetesi",
       "player_tr": "TRANSFER HABERLERİ SON DAKİKA: Kenan Yıldız transferinde yeni gelişme! Türk futbol tarihinin rekoru kırılabilir - İstanbul Ticaret Gazetesi",
@@ -366,21 +338,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX25oYnNya1VrTi1rT1JpNnV4Ny1Hd1lzZEZKaGdkYXNTeF9ablNKMkxNdWVUWGVXckFneUYzSTliSlFjVEhoWEJXZ3lia0o5cDZtQXhFeWxQalBwS2Mxa1RSZ19LcE81ZUI0V1c3ajRpMDFmX1c1d3l5R0RpRmpGRnF4T1hpVUdmRFBKdnVWQnFnaHRWWXFGTm0zQzktcWJkU0gyZVRuRXhVZ2VWSktza0NnVFhKOVVqVE4xbUlCRzktaG5IS0RVVjhtNnRXNEhKWU5CNTdGWjlWZ3hlUGc?oc=5"
     },
     {
-      "id": 533246862,
-      "type": "transfer",
-      "player": "İlkay Gündoğan'a İtalyan'dan kanca: Bedelsiz transfer etmek istiyorlar - CNN Türk",
-      "player_tr": "İlkay Gündoğan'a İtalyan'dan kanca: Bedelsiz transfer etmek istiyorlar - CNN Türk",
-      "from": "Transfer / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "TR Transfer",
-      "time": "27.12 10:03",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMkE5dWRORXZrejdiaGtXOGpIeGVNbVV4MDMtUmMwUlhtcXY0XzYyTUdmR3lDdkRndWVGaHRFMF9kNVBZdGYzYm9VcC1SVnBmWWhJTVRLYnVJbWkyR2lNeGQtODN3MkhtcEFNb3cycFI1XzlwZWxyMVYwS0drUzdYLVBsZFp4Y1BjZmljbDlhMTMzUklpWlNlZDdqTnA5MlFudlNJcDJDekp2X19sa3ZLRA?oc=5"
-    },
-    {
-      "id": 341145245,
+      "id": 656398966,
       "type": "transfer",
       "player": "Sezon sonunda sözleşmesi bitecek futbolcular! Bonservissiz transfer fırsatları (2026-2027) - Habertürk",
       "player_tr": "Sezon sonunda sözleşmesi bitecek futbolcular! Bonservissiz transfer fırsatları (2026-2027) - Habertürk",
@@ -394,21 +352,7 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaFUyNlZ0T0lkRUVYSmVYQjdMS3Y3Ul96NHhMSGxTVDBhcmtnMHh2LThQSmg0dXNBdEJpcGR6U2pjNHNHWThUM055VHc3WGphYzRJdndTNF9NeFNEWFEwd3RTaW1GSWpBaC1mM3pmcnhTc0VjNVdpOHVkMW5BdmVmcHhzdDhUMFZNUGI4UGpjZGlZMWxmR3VqUGJUQi1NTjVqT0FBN2FsSl84YW85WmNXMFRMRXhYMTQ2ZEtkdlRGS1dqYWEzd3lXN2V2bw?oc=5"
     },
     {
-      "id": 174085190,
-      "type": "transfer",
-      "player": "Bursaspor, Onur Toroman’ı transfer etti! - Sabah",
-      "player_tr": "Bursaspor, Onur Toroman’ı transfer etti! - Sabah",
-      "from": "Transfer / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "TR Transfer",
-      "time": "29.12 00:41",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZlBaOTFXQ3E3NFNsXzA1d0c0WmZGVEpTMTJ2S2V2Uk1seFlfTm42UWpBQkhpN2NwZ04wdEpoRy1OYmRCWmZaYjhURFdjMllkRWdtN1hMeVBudEZKNXZsN3MwV0JKRFRkV1pqX0lONVlIT0NfbGdkbm9admtVWWVoaTZXVEh6dWtMUndzaFJn0gGQAUFVX3lxTFA2cERhV0NNTDlGMjNJUWV0TFQxWjM4b2NKazhtYklEYzdTSkxUSVhoT2YwMVNadjZMY3V6R0VWODhGc0VEbUpFWDd6Yk83NDE2SjBsZWhaV2UxdHNQNWhWNW5XOUo4SWxPSXVwcEQtb0RzNUh1RGFTdHk5azhWNXRMZGdsaHo4dEFGUFpvT1Y0Yw?oc=5"
-    },
-    {
-      "id": 739641692,
+      "id": 317318647,
       "type": "transfer",
       "player": "Mithat Pala'dan transfer açıklaması: 'Görüşme gerçekleşecek!' - Hürriyet",
       "player_tr": "Mithat Pala'dan transfer açıklaması: 'Görüşme gerçekleşecek!' - Hürriyet",
@@ -422,7 +366,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPXzc4UUtWTzRmeTR4SGlVYUxjQXd2X0JaaG9xNmFGR2c0MzhjVGlUSEhMdGxNT2wxQVhCWmZKZFRQNnVxM1ZaSnVuT2JlWlRCdk5JZm9RamYxN1FqQ0JqNzVoQnZzeDNyZVl0ZjFjd0NmZE5hYllleE8tUGhPSmhyYXllanppMW1BUHg2dEQyUkdYVnFhTEtBT1M0Mi1TN0FGZzJXcG53?oc=5"
     },
     {
-      "id": 454734248,
+      "id": 888074548,
       "type": "transfer",
       "player": "Kenan Yıldız için ses getirecek teklif! Türk futbol tarihinin en pahalı transferi olabilir - A Spor",
       "player_tr": "Kenan Yıldız için ses getirecek teklif! Türk futbol tarihinin en pahalı transferi olabilir - A Spor",
@@ -436,21 +380,35 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRk5Va010N2VDVkRhT3A0Q2NXTVpZb0hRNWdJb3p1aEpyd0dVdnhnRzlILVI4bXBzUGk5ZUp2VFFzVUdSbFpTZGpfMG1BSDNlTXl6R0pNU0NfTk1pQmFacTRDRkMwVGtPdXFscHR3SGRNdmFabDc0bFpSbC1ZdlVmNGswbmJORkJzYUFGYXBCN1A0VktfY3YwbXdiRjJ4aC1kNWpsMG9NRzhCdHJYZ2FpQVN0c0xKT1pPa1l0eHJYNTVXX25ERmZ0NnBjS2HSAdIBQVVfeXFMTmg2REYyTTNMRVVtVGRDN2pHZV8wS2JXaUdfbzBaaVR0TkJBUXVFUnh5aTVPOHdlRy1ra0VhTi1aVnY0NHo4aTQtbjRrd0JKZGFWNVFnMG9idUNfS3pCNHk4bi1HOE9ScjRwc0RuaXFPTGVtUWlBN3AxU2d4RUs5RnpXeVRMaXI2RDFRUlZIdkpGdDVsX2g4UnRhZ2s2LU5ScFkyS3JLaGl0aXVpeXBEaEFLVEdUUkFNSlVzYktTSUExajBOd3cwRW45ZWZiRGRMdVZ3?oc=5"
     },
     {
-      "id": 830210489,
+      "id": 306959313,
       "type": "transfer",
-      "player": "Nicolo Zaniolo'dan transfer açıklaması - Webaslan",
-      "player_tr": "Nicolo Zaniolo'dan transfer açıklaması - Webaslan",
+      "player": "Bursaspor, Onur Toroman’ı transfer etti! - Sabah",
+      "player_tr": "Bursaspor, Onur Toroman’ı transfer etti! - Sabah",
       "from": "Transfer / RSS",
       "to": "Genel",
       "team": "Genel",
       "tier": "rumor",
       "fee": "Transfer haberi",
       "source": "TR Transfer",
-      "time": "27.12 16:17",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2Y5bjNGM211WTNZalFGaENhSVhnb2tMVVJ1LUY5NkpzNWpFdTYyeUNFcVRLazFJM3hyMXhDd1l3cHd6cHpBYU9MYnhtQW1sUTdUQjdpbS1kSU8zQTd4S2VqNzRRWmFaMjZrV2xBWEZBTlZhZHBNQnU4LVh4d2R4d0JwWmpvQXZraFpHWFVn?oc=5"
+      "time": "29.12 00:41",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZlBaOTFXQ3E3NFNsXzA1d0c0WmZGVEpTMTJ2S2V2Uk1seFlfTm42UWpBQkhpN2NwZ04wdEpoRy1OYmRCWmZaYjhURFdjMllkRWdtN1hMeVBudEZKNXZsN3MwV0JKRFRkV1pqX0lONVlIT0NfbGdkbm9admtVWWVoaTZXVEh6dWtMUndzaFJn0gGQAUFVX3lxTFA2cERhV0NNTDlGMjNJUWV0TFQxWjM4b2NKazhtYklEYzdTSkxUSVhoT2YwMVNadjZMY3V6R0VWODhGc0VEbUpFWDd6Yk83NDE2SjBsZWhaV2UxdHNQNWhWNW5XOUo4SWxPSXVwcEQtb0RzNUh1RGFTdHk5azhWNXRMZGdsaHo4dEFGUFpvT1Y0Yw?oc=5"
     },
     {
-      "id": 816831103,
+      "id": 784288104,
+      "type": "transfer",
+      "player": "Süper Lig ekibinden Icardi bombası: Görüşmeler başladı - Yeni Şafak",
+      "player_tr": "Süper Lig ekibinden Icardi bombası: Görüşmeler başladı - Yeni Şafak",
+      "from": "Transfer / RSS",
+      "to": "Genel",
+      "team": "Genel",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "Süper Lig",
+      "time": "29.12 08:59",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbzZ5Z1FMRE1JYUF6M3dVWkJwY2ZzLW15UEs5R1R0ZVl6dWgxVmJjMTVIdnMwTExlX3lhRlRCQ0JfNkh3RUtMR05PUHdTWElhb0pMWUVKY3RYRm5uUDRUZUVId3RYdDI1cVUzckVBbXB1MjRvdXFOTDZmTEt0Nkt3bWNmWFVtcDBHbEp4ekJyRnczMHlwTlY2YTY4M1lTNjFz?oc=5"
+    },
+    {
+      "id": 574429096,
       "type": "transfer",
       "player": "Trendyol Süper Lig ekibi transfer iddialarını yalanladı - beinsports.com.tr",
       "player_tr": "Trendyol Süper Lig ekibi transfer iddialarını yalanladı - beinsports.com.tr",
@@ -464,7 +422,21 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYTJEWHJVZnFlMmRsVVpoVGVRMnZJOVUzOS1Qdk01ZlZ3dHZWU3hsS3VUVXFCdURKdThmV3ZORjVzN2xWbm8teFlTcThCTFNkYlh4R2dJMk5QazJ4R2c1WkM5ZjQtNGk1c2xrbUJ6ZHNCejhFeThPVlJQdnVLS1Q0UG80cXFkRDN5R0cxOHV1akPSAZgBQVVfeXFMTldNaWF3TnVTTVQyZGhvYUttLVpOa0FXSzVVWHk0V01aYlU0NUZsMERMWTJfd2lQRUN4WTVZSENiWFZtdklnNmlzN2VETWRxYTVWbENDanJ5SUhRX29ZZWZtbUtiNlluWWZjS0E2RF82OU0zcTZNbGN6QmpmMHYyM3ZiSmhsT2Ffdk1zVG5nbnlQY3cyd0JDNG8?oc=5"
     },
     {
-      "id": 558296032,
+      "id": 493573905,
+      "type": "transfer",
+      "player": "Bursaspor’un yeni transferi Süper Lig'den! Enes Çelik anlaşmaya yakın - Gazete Vatan",
+      "player_tr": "Bursaspor’un yeni transferi Süper Lig'den! Enes Çelik anlaşmaya yakın - Gazete Vatan",
+      "from": "Transfer / RSS",
+      "to": "Genel",
+      "team": "Genel",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "Süper Lig",
+      "time": "29.12 09:51",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGJPUmFCeFJEZmkxNWJsclp3Uk5xeXVXYmE2dVNYOVpGU3Z5ckxqa2Qxbk1hLUswR3piX2JheE1haHpXOEhvdVYwQnNJLTJXTzZsVmtoTmZ6dW03TWw3OExWQXJ2Yko2enE0ZDY3ZC1UU2ZyM1ZfLVVrZ2dReElUeTJYaHp3eTNYVjRvc2wxTUlzY3lKb0JZei12cjVUalh5RFdMcEUzekhndEFDLVE?oc=5"
+    },
+    {
+      "id": 745157469,
       "type": "transfer",
       "player": "Mauro Icardi için Süper Lig iddiası: Gaziantep FK'nın görüşmelere başladığı öne sürüldü - 12punto",
       "player_tr": "Mauro Icardi için Süper Lig iddiası: Gaziantep FK'nın görüşmelere başladığı öne sürüldü - 12punto",
@@ -478,7 +450,7 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOREwyTDltM1dKMTBFYVh4b2pJMTQtZXd2TUhYYm1QZnVYUjJza1NsU1NmS3dQMksybVBQaV9kcDhDT2YtYkVNTlVKVUYtc2xPYTk2MkwxcUVvT185bDRaaHJFNU9JSkxvd09rM1h0ZnNLUG91NFpMb0duTGJxOG1POHNkRFFzT3UyeEdlaWtGbnM0Q1NtQVlxZ19rSUc0aE82aG82RHZPZ2RYYXVnSndveEc5ZHNZbDVoMmxIVw?oc=5"
     },
     {
-      "id": 286939559,
+      "id": 925931626,
       "type": "transfer",
       "player": "İsmi Süper Lig devleriyle anılması yetti! Uğur Kaan Yıldız'dan yeni imza - Haberler",
       "player_tr": "İsmi Süper Lig devleriyle anılması yetti! Uğur Kaan Yıldız'dan yeni imza - Haberler",
@@ -492,7 +464,7 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWDJUZG1WNkxkbDIyZFFzclhaZUozZFNIWExUc1hzTGVicVdFZFhrd0hmMUJFWTA2bm1VNm1HcVU0R2QxVW1HVnpZZWlnYWhDNVNRS0VkZDZaYjNFWnVIME5JRmVTbEVhMjRGaDJHS08yTWI2dldyNVFUSmZKOGlZQzFKUTVzTGxqdUViU3NSeEg1V1JDQ29V0gGWAUFVX3lxTE1NX19vek8zZldxaDNKVXJ1bENFdTl5RWtnWm1YbUtxLXZkVmNiU3JXOHNINFU2WGs4YXA2X25Rd0tkazdRUkF2bnJCMHA2cDhkU0Zhc1ZCYWV6LXl3dEFqaUhOR0wySkUxeHJmemJrUUpyQk9RUFg2Ykc4dXhxTGpnZTQ2amstSmRrVEFDM3plQnNzXzZPdw?oc=5"
     },
     {
-      "id": 648488602,
+      "id": 835520584,
       "type": "transfer",
       "player": "Icardi'de Salah taktiği! Süper Lig ekibinden transfer teklifi: Gel şehrimizi tanıt - SuperHaber",
       "player_tr": "Icardi'de Salah taktiği! Süper Lig ekibinden transfer teklifi: Gel şehrimizi tanıt - SuperHaber",
@@ -506,7 +478,7 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTlRsQnlwdHoxVlE5eExGSUhpT2NaQmE5dzB2TS1Dd1RjVnBObmQ0cU9oaHJMYUlvX09BSFZteEExZFZTM1VUS094NE1vbUcwRTFRNDN4VGNaelV4eDR3d1lHdXlkTTVXRUdzSnNkYWotQVNETFVFOG1XczljZVltNERzdXZZS0dpQjRrMndlUHo3aWdIei02ZGpRd1h3a3lZSkdqOFJ5VTJreHQ5cW9JMkYza9IBuAFBVV95cUxPQXRZTC0ydUNMczRQeExXNTI3dndmQ1F5c1JHSjlxSHFkWlJsUnBBYjdkRzhlZi1YeERYRWgxWjhkLUtCTFpWOVBEb1lQejNoNm5NTUJkRXJacVJ3SFpjTGdRallKa2VKT2NrV0JCdWpkeXBXYnJxdUh0OGhrQ0JtODJvUVkxdkY4S2RfUEl5SnJPWWE4a3lsU3VqN0FBYW5Da011TFBsVHVFSnZ2d0RPS2FGdldrd1N1?oc=5"
     },
     {
-      "id": 599868406,
+      "id": 360592745,
       "type": "transfer",
       "player": "Süper Lig devinden yılın transfer bombası: Virgil van Dijk ile el sıkışıldı - Halk TV",
       "player_tr": "Süper Lig devinden yılın transfer bombası: Virgil van Dijk ile el sıkışıldı - Halk TV",
@@ -520,7 +492,7 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc0ZoSEM0YWI4UFRndzJrZWlJdHM5djZQbmNYQzMzZ1Jjd2tyUWNvVXJfLW0zd0ZhdWs0c243LWtEZXJNWVZCbDdCaElWeDlGR3VKUThBSnBWMW9MbjdRLU5zSUMxa1NKR0FfRUpUTVdIQy10cl9aai1ZekY1bWxxYjZCcEwyeThNUU1Pb2VfVVlWX2tLSUF2dEN0UXJRdUlVb2d1czl0NFdtUDlVU2lB?oc=5"
     },
     {
-      "id": 546511853,
+      "id": 166769377,
       "type": "transfer",
       "player": "Mauro Icardi Süper Lig ekibiyle görüşüyor! Transferde gündem yaratacak iddia - A Spor",
       "player_tr": "Mauro Icardi Süper Lig ekibiyle görüşüyor! Transferde gündem yaratacak iddia - A Spor",
@@ -534,21 +506,7 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLVNCZHRYS25kVk94MGtfb2UtZ2s1U29USXlTUnZyZUF0cTZfaU45SVJrQ3JCR3dQTnlQRTdLNTNvN1lLZTRfdklMOFhNZjBPdXcxaUQyMXN0THJVdUY2QWxJdTBWVzBoajBLNzl2QnhrTWVNQUpJaU1EX2FCelRPTGpZejJjSGtsSTc2NXJmVEhxSnNGTWIxSnVBb1BXRU1TOFBZcUpmVXFFN2gzX1JuTjE1T1NPREtIVFAxcUg3SFRlZlpLckZiV0FMQdIB0AFBVV95cUxQUnVNM296VFY1ZmUwdEZicTlvb1hPVGd2MGM3MXVlc2lyOXF2NzVGLTR3TnVVQl9OTnotSFpXem9QMHlTNlVwLXlZazhxYWhBbGt0N0p0TEV0eHdVSlNrZGlqalFyaUxHVkx5Y3ZtY2hXS2hBbEgwNXktTDZ0ZmhkclFabmZyLVpTbGdTOHVfZlhpYjBuQXBOaWNaS2pqUjRkVHIzSWJxQmtmRFdqMFYyZlY4VUFrcWIyZTlkNkRSYjhzR0plUmFhbUdyQmRJRnk2?oc=5"
     },
     {
-      "id": 296577391,
-      "type": "transfer",
-      "player": "Süper Lig ekibinden Icardi hamlesi! Görüşmeler başladı - Çağdaş Kocaeli Gazetesi",
-      "player_tr": "Süper Lig ekibinden Icardi hamlesi! Görüşmeler başladı - Çağdaş Kocaeli Gazetesi",
-      "from": "Transfer / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Süper Lig",
-      "time": "28.12 18:07",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRVRPcHN1bFB2RndSMkkyR2drdmVCXzhfM202clFLenNqa2VJUnhmS1hfUVlPQmYzb1d3WjJVRlVnYUZmWXdDUUUtS0I5TGM0emhfdElBWUQxaWF6Qk4tcnVSaEFHdWlQcXYzSzVtSWpGNmdrbVZRaFJfWURROHhFTDdWcEVBZUxDZmZucjN3MFhNZVU2ei01NUdYZkRuODRpclHSAacBQVVfeXFMTjU4alpuUlJUd2hwc1FUUTRhdVRpWGJXTHA1ejNVeUVaZHJkVVBSMlZMdDZ1WXZuQTRTNXA1dW9mcFhHYTdsRnFOX2paVUIydWhLUGVfV0hBejNZSEJvd0ZMd19maldrWWhDNjUwRFFOMmEzbWUwdlNLWjNKTGpUOWU5OVU0bE9yMHh2ak1qLUQ3TVB5MEJUSmR1OGdxOUxQSi00VWotTnM?oc=5"
-    },
-    {
-      "id": 542365975,
+      "id": 875736451,
       "type": "transfer",
       "player": "Süper Lig devlerinin radarındaki Mithat Pala'dan transfer açıklaması: 'Tahmin ediyorum ki görüşme gerçekleşecek' - Cumhuriyet",
       "player_tr": "Süper Lig devlerinin radarındaki Mithat Pala'dan transfer açıklaması: 'Tahmin ediyorum ki görüşme gerçekleşecek' - Cumhuriyet",
@@ -562,7 +520,35 @@
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcTVNdF9rcHRSaFBsZnNod3VMVVdHNlcyMVV1SW9JeXNqR3E0OVhWNnA1QTNVaXVRdEpQc1BWT3h6b0p0UWpNQkJOaHZnRWF5VHAzZ1ZGYkhKNXRmbjVpaVVSSjVfeDZnYlZBSjNibkZJUS1RcVlwQjg0ZkJyc09ua3c0OUVacUQ3enh4TTJZSnlfeXg1dEJDU2dzYWdYYUhMZkxiZm50UTM0NmFYY3YxeFE1WEpsR25PLUpPeXJ2ZTZDNDNwT0xQZjVxNklFX2dWU0lBMy00X2J2VkJiRkEtY1FsSWNjdWM?oc=5"
     },
     {
-      "id": 767504346,
+      "id": 572311281,
+      "type": "transfer",
+      "player": "Süper Lig ekibinden Icardi hamlesi! Görüşmeler başladı - Çağdaş Kocaeli Gazetesi",
+      "player_tr": "Süper Lig ekibinden Icardi hamlesi! Görüşmeler başladı - Çağdaş Kocaeli Gazetesi",
+      "from": "Transfer / RSS",
+      "to": "Genel",
+      "team": "Genel",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "Süper Lig",
+      "time": "28.12 18:07",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRVRPcHN1bFB2RndSMkkyR2drdmVCXzhfM202clFLenNqa2VJUnhmS1hfUVlPQmYzb1d3WjJVRlVnYUZmWXdDUUUtS0I5TGM0emhfdElBWUQxaWF6Qk4tcnVSaEFHdWlQcXYzSzVtSWpGNmdrbVZRaFJfWURROHhFTDdWcEVBZUxDZmZucjN3MFhNZVU2ei01NUdYZkRuODRpclHSAacBQVVfeXFMTjU4alpuUlJUd2hwc1FUUTRhdVRpWGJXTHA1ejNVeUVaZHJkVVBSMlZMdDZ1WXZuQTRTNXA1dW9mcFhHYTdsRnFOX2paVUIydWhLUGVfV0hBejNZSEJvd0ZMd19maldrWWhDNjUwRFFOMmEzbWUwdlNLWjNKTGpUOWU5OVU0bE9yMHh2ak1qLUQ3TVB5MEJUSmR1OGdxOUxQSi00VWotTnM?oc=5"
+    },
+    {
+      "id": 614741321,
+      "type": "transfer",
+      "player": "Amedspor'dan ayrılmıştı, Hikmet Karaman'a hayatının şokunu yaşattı! Bitti denilen transferde olay - NTVSpor",
+      "player_tr": "Amedspor'dan ayrılmıştı, Hikmet Karaman'a hayatının şokunu yaşattı! Bitti denilen transferde olay - NTVSpor",
+      "from": "Transfer / RSS",
+      "to": "Genel",
+      "team": "Genel",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "Süper Lig",
+      "time": "29.12 09:02",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeDY1dWl4R3czZWttVEhrMkZyZU5VREVlYVZGUm5yeEFEQmRIQm0wZnQxZDZ6VGR5R0VqaHVlZkJTdlk3T3gzUjdSS2tBaDZWSzRoUXJCWVVqVTVhQUtMZUFJMEdfeHd4R3E5dnpkQ1NnOG9XLU0yOUE0Unh0RlYwX3QtZzA0UDk1OG1ZSTQxS2R6T3NfeDhCak5DT1NEcGs3MG1oVjJyTUVHWXoxQ0owalJ0RVk4SVJmUHVVYzVIN0lYdFhub3VLQk1oc1k1V3Z2elQ3Y9IB2gFBVV95cUxNMkVRSVN1NWZvZzBrUW9NaGdPY0pySkVreFo5SDhDMXdWTDBKLV85a0lRNnM4WmRUYjZMV29yUmxtTGlzRU5mazUtWGZrY1lEb3V0WEdPdHk1ZFphSThoUWIwR05qMXhnT1NfRWJIb0pDY3pjSmVPOTI0YlZjUE9iVTh2Yl9qSlRCUHcteWthV0xuUnNTdFV3ZGk4a09nSzYxWTlPa2RZQXFzUXRkWVdKcktlODZPUmQwUlN1RXlUMUE5QTJUc1BwX1FmS25nYmZEbFJXb0txRTlNUQ?oc=5"
+    },
+    {
+      "id": 262721196,
       "type": "transfer",
       "player": "Van Dijk ile anlaşıldı! Süper Lig devinin teklifini kabul etti - SuperHaber",
       "player_tr": "Van Dijk ile anlaşıldı! Süper Lig devinin teklifini kabul etti - SuperHaber",
@@ -576,35 +562,7 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSWNvcGFNVkFKZURBN3llMGtIQmNQa1pXd0h1akprcC03WkpPUlhiYUJMdW00emxITE9fWmdZcXBwSElrTVhnaVhJdEQ5ZzdzVFJFUzZLZGlQM0ZZa2F2NEgtcjZPUFZsVWNEZ256TXZVSkJwQ1RfV3BqalBUR0ktV0JGUGFGazhTSTFuZER0V2d1RmVGWk1YaWh3UdIBoAFBVV95cUxNQTNWcDFxN2RFZjE1UHh6RTdnQlN3Tk5FRzNwOW1ZU3JFZ2E5Mm9HdHU1cXZBdHFUNzY0MFppdVZCMVVsT2F2RFJwT0RtMXphUVI2QTVJNFB6cy1oRWFvR3E2YmVCa1ktV24tUVlGc2Jva3JWNW5UY3dxVHlBOUJkaEtiNnIweUdRbGw4dmJFT3p2OGhDZ0oyNzFJYldWRFF6?oc=5"
     },
     {
-      "id": 575368063,
-      "type": "transfer",
-      "player": "Bu transfer gerçekleşirse ortalık yıkılır: Süper Lig'e gelmeyi kabul etti - Sözcü Gazetesi",
-      "player_tr": "Bu transfer gerçekleşirse ortalık yıkılır: Süper Lig'e gelmeyi kabul etti - Sözcü Gazetesi",
-      "from": "Transfer / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Süper Lig",
-      "time": "28.12 09:33",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQmxYSlFwRXZhWVhfNldHUHdCRUVPN0MtWHVoLUpHbWk1YllWVmxHTzgtWFRwQWZGalQ3cmQ0ZW9neDhYU21iR1BMYTFnNmlmMVBIWUxzWC1xVnZKYWN2dHhGME0xdDZPd2tyNjJsRlVtUDNScWdVdUtvV2pzTWY4cG4tWDYwRWtJakRLUnVjQW43SGhLMEhFUDFvX094ekE4YUx6dXc3V1Q?oc=5"
-    },
-    {
-      "id": 488974108,
-      "type": "transfer",
-      "player": "Transferin gözdesi Ege - Yeni Asır",
-      "player_tr": "Transferin gözdesi Ege - Yeni Asır",
-      "from": "Transfer / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Transfer haberi",
-      "source": "Süper Lig",
-      "time": "29.12 06:50",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nNVEwQUxHLXA1bW4zWTB0SG9kMzg0a0c0c1NVRXMxVjVueFpCNWozUVBIVDFaTWRteE9TRk5VeXJFcUFXUjZncnBEVlNMX3pCNU9JNGNZRkFad0Q0RkZaZW41U2FmRFZnUV9YZTVDam9hSHkw?oc=5"
-    },
-    {
-      "id": 786239563,
+      "id": 726658953,
       "type": "transfer",
       "player": "Rashica'ya Süper Lig'den talip! Her şey o görüşmeden sonra belli olacak - NTVSpor",
       "player_tr": "Rashica'ya Süper Lig'den talip! Her şey o görüşmeden sonra belli olacak - NTVSpor",
@@ -618,21 +576,35 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT0U3VW5UX2ZnblgyRGpPTGpPMTF5eEJFc2hFZVYzal9Gd3A0WEJFM1lyc2lzcGJZMXdPdUtCNzIyUk8xSm4xMjdOdkFXNnFhOVFGdEJKUXBWUm9lUzYyeWpBTXgzUFE5c0NMdm9EQTZfSlhXZ0dwdVpHZlBfTWYwMHNwdTdCVFVobXRYVmlmZEdIbHFXNUF4R3lpQmNKa3BoWGRiaHE3c004ZzA0czlZMFdGQdIBuAFBVV95cUxOTVJ1VWo3Wm5HUV85ZTdqbFNMNlRhUFZvZC1PYXlSd0xRUkhKcE5XVHJYNnZvUmltZHhSeVo1Rm9sOVg3bWtMWGxxQ1J1bkVtZkJjbWpkR2RXd0VocU83akk5ZFBHVF9YSF94VVpfWGFYdG9FR1A2dnFub2IyblZLVEJoYUdiTUZEQ3dGazM4Y0tDSDVtNjJpWUhuekpkRnlKYmRJdXpQVkZydmdRVGdycFNkQzZBVmJE?oc=5"
     },
     {
-      "id": 985174710,
+      "id": 377700985,
       "type": "transfer",
-      "player": "Süper Lig'de ara transfer takvimi: 1 Ocak'ta başlıyor, 5 Şubat'ta bitiyor - Avrupa Gazete",
-      "player_tr": "Süper Lig'de ara transfer takvimi: 1 Ocak'ta başlıyor, 5 Şubat'ta bitiyor - Avrupa Gazete",
+      "player": "Onuachu transferinde ikisi Türkiye'den üç kulüp masada - NTV Haber",
+      "player_tr": "Onuachu transferinde ikisi Türkiye'den üç kulüp masada - NTV Haber",
       "from": "Transfer / RSS",
       "to": "Genel",
       "team": "Genel",
       "tier": "rumor",
       "fee": "Transfer haberi",
       "source": "Süper Lig",
-      "time": "28.12 23:03",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY3JpLXh4eTRuV24yTmxBcktCNGVKRUJoVVFHUzJZczJfeHpuaU9hdk5NdVRwcTk5ZEZFSHp4SkZoSC0zckdsa2tqZGd2RWEzRTN6VEZvNjhSQVJKUEt6NlpjZHl1UXRndWVQd2dqUWVxSmtQRmlZMF9ZV0N1TVluQm03bDR0dlkzek9lVG9XTWxSX2FqYklBVWczbEFfaVYw?oc=5"
+      "time": "29.12 09:17",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQjZ1UThDS0JvWUUyZmU0Q2dsUHBFUlVramVuNm9LenkwMHJlcWp1ME1lNDdCY0h0bUZVTzJTU0pJaUY3c1hJUkRzemloYTRVYzk4NXd6cmotdGlzMXpvZENWOXBjUUNfWlJrOWE5WTZwN3NNcXBPRlplYU1fX0kxOFFHcmNUN0xXMGlKZDNOOEFWRlZHbHJWeXNrcnhxemZWaFE?oc=5"
     },
     {
-      "id": 558937566,
+      "id": 141994423,
+      "type": "transfer",
+      "player": "Bu transfer gerçekleşirse ortalık yıkılır: Süper Lig'e gelmeyi kabul etti - Sözcü Gazetesi",
+      "player_tr": "Bu transfer gerçekleşirse ortalık yıkılır: Süper Lig'e gelmeyi kabul etti - Sözcü Gazetesi",
+      "from": "Transfer / RSS",
+      "to": "Genel",
+      "team": "Genel",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "Süper Lig",
+      "time": "28.12 09:33",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQmxYSlFwRXZhWVhfNldHUHdCRUVPN0MtWHVoLUpHbWk1YllWVmxHTzgtWFRwQWZGalQ3cmQ0ZW9neDhYU21iR1BMYTFnNmlmMVBIWUxzWC1xVnZKYWN2dHhGME0xdDZPd2tyNjJsRlVtUDNScWdVdUtvV2pzTWY4cG4tWDYwRWtJakRLUnVjQW43SGhLMEhFUDFvX094ekE4YUx6dXc3V1Q?oc=5"
+    },
+    {
+      "id": 241776434,
       "type": "transfer",
       "player": "Virgil van Dijk teklifi kabul etti! Süper Lig devine hayırlı olsun - Son Dakika",
       "player_tr": "Virgil van Dijk teklifi kabul etti! Süper Lig devine hayırlı olsun - Son Dakika",
@@ -646,7 +618,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRF9JaXF4MVZaX0VfTEZ6bVlkZjJuVTlkVUVhbFhLeGlKNFJoblUzM0x2ZjdidHd3bXY4VXBFR1FxdkU5cEQ4MHptWTdBRElCSUJ5Z3dHQ0FLYXVhQmozRDJrdnZiN0VWWlMwRVE2TUZpVnJPeXlWSDE2MC1EeFU3bFg2NmRxbUx6TEJycm1OUktnSkcta2fSAZQBQVVfeXFMTVJTRXdENExXMGdYNElDcHdtR2NnZjVaQ2JSeThvemhEYVI4bkJnNTNfdUtCQnd0SHJQLUg3dS1TWWI0U2pUZW85QU1uaXRQeGhEaWdwcDBXclhETG1wbTJJWkVTSTUweVdvRE1tRU1EYWhoZGt2MkpWbC12c0Y3anN2WDluUm9YT2ZvOHdzd1pkbHZ0Qg?oc=5"
     },
     {
-      "id": 441751705,
+      "id": 913937036,
       "type": "transfer",
       "player": "Mustafa Erhan Hekimoğlu transfer iddialarına Çaykur Rizespor'dan yanıt - Fotospor",
       "player_tr": "Mustafa Erhan Hekimoğlu transfer iddialarına Çaykur Rizespor'dan yanıt - Fotospor",
@@ -660,7 +632,21 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTkdpTC1pdTJWTnkxX1J0aXEtTWxYNHhMc3o3SE9iVlVMOWsybXUwT2d0TnVpdFNKc2tzM0NBZEJ6LUpqQThuMXplVzQzdkxzeTE0a19YNjlZY3pwaTB5Skprd1ZOYWdNMUpXdER3LVRnbWpxQ1pqRTFQdmVLWUI5Sk1uTjRvbUdBTF9TSnZGcE9YTTY4ZTNLRTg3YWJudHEtTmhOODgzT1pWN1lINjNub1ZQLUxLbDVKWU5uaF82Tm9TZw?oc=5"
     },
     {
-      "id": 712092808,
+      "id": 567489803,
+      "type": "transfer",
+      "player": "Körfez bırakmadı! Kocaelispor, Uğur Kaan'ın sözleşmesini uzattı - Haber 7",
+      "player_tr": "Körfez bırakmadı! Kocaelispor, Uğur Kaan'ın sözleşmesini uzattı - Haber 7",
+      "from": "Transfer / RSS",
+      "to": "Genel",
+      "team": "Genel",
+      "tier": "rumor",
+      "fee": "Transfer haberi",
+      "source": "Süper Lig",
+      "time": "28.12 15:00",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQWlYS1Q0cVF0VXVXd3RoX04xY1BZM0gxUXJudXoxNmZMT01rTjVDM0cxWGdQOXB5LWZVVHhyTE4tR0xwVWdYcDVBU1FyWXRNNEZwNkFQRG1vd2otd0dSSTBjNGkyVTBoYXFDeVFDUWVXbGhEZEE3ZUVkbXUydzJ5aDFTOE9HVkVzeEpRVDlBYkNHRmtoM2VETzVTOENOUEZuQkdVblNmOFZXSndD0gGzAUFVX3lxTE5wUHhxQ1JfaXhTejFaSUpEbXEyNU53NlNwd1RiTlZaeVVqVGd6ZVlQY1NuS1ZiN0VZNEk4VXd1UWYxczE5VVdHdzdrQ09NVVltcG5PNFI2TWVhekFZaWRRM3RTZ3ZSZE85VTJJTkh3a3V6MC13RDhzb0VCTkE3aUxMT3g0MUdZbHR3UmFKOTU5M3AyRTB2bzdoQnV0SDNiNXhNRVhaSndTa2FQX3hyT1VLWDNR?oc=5"
+    },
+    {
+      "id": 266996300,
       "type": "news",
       "player": "Inter'de Luis Henrique için 2 talip çıktı! - Futbol - Spor Haberleri - Milliyet",
       "player_tr": "Inter'de Luis Henrique için 2 talip çıktı! - Futbol - Spor Haberleri - Milliyet",
@@ -674,21 +660,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOVMya0w4c3pHdG80bEpTUWtFUlFfbzU5NUhsaVd4cTlNYW9pbnloSTZzUzdJUXZ3dkRVMXA5Zm5XdTctTUlwbUNqNENreXI5SXdTbl9Rbnh4dV9aSFdETTNUcHprTXBQQTZqVEdCNTMyTHdWM0p0NnlVd2pqQzVjaWZLREJwQnEyV1Nr?oc=5"
     },
     {
-      "id": 411080409,
-      "type": "news",
-      "player": "Süper Lig ne zaman başlıyor? Devre arası ne zaman bitecek? İkinci yarı fikstürü - Galatasaray, Fenerbahçe, Beşiktaş ve Trabzonspor'un ilk ma",
-      "player_tr": "Süper Lig ne zaman başlıyor? Devre arası ne zaman bitecek? İkinci yarı fikstürü - Galatasaray, Fenerbahçe, Beşiktaş ve Trabzonspor'un ilk ma",
-      "from": "Basın / RSS",
-      "to": "Galatasaray",
-      "team": "Galatasaray",
-      "tier": "rumor",
-      "fee": "Kulüp haberi",
-      "source": "Süper Lig",
-      "time": "28.12 17:34",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNb0pjUXFSYWlLQmJZUjVycHJGQU5mVUFKcWtFdHZ3M1pBc0xoaUN1LXBTTTBBaGxWRHhLUXJ0QnI2NUNjeHFxSEJVckVxdGhiU0JfQnpUd0hMWW1idUdFMndrbTEzZVVOSlRsSnR0MThrcUxhN1JqekEyTjJsVEktYjhkSnl1Y05HMjdKdUlxaVhXTGU3QVEzZWxicWZWejRvXzd6cldHSXdsdzBCaEY2OUJOMlNJSFdEWllseUp1Nk00d1Z1OVhJYUNpOENoTGRZazllenZEeFBydFhxaDdiSVprUjRPOVIwM29SZElvam1rUHdtZzNzMTdVLVd2cjZibTNmM1N3?oc=5"
-    },
-    {
-      "id": 652375997,
+      "id": 973461839,
       "type": "news",
       "player": "Mauro Icardi Süper Lig'e dönüyor: Galatasaray'a rakip olacak - Sözcü Gazetesi",
       "player_tr": "Mauro Icardi Süper Lig'e dönüyor: Galatasaray'a rakip olacak - Sözcü Gazetesi",
@@ -702,7 +674,35 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGI2cEdVWGcwTjk4cjlicHBnWm1hQ0ptdjUyTnI0cVBJUGNic0NzaGk3MHlLUjhMSmFoODQwTlhYNkhOQ0s5UmhiLVdJXy10ek9YUXJFdmRiRWd0dnVmX0paVnprMEItdkVJRjNnQnIweFFhTG5fcnh3SEJFNTc3SHc2Wk1VNjJsZWVNZnhQUHktVGo5NTJj?oc=5"
     },
     {
-      "id": 661517032,
+      "id": 621208068,
+      "type": "news",
+      "player": "Süper Lig ne zaman başlıyor? Devre arası ne zaman bitecek? İkinci yarı fikstürü - Galatasaray, Fenerbahçe, Beşiktaş ve Trabzonspor'un ilk ma",
+      "player_tr": "Süper Lig ne zaman başlıyor? Devre arası ne zaman bitecek? İkinci yarı fikstürü - Galatasaray, Fenerbahçe, Beşiktaş ve Trabzonspor'un ilk ma",
+      "from": "Basın / RSS",
+      "to": "Galatasaray",
+      "team": "Galatasaray",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Süper Lig",
+      "time": "28.12 17:34",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNb0pjUXFSYWlLQmJZUjVycHJGQU5mVUFKcWtFdHZ3M1pBc0xoaUN1LXBTTTBBaGxWRHhLUXJ0QnI2NUNjeHFxSEJVckVxdGhiU0JfQnpUd0hMWW1idUdFMndrbTEzZVVOSlRsSnR0MThrcUxhN1JqekEyTjJsVEktYjhkSnl1Y05HMjdKdUlxaVhXTGU3QVEzZWxicWZWejRvXzd6cldHSXdsdzBCaEY2OUJOMlNJSFdEWllseUp1Nk00d1Z1OVhJYUNpOENoTGRZazllenZEeFBydFhxaDdiSVprUjRPOVIwM29SZElvam1rUHdtZzNzMTdVLVd2cjZibTNmM1N3?oc=5"
+    },
+    {
+      "id": 532103180,
+      "type": "news",
+      "player": "Fenerbahçe efsanesi Mauro Icardi'ye talip oldu! - Haber 7",
+      "player_tr": "Fenerbahçe efsanesi Mauro Icardi'ye talip oldu! - Haber 7",
+      "from": "Basın / RSS",
+      "to": "Fenerbahçe",
+      "team": "Fenerbahçe",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Süper Lig",
+      "time": "29.12 09:43",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeVpTRU1NVDJhalBZeVRWMzQ4SHhkUnV6MkNfd3BUQ0tKaVRpWFRlVlpsZUJ6YVA3cDlvTU1CMms5TFZXUUFQVkxMZmdlMzhuU1lYMXJidHdyUG40clVCMnJtbDRjYlpCYVZhRWhnRTMwV1hESVhZWmhvejNmclA0NDgwUHpoTmdEZGpIeDQ2Rm1QRjBf0gGfAUFVX3lxTE4wVzN2S3lYWXByOE92QkJpOG1QQTVCZUVqUU13QklILThoRUI1X1FBQnloa2l5NVpSM3ZyeVV1akdyMGJaZXdVY0NTbk9NSHVkZlg0WFpKdG1vNmRHUnVxR0NKcEhUWGVyUlFBOWFNaWY0dXZVR21YUWlZdzVOQzNCRVpCRjlMbHptT3V5N3VKOXZtRXQ4cGVlSk1Od21wWQ?oc=5"
+    },
+    {
+      "id": 246800049,
       "type": "news",
       "player": "Trabzonspor - Fenerbahçe Süper Kupa maçı ne zaman, hangi gün? Trabzonspor - Fenerbahçe Süper Kupa yarı final maç tarihi 2027! - Hürriyet",
       "player_tr": "Trabzonspor - Fenerbahçe Süper Kupa maçı ne zaman, hangi gün? Trabzonspor - Fenerbahçe Süper Kupa yarı final maç tarihi 2027! - Hürriyet",
@@ -716,7 +716,21 @@
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNak11bWxmTFdRaS1neDBrd0lSZWxseW00QUtPVGZfZ2dJNzItaGEzS1NyOXNOaWtlMy1uUEUzVzl2R1FLYTNHSGlQOXNabE93VWlZOERiSTRnU2dpLXRDREl0SnN1Y0hJU0xJZ014MkNfUzJLTlhNd1g2QTduUVpBZk4yRm0zVXJXeEk4LWl0aTdIbXhvM2V4UEo5RXE5dXkzVEZJMlQwdng3Zk9nQjdkSGVJQU1SSTh1MlRRQ3JHYzVaaTRkLUNsMC1vSkloYVNwN1hEX1hPMVVLbFJpZ1pFVFRmYjh3dUsxMmlMY2tqQ09FR1RYbWd4emJ0SHdWRmFrSVE?oc=5"
     },
     {
-      "id": 810105147,
+      "id": 189240770,
+      "type": "news",
+      "player": "Süper Lig'de Mauro Icardi sürprizi: İlk maçında Galatasaray'a rakip olabilir - Türkiye Gazetesi",
+      "player_tr": "Süper Lig'de Mauro Icardi sürprizi: İlk maçında Galatasaray'a rakip olabilir - Türkiye Gazetesi",
+      "from": "Basın / RSS",
+      "to": "Galatasaray",
+      "team": "Galatasaray",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Süper Lig",
+      "time": "29.12 09:21",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdS12ZzFqNERUSEZoeWFQNW1GNGtFVWdZQWpZV0dYNE9BZzQxazh2a0ZnZnVnQzRvcGFFeFd4dDNxZkRyd1A0WXhGT3ZNbjlYWFhlM2UyVXJsTDgzczV1RDVBVlhheVBPblZ5NUJCYXB0NTI0cWZhMlA3VDJtQzZVTTVrRkkyN1RXQ1c2MWM5cHo0S2tfVWhwb3o2UV81UlNmVWJHUTNCRDgwXzcwVjdpVkN5NC1PSUlzaS1DeXlR?oc=5"
+    },
+    {
+      "id": 936732913,
       "type": "news",
       "player": "Fenerbahçe'miz, Antalya kampındaki ilk antrenmanını yaptı - Fenerbahce.org",
       "player_tr": "Fenerbahçe'miz, Antalya kampındaki ilk antrenmanını yaptı - Fenerbahce.org",
@@ -730,7 +744,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZVNZeENjNjd0UHQxX1ZfUkJaaHlwaEx0amFsMVgwbHR3NDktSGVoN0NtRWlrTUVHaHUzLUd1cUxhTmN4T1BlcTFJck5MZ3phTl9icHlQSTR6QWg3WGhRQnJONmNBVWlnSEc3WlNOekhJV21RVk5LSnVwZjBFeVRwZVoxcVFXM1FEc2tmNmx6aVdoT0hHVWdlYzdiaDRxREdJYlVTbjgzX0xrTjg?oc=5"
     },
     {
-      "id": 993690695,
+      "id": 129753645,
       "type": "news",
       "player": "Süper Lig devinden Phil Foden hamlesi! Kiralama formülü masada - Beşiktaş - Spor Haberleri - Milliyet",
       "player_tr": "Süper Lig devinden Phil Foden hamlesi! Kiralama formülü masada - Beşiktaş - Spor Haberleri - Milliyet",
@@ -744,7 +758,7 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa1ZMWXdxMFZRbDk1VmNtY1pvNEozcFo1SlZ1WkU0ZXFTV1piUGNmOFBJR0ctaXhjdEJBaUNYMGVMWGx5WjZHY1dId2Q1QlZFQU9ZSERDbFBmM0dnZ2lTbWpsWnR1UlJ4SWt0aXQ0VU43UGxjX3RWZ1h1M0x6N3N3RTR0YlB0YllJLTg4aGJKMTRRSzdWaGVaMHFPUEFRZUE1UFJIXzdfZw?oc=5"
     },
     {
-      "id": 933534510,
+      "id": 168499799,
       "type": "news",
       "player": "Trabzonspor'da ilk yarıya Salah damgası! Süper Lig ekibinden fazla gol attı - Haber 7",
       "player_tr": "Trabzonspor'da ilk yarıya Salah damgası! Süper Lig ekibinden fazla gol attı - Haber 7",
@@ -758,7 +772,7 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeElqMjBzUVNnY0hMM3c2dWJRTEF6Z2JRaUpGc1IxMmh0ZlplVFhrYmtROGlYRlBVTExmWTFzVUZ4X3NLemZicE5qRVhMWWQxQ2NURElwdWlMRWh0WnZBengzZWdsQmdrQTd6b1U0OVBfMjMwWVpPdkNUQVhFeUdHLW1oUl9Vc0pjaVUza1RtSXliUkhFVXY4WUJIRlpYdEsxUFJfR1ZscHVQd3VfVDkyUXEwTFpTenF5R3c?oc=5"
     },
     {
-      "id": 550811462,
+      "id": 739832033,
       "type": "news",
       "player": "Süper Lig devlerinin yapamadığını Göztepe yapıyor! Kasaya 30 milyon euro daha girecek - Son Dakika",
       "player_tr": "Süper Lig devlerinin yapamadığını Göztepe yapıyor! Kasaya 30 milyon euro daha girecek - Son Dakika",
@@ -772,49 +786,49 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkRQNlZwbzgxMWY1ODNId1c5aTBsdWk5eXJkNUtJQ0pMdjN4cWhPN1htbUJtNmE4QkI4aFZpcWtranBMVm5sZWZha2d2UmFDOHIxRVhZNXdmWlZ0cjRlZXVOOGlQWmZxVm5lM1VsNFE4NTNtVEx2SWtQQl9ObkRTbHpONnFjUkFUZ2dpLTRVQ21fTEdJSU1ocXFib1nSAZsBQVVfeXFMTk5ZVUhxbGN1Nk4yZTNGVW9zcy0wVWdBYVo1cV9HbjJ4XzhMTG5tMFNWRmJpTl80aGxDYkFJdDcwYzhMbHp3YUQzeGxwYkIwWjlCV3ppQ3lVZGQyMFpXbWhvT0Q2MFZmVy1rb1JTbFREY05QcWxZOVFPaXZjaFhaRTN0NzJWaGtLNzZoSUdRSTBCSzJtMnpVMTduVEU?oc=5"
     },
     {
-      "id": 886079722,
+      "id": 900423182,
       "type": "news",
-      "player": "Beşiktaş'tan ayrılığı gündemde olan Rashica'yı Konyaspor istiyor - gdh dijital",
-      "player_tr": "Beşiktaş'tan ayrılığı gündemde olan Rashica'yı Konyaspor istiyor - gdh dijital",
-      "from": "Basın / RSS",
-      "to": "Beşiktaş",
-      "team": "Beşiktaş",
-      "tier": "rumor",
-      "fee": "Kulüp haberi",
-      "source": "Süper Lig",
-      "time": "28.12 15:55",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaE1rYVdPX0RJTFBuaHFWNVBHV3hZZjd1S0p1bjd1RWJkUGZLcWJsQUxzUDZ1b3lpNVBSMzZULUZnSGlJaUJKMVBFWXJNV2pERzBzUzBpeFE4elg1ZTVubWkzcVcydEc1QjFkWmRlT1YxdGh0SnloaXlraEEzYTBUdFhERHV3MG9KbHladTJ5LUctTDYyTkZUVnpVZWRvNG9taEotU3VQZ3k?oc=5"
-    },
-    {
-      "id": 599581607,
-      "type": "news",
-      "player": "Süper Lig'de ikinci yarı ne zaman başlıyor? Galatasaray, Fenerbahçe, Beşiktaş ve Trabzonspor'un maç tarihleri belli oldu - Haberton",
-      "player_tr": "Süper Lig'de ikinci yarı ne zaman başlıyor? Galatasaray, Fenerbahçe, Beşiktaş ve Trabzonspor'un maç tarihleri belli oldu - Haberton",
+      "player": "Mauro Icardi için büyük sürpriz. İmzayı atarsa ilk maçı Galatasaray'a karşı - NTV Haber",
+      "player_tr": "Mauro Icardi için büyük sürpriz. İmzayı atarsa ilk maçı Galatasaray'a karşı - NTV Haber",
       "from": "Basın / RSS",
       "to": "Galatasaray",
       "team": "Galatasaray",
       "tier": "rumor",
       "fee": "Kulüp haberi",
       "source": "Süper Lig",
-      "time": "28.12 10:16",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSFdVNGk1a2lVN1hnVXMwYjBucFctWlFqa0VRWlRlajY0UWpJdFhrWVNyekhFNkdILXVxTzFRaU8xUWEydURscnJvZmU4c3Z3SVVGejBuUURRTnlONXBYYUtpWWRITGNadVBWazhuUVZPVXZzQlhDYktxajZRSGtKUWJRQzUwcnN4VTVFcTVDb3JfNGxCTFlheVJ6UEhhR0RCR1NOZEFzVEhaMnRSQl9idWxRMnFoY1NQRUlQZG4xcS1iVWpudGE4LXZLbVBIdWZEX3Nv?oc=5"
+      "time": "29.12 08:46",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb0xIUEl2bVVvalM0eGl3cUF6NU1DeTBsR1otcmxiTUVGVFZxcTYwdEZIV19PWElQNVpUZzRVU0gwbVl0YTJONlNZcWR3MGtLOXpDbExnNlRlTTJHSlFWYnRoaGtVcmVSVzZqX1lPblo0MkRsNTZEWlFPb21pWEtSdFlwZjhEM0lkLVJjUElkTEFrVFRkamJGdWtRRVBocUhzQjhjQkk4dWczWFFfXzRfVGJQalZoVVVnTWFHMw?oc=5"
     },
     {
-      "id": 866419898,
+      "id": 468554862,
       "type": "news",
-      "player": "Göztepe’de Stanimir Stoilov Süper Lig’in en istikrarlı ikinci hocası! - Hürriyet",
-      "player_tr": "Göztepe’de Stanimir Stoilov Süper Lig’in en istikrarlı ikinci hocası! - Hürriyet",
+      "player": "Galatasaray'a Sane piyangosu! Premier Lig'den bir kulüp daha devreye girdi - Hürriyet",
+      "player_tr": "Galatasaray'a Sane piyangosu! Premier Lig'den bir kulüp daha devreye girdi - Hürriyet",
       "from": "Basın / RSS",
-      "to": "Göztepe",
-      "team": "Göztepe",
+      "to": "Galatasaray",
+      "team": "Galatasaray",
       "tier": "rumor",
       "fee": "Kulüp haberi",
       "source": "Süper Lig",
-      "time": "26.12 13:51",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVFqR2FKdzFVUjRMVWZheUVzeDZkak4zc2Q4aE5NQ181aEpmRkdwMjBqRzNwZnJpTFRwdDc1amcwZ1VGbjg1ajRyejFpYzAwdlNrWXhBeDV1ckRwSVVBMWtjQk95Vkgxc25tbUFndGdlN0JzdlFYWnVZMng2ZmM4aWJlVmpjLVFWRTBiZlUyRVQtWjlaa21QYkNLTTlDeW5jSHo1a1dZZDNIWVJmVGM1UGh4VQ?oc=5"
+      "time": "29.12 09:51",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcVdYblRSVldhc0lZc0lDa29iRzVHQmh3QUplYUtUZm9sTW1OTHZKRG5GVVBnOFFIdlE1cVNQZWc4aWFmRFBleGtBM0pBMVJjN2VvUWJxS0NoNnVRbi02LVlQdHNDcng2eEMxVy1BaThkNlRxREtOV2gwX29GMW1ITXdjMnlZUngweHB5R1gtNzZ0Q3RnTS1KTVRlVVkybW9CQU40SDAtdXVIOU5ucHNSakhxUjdBSWFkeEE?oc=5"
     },
     {
-      "id": 727600647,
+      "id": 689440272,
+      "type": "news",
+      "player": "Spartak Moskova'nın istediği rakam belli oldu! Trabzonspor bu kez Gedson Fernandes'e kavuşuyor... - Fotospor",
+      "player_tr": "Spartak Moskova'nın istediği rakam belli oldu! Trabzonspor bu kez Gedson Fernandes'e kavuşuyor... - Fotospor",
+      "from": "Basın / RSS",
+      "to": "Trabzonspor",
+      "team": "Trabzonspor",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Süper Lig",
+      "time": "29.12 09:58",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYUEtT29xaEZ6TXhfdG5tY3I3a3dYeWhsLUhwSzE3ZTZTejBnUXdzZ2k0NmVXdUltSS1RRXpNbDJiejJlNnFZX1J0ZGxwZkpSM1lWUUpzdXA3amVpTEtFWmhhQ1MxWlpITVVIRnZYeEVsOU5JZ1RTNk1FcmNZazYxMV84WlItRnYwQWhidkM3RS1DbV9tZWNvYVdIVWhSQVRmOTJyY2w4bDZIdzRqNjZxdEFpTWxDMl9XTHg0YlJxUUFmbVFUXzhpdEt4bVJvanhCdnNNTQ?oc=5"
+    },
+    {
+      "id": 361252322,
       "type": "news",
       "player": "Süper Lig devlerinin yapamadığını Göztepe yapıyor! Kasaya 30 milyon euro daha girecek - Haber Ekspres",
       "player_tr": "Süper Lig devlerinin yapamadığını Göztepe yapıyor! Kasaya 30 milyon euro daha girecek - Haber Ekspres",
@@ -828,49 +842,35 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ0pUMGRCZ21xdVFzVEFLSUNaemplM0pMUlhFTHIzX2hYM2pUMkRWMlhwa1V2WUl5VU5XXzMxN2RpYmZCcEJlbk8ta3VzSHFrYkVmelFMYUtpQnJQVk1TUzhlU2pfblB3RC16ZDhaN1RtM1UxS2gzeVRXTExBVlp3dGV1QjB1Qi1tdnRDTnQtM0owTHF6bzhEOS05R29wT21HOVpFemFXVW5HbEZRN0R5ZExrQlh4ZGs?oc=5"
     },
     {
-      "id": 173013586,
+      "id": 340598786,
       "type": "news",
-      "player": "Süper Lig'in ilk yarısında Trabzonspor'da Muhammed Salah fırtınası esti: 16 maçta 11 gol ve 4 asist - Habertürk",
-      "player_tr": "Süper Lig'in ilk yarısında Trabzonspor'da Muhammed Salah fırtınası esti: 16 maçta 11 gol ve 4 asist - Habertürk",
+      "player": "Göztepe’de Stanimir Stoilov Süper Lig’in en istikrarlı ikinci hocası! - Hürriyet",
+      "player_tr": "Göztepe’de Stanimir Stoilov Süper Lig’in en istikrarlı ikinci hocası! - Hürriyet",
       "from": "Basın / RSS",
-      "to": "Trabzonspor",
-      "team": "Trabzonspor",
+      "to": "Göztepe",
+      "team": "Göztepe",
       "tier": "rumor",
       "fee": "Kulüp haberi",
       "source": "Süper Lig",
-      "time": "28.12 11:14",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTWZ1OFppV240ZWh4V2JXR0tfcFhYb2RES1IxOXkwOWhpN2xBUkdBOUhyZXMzTEg1SnN5OEY4ckhnQV9iVjBrZVgzeVM2QXFFcmhnV1g2MEprN1cwcEZYRHRpSzNpVDVYS0lrbHd0SlkzN2xmQUpiTUVlTU42elE2NU80M2F3b1pIYy1RVm9Ia0ZKS053VFVZSjhTVmFVZndkT0FNOG1uVU1QTGpxN1JzRGdCYUhPUGJFR29qVGk4dVJ1d1czakNQNEFIblV5WmJQdmRF?oc=5"
+      "time": "26.12 13:51",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVFqR2FKdzFVUjRMVWZheUVzeDZkak4zc2Q4aE5NQ181aEpmRkdwMjBqRzNwZnJpTFRwdDc1amcwZ1VGbjg1ajRyejFpYzAwdlNrWXhBeDV1ckRwSVVBMWtjQk95Vkgxc25tbUFndGdlN0JzdlFYWnVZMng2ZmM4aWJlVmpjLVFWRTBiZlUyRVQtWjlaa21QYkNLTTlDeW5jSHo1a1dZZDNIWVJmVGM1UGh4VQ?oc=5"
     },
     {
-      "id": 691013484,
+      "id": 893647770,
       "type": "news",
-      "player": "Galatasaray'dan gelecek planlaması! Yerli yetenekler radarda - Galatasaray - Spor Haberleri - Milliyet",
-      "player_tr": "Galatasaray'dan gelecek planlaması! Yerli yetenekler radarda - Galatasaray - Spor Haberleri - Milliyet",
+      "player": "Beşiktaş'tan ayrılığı gündemde olan Rashica'yı Konyaspor istiyor - gdh dijital",
+      "player_tr": "Beşiktaş'tan ayrılığı gündemde olan Rashica'yı Konyaspor istiyor - gdh dijital",
       "from": "Basın / RSS",
-      "to": "Galatasaray",
-      "team": "Galatasaray",
+      "to": "Beşiktaş",
+      "team": "Beşiktaş",
       "tier": "rumor",
       "fee": "Kulüp haberi",
       "source": "Süper Lig",
-      "time": "29.12 07:00",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNblpXT1pHckpUMFRZUVRUNVdvRmxyaVNfSFRiMWQtSTNYdDVGdlVvZFVSZG9JWkVfRGpCUEZ5bjd4SkFsWFpXVlFlVmtDUnhJNUFTUVdWMVZsUHpBcXR1NzQ4eE54X3Vjd0puNld3M3JCSzBIb0Fta1IwSmlLbWt1WHlMNnVIRFl0SmtCV1VLSWFjRG5WZnMyYkl2SXFPZHZIRC0w?oc=5"
+      "time": "28.12 15:55",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaE1rYVdPX0RJTFBuaHFWNVBHV3hZZjd1S0p1bjd1RWJkUGZLcWJsQUxzUDZ1b3lpNVBSMzZULUZnSGlJaUJKMVBFWXJNV2pERzBzUzBpeFE4elg1ZTVubWkzcVcydEc1QjFkWmRlT1YxdGh0SnloaXlraEEzYTBUdFhERHV3MG9KbHladTJ5LUctTDYyTkZUVnpVZWRvNG9taEotU3VQZ3k?oc=5"
     },
     {
-      "id": 676356556,
-      "type": "news",
-      "player": "Ve gece yarısı Barış Alper bombası patladı, Galatasaray saniyesinde kararını verdi - NTVSpor",
-      "player_tr": "Ve gece yarısı Barış Alper bombası patladı, Galatasaray saniyesinde kararını verdi - NTVSpor",
-      "from": "Basın / RSS",
-      "to": "Galatasaray",
-      "team": "Galatasaray",
-      "tier": "rumor",
-      "fee": "Kulüp haberi",
-      "source": "Süper Lig",
-      "time": "29.12 07:18",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcXVJOVdxazZXcVljcDdLb1FaQURYQTB1VERDdWxCR05DVnkwQkF4Vkl3bDIwR2xoSjVRVzlVQmthSGZndmVWTEtBZTRWb292M09fUkotbWo3SEhvWUpIdl9weWFldU1QaDczdXEwelhKRk8teFpiQUJEMGs1dXQwNVE1SVBrV2pFbVNEUWxhajU0cGFhb2R3VFVzc1MtODN6a0RGSDJITmlGUm43aDZ0T1J3QnFuYUprNUstczVSWDNKOTgy0gHKAUFVX3lxTE9uVkhDNlBkODc4NGtPbEJncEhkT01zNFZpcjJxbWlGUTJNRVZxNl95ZkRGZXh0R09kaWh5dEJuaUtqQmNRQUtiaGNJQklWVkliYWVmUmVoLU9zUXNNUzYzaDluZk1LTXUyYzdYMERlX3R2ODFHMnROR0xSWi1tM082NHY1U3dRenRFa2xoRmh1SDM2U2hNSGNhRnBERUFPREY3YTRBOFhFQ3hvNFBubm1Lb0pvWVVtMFZ1d29RWUtlTHcyY0F0VFZCcHc?oc=5"
-    },
-    {
-      "id": 998329782,
+      "id": 468146368,
       "type": "news",
       "player": "Galatasaray'da 'yerli' operasyonu: Listedeki isimlerden biri Fenerbahçe'den! - A Spor",
       "player_tr": "Galatasaray'da 'yerli' operasyonu: Listedeki isimlerden biri Fenerbahçe'den! - A Spor",
@@ -884,21 +884,49 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbWYycGlxMHQ2NEdkTkFQeExPaGJxbEw0TEExY1B3eHhSc3VOSnM4S29HZlNpNUhQZDc4QWozZ3I2Y2Zma3ZORW1KSEZuazNQbXNFSTg5N1gtS0h5d1JGZk53dFQ5eWtnMnNBMzRTTjFiNXBzYlZnRnBGTDhpUUVabnRuSnNyQTJUR0pkYWFUX3ZDOGdTeHpWejU4bEVjXzVlVlJSSDI1UU1BN3JKek94YnhuZjYzQXpGanfSAb8BQVVfeXFMT0htLW5IYmY4NDhjSlFoUzctMEFSZVh4WFFsb2tzZGhUZ3VPcTItQm1Ud2RFVkJGaVdHcjMyT0FOMkJQaUlKdWNUV3hCQS1SbTF5U2FBbFdvdlZlenB2S24zaFl3bnFPbkg2eFFXclc5UlBrSlF0MU1zbTFQUllXdWFHemJvVVFHWk5vbWtNQ2J1QWJaT1dHZFhwMlZkMFRLM3RQQl9PSUtOTUFWQURkVnFoZ1RlTTRNaW5GdzhzZVE?oc=5"
     },
     {
-      "id": 896947518,
+      "id": 492209633,
       "type": "news",
-      "player": "Galatasaray'ın ocak ayında nefes alacak vakti yok! 27 günde tam 7 maça çıkacaklar - NTVSpor",
-      "player_tr": "Galatasaray'ın ocak ayında nefes alacak vakti yok! 27 günde tam 7 maça çıkacaklar - NTVSpor",
+      "player": "Grafik: Beşiktaş - Denizlispor rekabetinde 46 maç, 33 galibiyet - Gündem Beşiktaş",
+      "player_tr": "Grafik: Beşiktaş - Denizlispor rekabetinde 46 maç, 33 galibiyet - Gündem Beşiktaş",
+      "from": "Basın / RSS",
+      "to": "Beşiktaş",
+      "team": "Beşiktaş",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Süper Lig",
+      "time": "29.12 10:03",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZDRBSDdzSW5kS0Z4UmU2a2t3OUNScjJUZlFzVjRQeGsyQXZGSEFTbGR5dWE3MzlTa2o1R19yZWpTamNmS0Y5dVZIMms5b0NNUldjVnRBaTdOOTRidnN3MEItaDRWT2JhckdZbFdjTEZ2bDgySmVrMkxKc0dmbEZSbm54cGEyMS1oQmcyZ0RoSS1ock5CTnc?oc=5"
+    },
+    {
+      "id": 962182377,
+      "type": "news",
+      "player": "Galatasaray'dan gelecek planlaması! Yerli yetenekler radarda - Galatasaray - Spor Haberleri - Milliyet",
+      "player_tr": "Galatasaray'dan gelecek planlaması! Yerli yetenekler radarda - Galatasaray - Spor Haberleri - Milliyet",
       "from": "Basın / RSS",
       "to": "Galatasaray",
       "team": "Galatasaray",
       "tier": "rumor",
       "fee": "Kulüp haberi",
       "source": "Süper Lig",
-      "time": "28.12 17:35",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUROLTI4OXo4X3hmVnlIQkRtNmFLTEE1V2x4Vjh5LVJMc3lSNEhTRUM3Q3FmVE1DRnpDalBwZzFVcDRabGNFU1d4WDg5dk94MWlScHd6VzNxNUcxLUItWkRHRjI1UmpWUTFGb3pZdEJGbk5jbU9iV2trdFNUZFJqZVhVbFJSNm1lSWdqV1hXM0lkdzBMdVNYOEdmMXA3MHc1Q2U2OUJLVXR0cUpFUnVpWGhDVWhmOVlTZXlEbks2MUJLd9IBxwFBVV95cUxPZjZLSXdmUFJ3Zjc4QW1uNDNrZWo1RzZpZXpUYlVKVjFkNDgzdDMzT2J3Mk5yOXRWNG1YQkctSm1pYVA4WTZUZWxFMVJ0NG1QSEFTb2VHem41dnVwSnIxbkpaMW1UN1JybEk5VHE1WV9abnpVdUlXc2gxMWU1QjRRMWd6WkExTWQ3cTR3bkZ1dkV3RmlIMkRZdVg2bTZUcHZFRnJ2OGFrUFJKbnFWQ0tTSnlTSGU5UWNVVlVOQkliUTJ4RElGWUVj?oc=5"
+      "time": "29.12 07:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNblpXT1pHckpUMFRZUVRUNVdvRmxyaVNfSFRiMWQtSTNYdDVGdlVvZFVSZG9JWkVfRGpCUEZ5bjd4SkFsWFpXVlFlVmtDUnhJNUFTUVdWMVZsUHpBcXR1NzQ4eE54X3Vjd0puNld3M3JCSzBIb0Fta1IwSmlLbWt1WHlMNnVIRFl0SmtCV1VLSWFjRG5WZnMyYkl2SXFPZHZIRC0w?oc=5"
     },
     {
-      "id": 827002059,
+      "id": 163573715,
+      "type": "news",
+      "player": "Ve gece yarısı Barış Alper bombası patladı, Galatasaray saniyesinde kararını verdi - NTVSpor",
+      "player_tr": "Ve gece yarısı Barış Alper bombası patladı, Galatasaray saniyesinde kararını verdi - NTVSpor",
+      "from": "Basın / RSS",
+      "to": "Galatasaray",
+      "team": "Galatasaray",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Süper Lig",
+      "time": "29.12 07:18",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcXVJOVdxazZXcVljcDdLb1FaQURYQTB1VERDdWxCR05DVnkwQkF4Vkl3bDIwR2xoSjVRVzlVQmthSGZndmVWTEtBZTRWb292M09fUkotbWo3SEhvWUpIdl9weWFldU1QaDczdXEwelhKRk8teFpiQUJEMGs1dXQwNVE1SVBrV2pFbVNEUWxhajU0cGFhb2R3VFVzc1MtODN6a0RGSDJITmlGUm43aDZ0T1J3QnFuYUprNUstczVSWDNKOTgy0gHKAUFVX3lxTE9uVkhDNlBkODc4NGtPbEJncEhkT01zNFZpcjJxbWlGUTJNRVZxNl95ZkRGZXh0R09kaWh5dEJuaUtqQmNRQUtiaGNJQklWVkliYWVmUmVoLU9zUXNNUzYzaDluZk1LTXUyYzdYMERlX3R2ODFHMnROR0xSWi1tM082NHY1U3dRenRFa2xoRmh1SDM2U2hNSGNhRnBERUFPREY3YTRBOFhFQ3hvNFBubm1Lb0pvWVVtMFZ1d29RWUtlTHcyY0F0VFZCcHc?oc=5"
+    },
+    {
+      "id": 586432262,
       "type": "news",
       "player": "Beşiktaşlı Rashica'ya Süper Lig'den talip çıktı - Sözcü Gazetesi",
       "player_tr": "Beşiktaşlı Rashica'ya Süper Lig'den talip çıktı - Sözcü Gazetesi",
@@ -912,21 +940,35 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOGc2N1FOS2VwaW1XX19BRER4cy1URE5mQ1g3VWVCUWlDWmtURzJTbE5scFRwSWFFR2VUdk5jSTA4aFVXd3hyUTlaTW9kRzNMdWlPNFoyUVdVODE1aWQtelFheF81cktjYTB6VDRlSXNQanA5Y3lvY1lMZlNMNWtaMDNaQ093aW8?oc=5"
     },
     {
-      "id": 243131985,
+      "id": 747763448,
       "type": "news",
-      "player": "Beşiktaş Tüm Kulvarlarda 66 Golle Avrupa'da Dördüncü Sırada - Gündem Beşiktaş",
-      "player_tr": "Beşiktaş Tüm Kulvarlarda 66 Golle Avrupa'da Dördüncü Sırada - Gündem Beşiktaş",
+      "player": "Andre Onana'dan Trabzonspor sözleri: Beni bekliyorlardı - Trabzonspor - Spor Haberleri - Milliyet",
+      "player_tr": "Andre Onana'dan Trabzonspor sözleri: Beni bekliyorlardı - Trabzonspor - Spor Haberleri - Milliyet",
       "from": "Basın / RSS",
-      "to": "Beşiktaş",
-      "team": "Beşiktaş",
+      "to": "Trabzonspor",
+      "team": "Trabzonspor",
       "tier": "rumor",
       "fee": "Kulüp haberi",
       "source": "Süper Lig",
-      "time": "29.12 08:00",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYzRGdlhzWnVlbVVsLW91T3FnQjRROU5DWVhaSEhTVFRld2VHTEZwVnZYR2l3V3dSVERpamVteTk0TGFKdE1TbFhxNnpIOXByeXpDVmhhY001aThYemUzN2RacVNuNU9mWlY3eHlWVFNaVTNBcURIRlZ0Vmt2MmNwQ3pScC1HRWhzWHo4akVKMGYybnF2a3c?oc=5"
+      "time": "29.12 07:00",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN2JIekR1MUVaYmxpWk83QWxlUl9ILVdkOUJxTUN3ZWRhYlRtYVRybWVpWVM0OXB5UkNNQldCWmotdGgxS3VqbmkyWjZ5UjVvNTBLSUVITnltb2RZNUl3bktUR203c3J1azJtOWlsRnc5bU5lTm90cllETEZFQjR6M29UNU1tYmVPM2RlYm50OFlwWlVaVUdvNWlVUmE?oc=5"
     },
     {
-      "id": 149457851,
+      "id": 435206151,
+      "type": "news",
+      "player": "Galatasaray'ın ocak ayında nefes alacak vakti yok! 27 günde tam 7 maça çıkacaklar - NTVSpor",
+      "player_tr": "Galatasaray'ın ocak ayında nefes alacak vakti yok! 27 günde tam 7 maça çıkacaklar - NTVSpor",
+      "from": "Basın / RSS",
+      "to": "Galatasaray",
+      "team": "Galatasaray",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Süper Lig",
+      "time": "28.12 17:35",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUROLTI4OXo4X3hmVnlIQkRtNmFLTEE1V2x4Vjh5LVJMc3lSNEhTRUM3Q3FmVE1DRnpDalBwZzFVcDRabGNFU1d4WDg5dk94MWlScHd6VzNxNUcxLUItWkRHRjI1UmpWUTFGb3pZdEJGbk5jbU9iV2trdFNUZFJqZVhVbFJSNm1lSWdqV1hXM0lkdzBMdVNYOEdmMXA3MHc1Q2U2OUJLVXR0cUpFUnVpWGhDVWhmOVlTZXlEbks2MUJLd9IBxwFBVV95cUxPZjZLSXdmUFJ3Zjc4QW1uNDNrZWo1RzZpZXpUYlVKVjFkNDgzdDMzT2J3Mk5yOXRWNG1YQkctSm1pYVA4WTZUZWxFMVJ0NG1QSEFTb2VHem41dnVwSnIxbkpaMW1UN1JybEk5VHE1WV9abnpVdUlXc2gxMWU1QjRRMWd6WkExTWQ3cTR3bkZ1dkV3RmlIMkRZdVg2bTZUcHZFRnJ2OGFrUFJKbnFWQ0tTSnlTSGU5UWNVVlVOQkliUTJ4RElGWUVj?oc=5"
+    },
+    {
+      "id": 207680366,
       "type": "news",
       "player": "Trendyol Süper Lig 17. Hafta Programında Değişiklik - TFF",
       "player_tr": "Trendyol Süper Lig 17. Hafta Programında Değişiklik - TFF",
@@ -940,7 +982,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fVHF4UnRKbFdycURxUXFoWUJsUnRmRDZNY0ZCaW0zUTlQcngya2lCSy1TZ1AxZDUxRmhuRGhSUDRpZWlmcWFFTjZNLVlPVmxJNnpqc1VFV0RSVUZMZlpsR1VGWDZqcDA?oc=5"
     },
     {
-      "id": 698448799,
+      "id": 698525087,
       "type": "news",
       "player": "Trendyol Süper Lig'in 17. hafta programında değişiklik - Anadolu Ajansı",
       "player_tr": "Trendyol Süper Lig'in 17. hafta programında değişiklik - Anadolu Ajansı",
@@ -954,7 +996,7 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc3h4XzQ3UHRtMTkxSDhVQ05ma1lJdWtha25lQi1UMjZ1X21SSXB3TVFNWTR4aUxGRWJWLVRCeExIRHJwSzVFTElEY0tHaFBxY1JjT3EtUlBVUlI3eE9neUY2cjlkWjRJSkwzcTBxQldiZU1ZVGdHZFMyRUhlZWRMcUJIcTh6YkxZT1dHMmdOMA?oc=5"
     },
     {
-      "id": 896197691,
+      "id": 243890518,
       "type": "news",
       "player": "Dursun Özbek: 'Avrupa'da ve Süper Lig'de en iyisini yapacağız!' - Hürriyet",
       "player_tr": "Dursun Özbek: 'Avrupa'da ve Süper Lig'de en iyisini yapacağız!' - Hürriyet",
@@ -968,7 +1010,7 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNenVWd056S2d1RzdYM28tZVJsNGZiekktU0sxX29MN0ZwNEU5dHFDVldJWk1WaExlRHhyRFlpdGV2WExla1k1OTRPbHBfd1p2dDVnX2d0cV9NWDhqTDJRMzVNMUJOc2dNUVdTaVotX1BxREVEVl9jVFVOUjZycXBSbmZIdjdETU1CSGFKRGVUd0dXY0VyQlA1UUhVT19mWlk5Zm5aWVp3WQ?oc=5"
     },
     {
-      "id": 778964192,
+      "id": 888256216,
       "type": "news",
       "player": "Süper Lig'de 17. haftanın programı değişti - Habertürk",
       "player_tr": "Süper Lig'de 17. haftanın programı değişti - Habertürk",
@@ -982,7 +1024,21 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc25aaEI3MXRuU2FPQVpCTElka3ZYWE1NZzNNNzR2SDlvVVBsNkd0ZzFGd2h6bkp5c0dIVnlvSTZySmtIOHk2RUJkQ0UxbDlFRnRCLVo0YUpxV2I3cXh0WXA3SWYtSTBOU01rZzAyRG9ySXBaNFdiQWpxelJPMjZzcWd1OFBrbUU?oc=5"
     },
     {
-      "id": 809613758,
+      "id": 628324193,
+      "type": "news",
+      "player": "Yasin Özcan'a Süper Lig'den 2 talip! Kaderi Vincenzo İtaliano'ya bağlı... - Fotospor",
+      "player_tr": "Yasin Özcan'a Süper Lig'den 2 talip! Kaderi Vincenzo İtaliano'ya bağlı... - Fotospor",
+      "from": "Basın / RSS",
+      "to": "Genel",
+      "team": "Genel",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Süper Lig",
+      "time": "29.12 09:36",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOEpfYXZkbFY3LUZmMnJxcG9UUXNnZWd0SzZYUWU5TnVkZHhBOWx1akdxZWlkVGNYSEFGX2FnTDIyNE5aZVVWUDhyZGh6RUoyM2xkczFQNlRYdEhQaHliZU4ya1I4aEkyTDNLb2YxN3V5T2FnY1lzZFotQV9scldLQ2RxRTF6dUFhLVJkRG1YdGFnWHE4Nzl2V2xIQjIzdnRTeU1RWUpaREt1ak5QTkFF?oc=5"
+    },
+    {
+      "id": 666203118,
       "type": "news",
       "player": "Süper Lig devinden Florian Thauvin hamlesi! - Haber 7",
       "player_tr": "Süper Lig devinden Florian Thauvin hamlesi! - Haber 7",
@@ -996,7 +1052,7 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX2JLQ29vUzVuMW5CbUtsMk9tdWRGOU05UWlVYVF6dU1QRDdNT2xhd1g4YXJVU1FNU2xmS245VDJMRVVzQVpxSW4zMmRmdTUzOUNYOHNxMVB3UWd0X0dkSkFYeE4zZm8xYlRZX1UyMHh5dnlfTGtabXF5a2ZSc052TU5WWThXeHgyN1R0SnFDN1lfaEXSAZoBQVVfeXFMT0N2d2lwa1cteGQ3cXpuN3VDTlV4eDFHRU5ZSUNvUXlGTHgxQ0ppd2FxX2lURjNqWm10bkdQdFV1eWo2bm1pcEFjckRpeVA0TmNZbnoySUlWSEE4dkNMWkdMb2hYczFmNjV4ckt5X0VXTW5OdE1Wa0lxR0JIT3NZazJvbC1GSDU4NWpodWVON01kYWVCdlJiTDdPdw?oc=5"
     },
     {
-      "id": 942309480,
+      "id": 256060406,
       "type": "news",
       "player": "Süper Lig'in 17. haftasında 4 maçın günü değiştirildi - Cumhuriyet",
       "player_tr": "Süper Lig'in 17. haftasında 4 maçın günü değiştirildi - Cumhuriyet",
@@ -1010,21 +1066,7 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ0Q5Wm8zaVhtcUtSMFphaWt6Um45SU40RUZ0LTNRTXNiM3YyRnYwbkxRanRXQk9zTy1HWEl3NHVRaURDekczZENzbzIxdi1OTlh6TXJXb09DU2tHQUxJM1hMMFVMdWtWRUN4TnZHcjFzU1V0dHdST2JwN2FtTFZCaU5pMjN0VVRQanVEeHVCenllSl9RaklPNXRSOA?oc=5"
     },
     {
-      "id": 367527711,
-      "type": "news",
-      "player": "Süper Lig 17. hafta programında değişiklik - Hürriyet",
-      "player_tr": "Süper Lig 17. hafta programında değişiklik - Hürriyet",
-      "from": "Basın / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Kulüp haberi",
-      "source": "Süper Lig",
-      "time": "28.12 16:40",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcWZ4U19IQjdSZDQ4ZEJZSGstdzlNZlZFNXQzN3NkV05jMjRyX0RoaXF0UmJGVEhUX1Y4ekNiTThBQmM2Qms2aC1ldkZYQWNYTGJFVExuVm5hdDFYSWJWZkNSZXFsOU83QlNudC1oT2JaVE10V2diVXYyTDNXdXpEOGFOMmtEM1V3VzZGcVlrV3U1cG8?oc=5"
-    },
-    {
-      "id": 805635632,
+      "id": 533897286,
       "type": "news",
       "player": "21 maçta 21 gol katkısı verdi! Süper Lig devi listesine ekledi - Sözcü Gazetesi",
       "player_tr": "21 maçta 21 gol katkısı verdi! Süper Lig devi listesine ekledi - Sözcü Gazetesi",
@@ -1038,7 +1080,21 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2NfaFdtSHQzWTZ5NnBEV19xcGFaRDNCREcyWjFXblVzTHVoWC0tQkl6V2kxSzhrNFJWOVpzWkZ2Q0h4X3dUa0VHXzRoT0JzYnNVaUNUajhZTFNaVTNBTWRBYXJ3OTNBMHd0UHRTcklON0d0UUN3dWw2OXRoYUNpa0dNY0h2R3hmRVdXVF9hX2Y5LUQza1dyRmN3?oc=5"
     },
     {
-      "id": 651077997,
+      "id": 188451433,
+      "type": "news",
+      "player": "Süper Lig 17. hafta programında değişiklik - Hürriyet",
+      "player_tr": "Süper Lig 17. hafta programında değişiklik - Hürriyet",
+      "from": "Basın / RSS",
+      "to": "Genel",
+      "team": "Genel",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Süper Lig",
+      "time": "28.12 16:40",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcWZ4U19IQjdSZDQ4ZEJZSGstdzlNZlZFNXQzN3NkV05jMjRyX0RoaXF0UmJGVEhUX1Y4ekNiTThBQmM2Qms2aC1ldkZYQWNYTGJFVExuVm5hdDFYSWJWZkNSZXFsOU83QlNudC1oT2JaVE10V2diVXYyTDNXdXpEOGFOMmtEM1V3VzZGcVlrV3U1cG8?oc=5"
+    },
+    {
+      "id": 540245173,
       "type": "news",
       "player": "Süper Lig'in eski yıldızı hayatını kaybetti - Sözcü Gazetesi",
       "player_tr": "Süper Lig'in eski yıldızı hayatını kaybetti - Sözcü Gazetesi",
@@ -1052,7 +1108,35 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkNqX2hJN2ZZNFh6aVBKSElkQ0pkUWo4UzJKZ0tGVE1uNlNFVnBuS2ZWeTV5eWtQYWx3d2RvY0hxVFNnMlVIYlo0M1BNTzFwdHZUbVdIOHR4NTVCZWYwMms0dlh2QjBUMlRMcEhJWkxUdElDSnZtT1Zxa3QyTWJ2X3I5b1RVTkpkaFNwN1FhQWQ0ZVY2cTdpMENHajU1eEp3?oc=5"
     },
     {
-      "id": 371064279,
+      "id": 671496840,
+      "type": "news",
+      "player": "Geri dönüyor! Icardi Süper Lig'in ayarlarıyla oynamaya geliyor - Haberler",
+      "player_tr": "Geri dönüyor! Icardi Süper Lig'in ayarlarıyla oynamaya geliyor - Haberler",
+      "from": "Basın / RSS",
+      "to": "Genel",
+      "team": "Genel",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Süper Lig",
+      "time": "29.12 08:55",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVlqMy1zWXhfZHd3MUVwSHVSa1F5VXdDNjZnN01rc3l5LW5WX1RXOGY5S28xelJFSzFCVGxNNXRRVGgxMTd3eWxkeHEwWHFUTVJFejVvc0xYRHQyc3k0UkQyaGJnZDZzRS12d2lXbF9tU2JRTG5Hc3BiMl9aa2dJdjk0bTBpS1U1d2dpbHNNV2hqb2t40gGTAUFVX3lxTFB2RUpYeDlQUjhKY3p4NnVLSU5ONFlKY2hXZnA1MEJmbms2eUpvQ21CdmFjOUNlTlNIWEJERlMzak1CZzMxSVExVGQ0T0JoX2h5eEczR25TYmFHcm5xSDB3eUFvSEhOcEZteVVfOUJadkdMVW4tSGpySWpOTHBNV1VpbXlQdkIzWGZ4ODh4YWdWRFVYUQ?oc=5"
+    },
+    {
+      "id": 918191551,
+      "type": "news",
+      "player": "1.5 yıl önce pazarcılık yapıyordu. Süper Lig ekibinin yeni forveti oldu - Nefes Gazetesi",
+      "player_tr": "1.5 yıl önce pazarcılık yapıyordu. Süper Lig ekibinin yeni forveti oldu - Nefes Gazetesi",
+      "from": "Basın / RSS",
+      "to": "Genel",
+      "team": "Genel",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Süper Lig",
+      "time": "29.12 09:18",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM056N1lyUU9UeEFHWU5DcTlyYUY4MjFHMjRFVENERjB1S2p2bmloOE5TVzlFVXBXWWl0bmVuTEZrRUhuQjQtTmVjbEZadEo4clhGeTJaTDZlMVNlMmdBQ3JTVTZFMExjR1JwcmNJWDZnM1hkdWI4S0RIS0FZc2xlT2p4TTVtM2QwRG15R3JZczFxcGoyelA4VlMzLVgyWjhCTHAw?oc=5"
+    },
+    {
+      "id": 895885767,
       "type": "news",
       "player": "Süper Lig'in 17. haftasının programında değişiklik! - Haber 7",
       "player_tr": "Süper Lig'in 17. haftasının programında değişiklik! - Haber 7",
@@ -1062,11 +1146,11 @@
       "tier": "rumor",
       "fee": "Kulüp haberi",
       "source": "Süper Lig",
-      "time": "28.12 17:24",
+      "time": "28.12 17:25",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTl9aV3RrMmtTUFVUbWJPVFQyLVhlOHBwWjE3LTNRS3N3YUFmQ1ZSTWlYRDREZ2M4NHZFYjZidUNDSDMyOWs3OTYxemt2UDNmcHdhV1RFaktGaHI0bmRELW9XdjNLbldDWnBzd0FGUElnM2V5enJuQU8xbllOUHg0dUl0N1YxVGJjdVBjR1RBckdTQ244RzY0Zm1JMUPSAaMBQVVfeXFMTjdSR0o3MlRsRVhfMlpMcEhncjdZWjhUNDhxZDVwWDA1TVVBWmpoVHhfVTc0NnRBSXdmMTIwRUZXQUpsZ0lTSzMyd0NTZE5pM0NjS3JLYWZPQmdDQ0RBOTV2TWthVi05dXpSbVd5Z01rTkVYVl9BdDducG9DdS05U09RMlBvYUFDYmI5czREUlZZRXBiS1Q4Z0FLWTR1a25DX2ZoUQ?oc=5"
     },
     {
-      "id": 244779015,
+      "id": 447344579,
       "type": "news",
       "player": "Süper Lig'in yıldızı için birbirlerini ezdiler: Sokaklar doldu taştı - Sözcü Gazetesi",
       "player_tr": "Süper Lig'in yıldızı için birbirlerini ezdiler: Sokaklar doldu taştı - Sözcü Gazetesi",
@@ -1080,7 +1164,21 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONWZRZ1Q5Vkp4ZjF3Z3NkMlFwUjdDa3Y4eF9oeG1TYzZDNVl6cmh1M0RKeTJ3LUZDb05iS20zUGdGeU5MV182Y0xsT3g1ejRtbWhBU1E2Y2hFNGVrNGpNYkpWRVlpMHNVMFhKQWcyQWdQQVJkSEZNTl90VFZPaVB2WkJ0NkJvRDZjdUdmTlR3NVZtcENPR2tBZFd2NGQ4RXhoQ1HSAacBQVVfeXFMUExTanRrYlgwQ1dsbk1IMW9JbGx5bms5TC05S0FkY0wzXzVrU0MxR09mck5SNEE3azFoMmV6cWN0SXlhQlR0UmpJdGRud2RtNjlQLWVTV1gxc2FCRGhIWVNVMGtkTUpVTkRHdTQyendYRVFGSmxhc1RxX2dudGVWNmd3MERWUU5lNkVCcjNtLV9qUXNPdXJsLWVseWxoSWRGTUFwVG1DRUE?oc=5"
     },
     {
-      "id": 459302958,
+      "id": 838540419,
+      "type": "news",
+      "player": "Mauro Icardi hakkında bomba Süper Lig iddiası! İmza atması an meselesi - Haber3",
+      "player_tr": "Mauro Icardi hakkında bomba Süper Lig iddiası! İmza atması an meselesi - Haber3",
+      "from": "Basın / RSS",
+      "to": "Genel",
+      "team": "Genel",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Süper Lig",
+      "time": "29.12 09:19",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX3dhSHoxM2RrVjhXWFhkaHM2OXlVUDI4WWlha1JmZndIcjlDN2xKZmJzRzBfTXdwZUxXWEs0MW1UY1RsNUZTV1FXdkpyb0hSMVoxWU4xRHkxRVdraFJfdmdmSVBxM3M1WGJpSGtiUUQtQWtDV2J3VVpLUUhoeElJMW1lQkE3RGx6aUtWM0pwbGg3V0ZCU2t5dHBXTTc4SzVrZlpPdG1tanFuRGtycEpEWDhaS2RzMWktWm04WnlfLS1LQnRUV25vOXc4cXNWbEhuOWxIVw?oc=5"
+    },
+    {
+      "id": 599132183,
       "type": "news",
       "player": "Süper Lig'den mahalle turnuvasına: Osimhen ve Olaitan Nijerya'da buluştu! - Habertürk",
       "player_tr": "Süper Lig'den mahalle turnuvasına: Osimhen ve Olaitan Nijerya'da buluştu! - Habertürk",
@@ -1094,21 +1192,7 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUmN2eGFnekFyVGs4NmZjWEUza252NWNaRTBXLXdHMkFGRWcwMGxMYjdYZGpXMUhtdkQ2TXJDbzh4b0MyTGNNTjZZemFGYkpuZFRNQ2ZrY25mbWY2RFZGUGcwWXdUZC1HRnQ0cmdNY0UzUmc5Z1Axc1U0LUdrRFhuR1dLeFdxMWdDSXNac1c5MjRoVTg1SU16V2RILUhMUVdkalc3eDNjUTI5WUZ4YXhN?oc=5"
     },
     {
-      "id": 380980396,
-      "type": "news",
-      "player": "Süper Lig'in ilk bölümünde 18 takımda 450 futbolcu forma giydi - Mackolik.com",
-      "player_tr": "Süper Lig'in ilk bölümünde 18 takımda 450 futbolcu forma giydi - Mackolik.com",
-      "from": "Basın / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Kulüp haberi",
-      "source": "Süper Lig",
-      "time": "28.12 21:10",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWkRPb2JDbUVRR2hQemZWcWZhOTdneG5yVWprQjZmSUZZbWI4SURNcnZJLTJnMnU1QklmQlhUZnQzUmVvWEJlOVNJSF9tbnlreXI0Z1Bsd1JkZW9uVGNXQkJXWWJKTnU2bkpOeUFEZnU5ZWp0ZGU4Z1NfUnlEaTRRT1A1NktWUURjQjdaYmFxZ1VvNFdab21meC11VHU3eFprelBUSXllRVFEV0FvRjlvSjhtRUhrU1dnWUJyaGp2dGhOYzNtRmR3dE5tOGVGaEVBMVE?oc=5"
-    },
-    {
-      "id": 920670747,
+      "id": 810408463,
       "type": "news",
       "player": "Süper Lig’in alternatif evrenleri - Gazete Oksijen",
       "player_tr": "Süper Lig’in alternatif evrenleri - Gazete Oksijen",
@@ -1122,21 +1206,21 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOHE5WWFEd0FYbFczLUFhVVNDREJXU3FMandZSzhDdlBCRU1MOUp0M2JuQXBnblJlbDFKemhmX0RpdXNQX0VHaXVTOEwtRFpkSFIzNXN5QzU1SVBtdlRTTXRTN19JVERld08tQlBwZXBxTkxoQnltZG9XdHU2V1Q5eQ?oc=5"
     },
     {
-      "id": 293743634,
+      "id": 630049654,
       "type": "news",
-      "player": "Milot Rashica'ya Süper Lig'den talip çıktı! - Hürriyet",
-      "player_tr": "Milot Rashica'ya Süper Lig'den talip çıktı! - Hürriyet",
+      "player": "Süper Lig'in ilk bölümünde 18 takımda 450 futbolcu forma giydi - Mackolik.com",
+      "player_tr": "Süper Lig'in ilk bölümünde 18 takımda 450 futbolcu forma giydi - Mackolik.com",
       "from": "Basın / RSS",
       "to": "Genel",
       "team": "Genel",
       "tier": "rumor",
       "fee": "Kulüp haberi",
       "source": "Süper Lig",
-      "time": "28.12 10:09",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSkJtRG5kNnoxclhNQmpFZHYxN2hpU2JqQ0VRaFV2ZkJfOFd4M3FqMk5SWHVMZ3lZVnNla3hrdkVZb0F0XzJXZ0hpU01JN0xzZlZIZ3VzMHRfTzRBQVRQWXZKUk1JaWk1c0pQUm1hNmZpRElSQ1BES2l5bWl3blFWVTVUSVprNEs2ODcxOFd4Vng?oc=5"
+      "time": "28.12 21:10",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWkRPb2JDbUVRR2hQemZWcWZhOTdneG5yVWprQjZmSUZZbWI4SURNcnZJLTJnMnU1QklmQlhUZnQzUmVvWEJlOVNJSF9tbnlreXI0Z1Bsd1JkZW9uVGNXQkJXWWJKTnU2bkpOeUFEZnU5ZWp0ZGU4Z1NfUnlEaTRRT1A1NktWUURjQjdaYmFxZ1VvNFdab21meC11VHU3eFprelBUSXllRVFEV0FvRjlvSjhtRUhrU1dnWUJyaGp2dGhOYzNtRmR3dE5tOGVGaEVBMVE?oc=5"
     },
     {
-      "id": 152839553,
+      "id": 940972332,
       "type": "news",
       "player": "Süper Lig tarihinde Ankara'yı kaç farklı takım temsil etti? - Yeni Ankara",
       "player_tr": "Süper Lig tarihinde Ankara'yı kaç farklı takım temsil etti? - Yeni Ankara",
@@ -1150,7 +1234,7 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOTFlWHo1NVpuR3lOd2ZBRjFWamtYdFlzVmVrc3E4elpYaDV5M0NSV1dHZF9rY3ZHUkRYSFJrVnBERWJRckk2RHgwUlFYTWxRNmlvUnJnN2JhQktibVBEZzk4YVVPcXZmdUJfbnc0VTE0aE0yUDRPaGkyVXRPUkNFcHVrQkxuSk40bDVSb3h1UnNZZWFZd3drVmw0VEs0U0RUZXFJ?oc=5"
     },
     {
-      "id": 797866776,
+      "id": 695922775,
       "type": "news",
       "player": "Süper Lig'in 17. haftasındaki maç takviminde değişiklik - Haberler",
       "player_tr": "Süper Lig'in 17. haftasındaki maç takviminde değişiklik - Haberler",
@@ -1164,35 +1248,21 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTHB3UlZhWkI0dTZrcmVXRk4wRVJHV1NCSDhfVDJMZ1VPTThSQVp2ODNXRmJiTzJsV2lQUzlkV2loWldaY2FmU3FZRTJSc3hiUXpEUEF2bF9Xd0taUVo2c3R0OHFNb2NaTHB4WEtHVXF6RWtGUnV1NDdOMTQ2U2g3RzBCeWx3NjgwNk96dmhCWUFEaG1wNWdXedIBkgFBVV95cUxPMEp4TEFNUm1pWFlIZ2cwTkRQdHBxTk94ZDBxbU91NU1aS2RsMVo5N3BsTXBPRUViNzJHbWJBeG5TS21VUlR6MjRGUGstcmFoMjNvdGxCUXJxUUdjb2J2X0tqQXJMMWc0ZWpkTmd4dlRIQUxzemZjcnpWemc0bU9aLXB5d1cxNkRqN3J5OGQ1U28wUQ?oc=5"
     },
     {
-      "id": 188444195,
+      "id": 434998454,
       "type": "news",
-      "player": "Ziraat Türkiye Kupası son 16 maçları Süper Lig 17. hafta programını değiştirdi - Son Dakika",
-      "player_tr": "Ziraat Türkiye Kupası son 16 maçları Süper Lig 17. hafta programını değiştirdi - Son Dakika",
+      "player": "Milot Rashica'ya Süper Lig'den talip çıktı! - Hürriyet",
+      "player_tr": "Milot Rashica'ya Süper Lig'den talip çıktı! - Hürriyet",
       "from": "Basın / RSS",
       "to": "Genel",
       "team": "Genel",
       "tier": "rumor",
       "fee": "Kulüp haberi",
       "source": "Süper Lig",
-      "time": "28.12 18:02",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM3pDTTltbnB4NVBMaDdWYlFLRWZNWFZwNDdnN0ppUWN5bGphbk9abm9LZTRxNHpCaXpveFVuSzBxd1dpSGt6b0FHYk1EbVdLRFp2WE05YktUWlE3NDhFbHkxbTIxSk5UZzhzb2Z4aFBkdEtabUdNLWtEOGlQNVpzMzZOVmFBeHhDaGJpZUI3bC16WHRrak84QVpfdWbSAZsBQVVfeXFMTmxXdktlUmF5eGE0THJtdjRZd3lDSE5sd0VtVm4zajJGUnRYZFVZUnQ2TV9nQlVkckJDZDFZZHAzUklCb0ozbmxfRnFaQ0JoMjE4bkl6eEFwanc0aF9meTRZUW1jeWl1SGlLMnU2LXdEaEJYbDhyX1I0RXAwOUhyaDhDcjZ0REVOamhnX2VSaGR3WHM3WVR6Q2NfNG8?oc=5"
+      "time": "28.12 10:09",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSkJtRG5kNnoxclhNQmpFZHYxN2hpU2JqQ0VRaFV2ZkJfOFd4M3FqMk5SWHVMZ3lZVnNla3hrdkVZb0F0XzJXZ0hpU01JN0xzZlZIZ3VzMHRfTzRBQVRQWXZKUk1JaWk1c0pQUm1hNmZpRElSQ1BES2l5bWl3blFWVTVUSVprNEs2ODcxOFd4Vng?oc=5"
     },
     {
-      "id": 292061346,
-      "type": "news",
-      "player": "Türk futbolunun çarpıcı karnesi ortaya çıktı! 50 lig arasında son sıradayız - A Haber",
-      "player_tr": "Türk futbolunun çarpıcı karnesi ortaya çıktı! 50 lig arasında son sıradayız - A Haber",
-      "from": "Basın / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Kulüp haberi",
-      "source": "Süper Lig",
-      "time": "28.12 13:30",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1VuS1d5eVljTWRlQkxmcld2N04xNUJKT3RGcklCS3JQczBuYlNWaVJMQkRfZm04M3VVTEt6QVlwcUc0SDhzOW9DTEZlLXV4bXVSTmh0RzNsQ0hDWW5rN2VYcVQ0NE9MOVJ2OVZ3RlJZc1Fidko3bHM5bGlCTzNnT2NRZUpEbVQyVE9qYU9qZW9oOGVrdTZpcGhucFNtYkNTTzNCeA?oc=5"
-    },
-    {
-      "id": 799415882,
+      "id": 937106858,
       "type": "news",
       "player": "Süper Lig'de 17. hafta programı değişti - Fanatik",
       "player_tr": "Süper Lig'de 17. hafta programı değişti - Fanatik",
@@ -1206,35 +1276,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ1dyUVQybGpla00zX0dWSXFTd1l2VGtYb0x6cUJTNVNYQjJ1MHo2N0lLc3lqY0phVVBkeWI5N045aEZUMzNJMFcwbE5PaFg4ekozZTFIQUQ0bEIxdEczNEE2OW8wWEZKd0N3S3NaOExSUV9yNDFGckZna0l2RzIwcVhHQ3ZOZw?oc=5"
     },
     {
-      "id": 688900259,
-      "type": "news",
-      "player": "TFF'den son dakika kararı! Süper Lig'de dört maçın tarihi değişti - Bu Sabah Malatya",
-      "player_tr": "TFF'den son dakika kararı! Süper Lig'de dört maçın tarihi değişti - Bu Sabah Malatya",
-      "from": "Basın / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Kulüp haberi",
-      "source": "Süper Lig",
-      "time": "28.12 20:15",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZXR2Uk9MdXdtX3ZsU1d1YWtOUXowU3FHRl9TTU04VWprWlRRNWhEM3htN1FSZW1GT1JOSmwzZGxhbzF2aW1ySjNkdGFQQk55OXpqLW9hYkZyN2FXSVJ0ZThTcVROaDNjNENwaFNhTGl2VGxLM3N2ajdPaFl3SnFyUlpyQWVHZ1pEOEc1cHU1Y1Q2RzV1MVcteQ?oc=5"
-    },
-    {
-      "id": 641688319,
-      "type": "news",
-      "player": "Yasin Özcan'a Süper Lig'den sürpriz talip! - Hürriyet",
-      "player_tr": "Yasin Özcan'a Süper Lig'den sürpriz talip! - Hürriyet",
-      "from": "Basın / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Kulüp haberi",
-      "source": "Süper Lig",
-      "time": "28.12 09:47",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTEgzRmpYZ0hWVTktUms1TFNmYXJSTzVQS2dsbXhFa0NPRUNwemtidXNNWFh5Z09vUmdzOWFueWE4LW1feEU4Q2h3Q2JBSGNqdjVOVV8yYlBxTnJ6aE1mZ2dOamNUZm9BNlBLbFlneVZRdTZrVVBxR2hNRTdaOHZuRnUwNGlpMS0zR2diSnJiQQ?oc=5"
-    },
-    {
-      "id": 800779790,
+      "id": 237303503,
       "type": "news",
       "player": "Süper Lig'de 17. hafta programı değişti! TFF yeni maç takvimini açıkladı - İstanbul Ticaret Gazetesi",
       "player_tr": "Süper Lig'de 17. hafta programı değişti! TFF yeni maç takvimini açıkladı - İstanbul Ticaret Gazetesi",
@@ -1248,7 +1290,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckpVWE1KSWtoeW43MDc5enViUkVYaF9keE4wRldxaFYtWjhjWVJLenpwRGR3aGpjR2RhQW5DbXp0UFJOT3lGTW5EMkRiTEZ0SG54cVBPV1BCZ3lNeEhLUGNSQUxubHJ6U2dMcjVVV2JJc0xYNDYwR1Z5UVNWR2ZtdGFsZjhHMktEVXgxTXllZWlmRUE5QWwxaHlNTWxINGt4Zm1RdXVWdF8?oc=5"
     },
     {
-      "id": 737453027,
+      "id": 445964643,
       "type": "news",
       "player": "Süper Lig devinden flaş Onuachu hamlesi - Cumhuriyet",
       "player_tr": "Süper Lig devinden flaş Onuachu hamlesi - Cumhuriyet",
@@ -1262,7 +1304,21 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSVVXRlFSY3dnUWFJRWdIVFctTWFjZklzSXJ1SmZGSzhZQjhfS0ZmSzhJdW5TNjE5TUpQczR3SlVFMkJUQ0d4MWdoQkdHdVhuX2F5blVwVkVvVXphcFRyaHgxc1JJMFhjSVhyMlhYbDlmdWVpRmp6RjNhRVBESEZNQzR6bE1yZDZac0E?oc=5"
     },
     {
-      "id": 216172537,
+      "id": 183350038,
+      "type": "news",
+      "player": "Yasin Özcan'a Süper Lig'den sürpriz talip! - Hürriyet",
+      "player_tr": "Yasin Özcan'a Süper Lig'den sürpriz talip! - Hürriyet",
+      "from": "Basın / RSS",
+      "to": "Genel",
+      "team": "Genel",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Süper Lig",
+      "time": "28.12 09:47",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTEgzRmpYZ0hWVTktUms1TFNmYXJSTzVQS2dsbXhFa0NPRUNwemtidXNNWFh5Z09vUmdzOWFueWE4LW1feEU4Q2h3Q2JBSGNqdjVOVV8yYlBxTnJ6aE1mZ2dOamNUZm9BNlBLbFlneVZRdTZrVVBxR2hNRTdaOHZuRnUwNGlpMS0zR2diSnJiQQ?oc=5"
+    },
+    {
+      "id": 797688558,
       "type": "news",
       "player": "Süper Lig ekibinden Mustafa Hekimoğlu açıklaması - Türkiye Gazetesi",
       "player_tr": "Süper Lig ekibinden Mustafa Hekimoğlu açıklaması - Türkiye Gazetesi",
@@ -1276,77 +1332,7 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdW1nUjVIR1JTQUNuMmRTRXMxZlViNEdCdUlzZnN1ZjZpR1A0TnBLd1ZrbWd6a0NicFN6NmZ1Wmo0Rkp3WlBma0VqMDFSVFpMdDFXVm5oZnZhNzAzY2F0cTd4TmJMenFPUXZNU1RnY2J1Z0oxZjRqbE9FTjJ1Q3ozSFZUdnU3cjYxbzZRVzU0Q016bmY5UnBqRHhOS3I?oc=5"
     },
     {
-      "id": 950730896,
-      "type": "news",
-      "player": "Trendyol Süper Lig 17. hafta programında değişiklik - Konhaber",
-      "player_tr": "Trendyol Süper Lig 17. hafta programında değişiklik - Konhaber",
-      "from": "Basın / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Kulüp haberi",
-      "source": "Süper Lig",
-      "time": "28.12 16:57",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaThlMW9iVlV0Q25IM3BLQVB1eGtaYTh2ZTBwM2Zma1M4a205T3Q0ZHVIR0c3SzQxRmtkVzNobVU5eTlIcHNyTEZmYTVHeUJSX2lKalNjS3N5VVVnMExSTWkwRmNsYi1qSkFtWjI4eU9oME9iVTlVLUlQb2ZPaTNmYk5aWDdaVlVraDRiOWdWakttalZhS2c?oc=5"
-    },
-    {
-      "id": 338740218,
-      "type": "news",
-      "player": "Süper Lig'de her 100 oyuncudan 57'si yabancı - Haber Global",
-      "player_tr": "Süper Lig'de her 100 oyuncudan 57'si yabancı - Haber Global",
-      "from": "Basın / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Kulüp haberi",
-      "source": "Süper Lig",
-      "time": "28.12 11:35",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWks3OVZqTWc3VmxYbkk5OUJXaG5sdFdidkhjbGlGZmpzLVRfVmdqNWNfT2trYmpNZHhkdzNqTDIwN19pemd3M2ZheUdtNmZBWWhZcDVzTnQzd0JnLVducTRRaUh1UFdfZGFPazMxLXRWSDdHc3hralhkdzBabndPcGtlZm0?oc=5"
-    },
-    {
-      "id": 775306741,
-      "type": "news",
-      "player": "Süper Lig'de 17. hafta güncellendi: Kupa'da fikstür - Bursada Bugün",
-      "player_tr": "Süper Lig'de 17. hafta güncellendi: Kupa'da fikstür - Bursada Bugün",
-      "from": "Basın / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Kulüp haberi",
-      "source": "Süper Lig",
-      "time": "28.12 18:31",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRXg2c1FMc0VlaXFoZDNZcXA0Q3VFZXRCMlY2MFJBd1FBNHRNVWFpNFd2aEdqVmZnRTctcGdYYVE3bDBpSlVMMDJvTENHcEZyRm5KMHdndVA2TW94MXJOZG9qbHg0NFVwNUd1ZTgyNExmUUU4LXhlVExiQlhrbVBFbGRoUk5EWk9fUkJvSFFDOGRqZFhNZ0RmNzFLR3pEUdIBoAFBVV95cUxNb3o2OEpTdTM0QzVkbzF4UzkyLWtTUlJjQmRNOU0wd3AwOTlmUlpTdjlybTEtSHEyVlZXUGx0Nm41eEJPbGVVaDAtcVFOLVkwVnVaY2Z3b1ZReGZHQXB4U21BTnVTX0N2Q2xfSjRqeTFIazVkdVVBMWhVMjMtblhJM0lWM2liejZIalptc0h5Q2JpcGRob2JpRV9DNXJuRV9q?oc=5"
-    },
-    {
-      "id": 477993960,
-      "type": "news",
-      "player": "Türkiye Kupası Son 16 Turu maç programı belli oldu: Süper Lig'in 17. haftasında değişikliğe gidildi - T24",
-      "player_tr": "Türkiye Kupası Son 16 Turu maç programı belli oldu: Süper Lig'in 17. haftasında değişikliğe gidildi - T24",
-      "from": "Basın / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Kulüp haberi",
-      "source": "Süper Lig",
-      "time": "28.12 16:31",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeDJNWU1EcjdYNkNRdXhUejE3c2xKVWNPdExNdk45bjdGVi1xb2cwLUZkamd4dEtmZDBhS2pSVmd5bXE0TnZ5QXRYbm9TUmlueWJMNWd0VVY1Ty1IMENYSlFBOHJZZzhmTHFFV19ZbDRKaGd1TDlEX2JmR2l4cTNCNnI4c0RsMjBtbVhDaER3T0RDaktVVlVPZlpuNl9nVmdCUi1TQVpZWHFiVzdSdEFxNzlfcjVwZEE1VnpJTEhWX2kwY21iZUNZ?oc=5"
-    },
-    {
-      "id": 753149948,
-      "type": "news",
-      "player": "Batista Mendy menajerini değiştirdi! Süper Lig’den yoğun ilgi var - 61SAAT",
-      "player_tr": "Batista Mendy menajerini değiştirdi! Süper Lig’den yoğun ilgi var - 61SAAT",
-      "from": "Basın / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Kulüp haberi",
-      "source": "Süper Lig",
-      "time": "28.12 15:16",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU0dNTXE1NHdieG5lenBhcWJNTmdiZlFaTEYwcElLZkhONDExSEpKMGszOHdQbXNYcHJsVnAyQzg1aUNod2pKLWk0OWYtclRMcVZQbXlQSEg0U1lDRUQ4QlJhelhCTDRhbjZzcFIxT1RpbFgxV2JEQURXOWdNQS1pdXN4VXZSekRjOFJaWE10VQ?oc=5"
-    },
-    {
-      "id": 933946810,
+      "id": 405917446,
       "type": "news",
       "player": "TFF'den fikstür değişikliği! Süper Lig'de 4 maçın tarihi yeniden belirlendi! - Mersin Halk Haber",
       "player_tr": "TFF'den fikstür değişikliği! Süper Lig'de 4 maçın tarihi yeniden belirlendi! - Mersin Halk Haber",
@@ -1360,7 +1346,21 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQkhSLVJTMEx5V2xSdV9Udms3QTRmbzNsZEVoazBEX216WTdzSFJFYVdncmUxLXkzRTlJUHdPb01vbGRnYnBrN0FZeFFidkNUSzczSUdSb3FxcU02UEtVVXB1YXZ6d0NId0V4X1BmM0llYTBkRUQtZ1BYb3hvNlVhODhCTm5lLVFvbXhMNU9hM0VHUThVNkRWb2M0dzUwOVVIQWpXQlU1cHZ0c0dKUDF4X0ItWFhwcXlPTmJoX2JSVkszQQ?oc=5"
     },
     {
-      "id": 785319081,
+      "id": 330492274,
+      "type": "news",
+      "player": "Batista Mendy menajerini değiştirdi! Süper Lig’den yoğun ilgi var - 61SAAT",
+      "player_tr": "Batista Mendy menajerini değiştirdi! Süper Lig’den yoğun ilgi var - 61SAAT",
+      "from": "Basın / RSS",
+      "to": "Genel",
+      "team": "Genel",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Süper Lig",
+      "time": "28.12 15:16",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU0dNTXE1NHdieG5lenBhcWJNTmdiZlFaTEYwcElLZkhONDExSEpKMGszOHdQbXNYcHJsVnAyQzg1aUNod2pKLWk0OWYtclRMcVZQbXlQSEg0U1lDRUQ4QlJhelhCTDRhbjZzcFIxT1RpbFgxV2JEQURXOWdNQS1pdXN4VXZSekRjOFJaWE10VQ?oc=5"
+    },
+    {
+      "id": 124787935,
       "type": "news",
       "player": "Süper Lig'de plan değişti, TFF resmen açıkladı - Nefes Gazetesi",
       "player_tr": "Süper Lig'de plan değişti, TFF resmen açıkladı - Nefes Gazetesi",
@@ -1374,7 +1374,21 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdVdwcGNnaEQyMFdBNkVWZi1LdWF0NkVnYnFzWnVQS2EtdFRYWFNka1dpQXlxLUR4ZU9MMmRfOVJqa0lzdy1TWmk5NUd4SFFBaUlubUJTQzVQY0o2YnMwU3hKNWNQLUN3MnFlcVpaYmc5ZUp0cEtOMXpnTmtSYjE4NVhB?oc=5"
     },
     {
-      "id": 549391109,
+      "id": 548361720,
+      "type": "news",
+      "player": "Bilecik Süper Amatör Lig'de kar yağışı nedeniyle ertelenen 4 maç yarın oynanacak - Haberler",
+      "player_tr": "Bilecik Süper Amatör Lig'de kar yağışı nedeniyle ertelenen 4 maç yarın oynanacak - Haberler",
+      "from": "Basın / RSS",
+      "to": "Genel",
+      "team": "Genel",
+      "tier": "rumor",
+      "fee": "Kulüp haberi",
+      "source": "Süper Lig",
+      "time": "29.12 09:36",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNclpKbWRCaWJfZTlpVm1XVGlINmZzM25HeFFMWnNndmgxSWROZTNOeU5vbmZ1SHF5NkhLOVRIOTFEN3BnRXFDRjd1V05zcnNaczhaMlh3TTc1enVmSl9raURobTVMNEtURjE3aE1NclZRdk52dDhfaXc4eUFvTHB5d05pZ3pybWZlU2Zrb2FIeExsTDlFX253T0pSc9IBmgFBVV95cUxNXzRQTGVMQlJPZjM5al9lcHY4WDQzd2IxdFEzQVJ4RUs5c3pnTWQ3dVBnWm1abTdKdXdMLUd2VXhlOW9JaUoxSFBwajVvVHZMaVVGdEtOOHJBV0lGUVgzRUJQUWtlS0VHUWdvdWxxZEpCWUxPUXZ3TEMwczZZOXMwNGRMYTlSY09SZTRRY2ZQZUprVW1nUkF2Tmtn?oc=5"
+    },
+    {
+      "id": 709196349,
       "type": "news",
       "player": "Avrupa'nın ilk 10 ligi arasında en çok teknik direktör değiştiren lig Süper Lig oldu - Son Dakika",
       "player_tr": "Avrupa'nın ilk 10 ligi arasında en çok teknik direktör değiştiren lig Süper Lig oldu - Son Dakika",
@@ -1388,7 +1402,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTUhRNENMdVYxTGpWX2FIdldZZ2VGX0FFaXM0ak5peDJvV1oxWTFHTU9XUlZISnVULVJnTXoweVRXdHlhLWFyTmhYOGZ6STdRdGpTUXRrbVhkdkJVVm5DQVduSHpVeDJ4Mko0ejlFSFlLYXZMZ1d0UEhvVkpsUVBERkh4NGxUTDJlbXlrcjhSRXp2V2dPV3fSAZQBQVVfeXFMT0VkMm5iSmdTNmlEZ0FiWWM5dVluTWZ6d2YySmNfbjhpT0MtbVI2YWRDSGhBMTdoS3FzVG1oZ1Izd0YwcURDaW9WUVpFcVpTSlh2azFwNTJ0VkJYSDBkRjV3N1ZqMjZES0dLdGNpUVRnSmlmVjR5ZnFJUkc1NUxJQk1idFlScDF6RUl3UnpwdkpFdGMzcA?oc=5"
     },
     {
-      "id": 284393982,
+      "id": 552343258,
       "type": "news",
       "player": "Bursaspor’a Süper Lig’den stoper! - Bursasporluyuz",
       "player_tr": "Bursaspor’a Süper Lig’den stoper! - Bursasporluyuz",
@@ -1402,7 +1416,7 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwblFyS1NqRGxnYnA0MmU5Vzl4T2RhbkZLRWJQeU1DeHVzYmxLZ0VILXJtczBubmYwZFVZNm9fY1RjeFZYS1ZDSTZKb3RIeWVTZmI0N0xoSjNibzRjSHdBZEJ0TDJmbGdRTUJETnF4RQ?oc=5"
     },
     {
-      "id": 116411801,
+      "id": 789763861,
       "type": "news",
       "player": "Mauro Icardi için Süper Lig iddiası! - webaslan.com",
       "player_tr": "Mauro Icardi için Süper Lig iddiası! - webaslan.com",
@@ -1416,35 +1430,7 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM3ZuRFJPNnJVUWpVV0tNaDlQTE8zVkZkemdDeUhsam5UdTlLWXpGNGYzRWdkZHlhX184a3ZlQzJaN2dHZkpFbzlxWUpRSzhhWU55SU5vNS1YaTdZOUI4UWZDbHF5c2hYLWdJRDhvSG04UXY3OFpraXJCaEdWLVVqdThlb3FjTTVHOUE?oc=5"
     },
     {
-      "id": 334254287,
-      "type": "news",
-      "player": "Gol krallığına oynayan Orban'a Süper Lig devi talip oldu - Haber 7",
-      "player_tr": "Gol krallığına oynayan Orban'a Süper Lig devi talip oldu - Haber 7",
-      "from": "Basın / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Kulüp haberi",
-      "source": "Süper Lig",
-      "time": "28.12 11:43",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb1BqUDdlbV9BN1BVal9mdG5rMkRSLVZoS24zX3E0YVhKN29OVXBVbEhBSDdsMXlZZ3B4aW5hUEtIeWFPVUpEbE13Y0lvZ3JiRk9YdnY3M1VkUTlvQ3htLWw1M3dyT2haSjc2YnhVU3ZwYlNDNy1PZkhIVFJGd19sTEhzREszWnAzRE9HQWc1QW10Zzl3VWYyaXFTNWxnRjl5MEpwWXR30gGsAUFVX3lxTFBBTjc5UDJSNE9fZ1VjX2t0bzRhRndGMFhRT2VNenZYYW9hSmt5UDJhVDhPcE5rR2lLbElDMTVwVXlpTUl4Y2xwSjBNTHktSm5VTzJLZmQwWVhPaFJmeHh4dDVGR09DQVJWV21XUHBUSGtlU2oyenZqbnROOFlyQ2YySldVMjhnTE4tN2pqQ2taQ3pGczhqRTlBdHQ4TWJzaHRBa2I4RGZ1Wlc2MkM?oc=5"
-    },
-    {
-      "id": 857702459,
-      "type": "news",
-      "player": "Süper Lig ekibinde teknik direktörlük için ibre Fatih Tekke'ye döndü! En güçlü aday - Haber 7",
-      "player_tr": "Süper Lig ekibinde teknik direktörlük için ibre Fatih Tekke'ye döndü! En güçlü aday - Haber 7",
-      "from": "Basın / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Kulüp haberi",
-      "source": "Süper Lig",
-      "time": "28.12 12:09",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLTlRVHM2SWo0eTJwZVl3NGtmWDYwU3ZoQVEyR0VuLXhscnZwYW9yN29SWmFWT1NDWDZjT2hkMjl0ZVR2Y240NnV6dkxJalpXYlBrT2pqVnYxV3NZUkJpbG0yMTcyZzQtUzYwU0hvd3NwRTFHYkdmSjZXbjN2UmNDWkFGWGZsVXZYd3hFUGpibDE3MVhicFlsaUdEaGIycTUyS0FMaFk3NzFYTFp4WVFhR2hGcWNIVlBZeldIUWp5LWJDRHhFZHBFddIBzwFBVV95cUxQakM4dmItQzBaM1dkM3V0SDFSQ1ozeDBQUzQ1WVdOWWFqZDVqZ3ZNeVM1S3A1M1ZjbzlXT2J2bG9NMlN5SjhGWmpOc2d1RENQRVZVSWt1NDR5R2VqRi03T25ObVRZZXpmSktFdVllSUxoaWhmNVFQU05VRkhhNVRIZ1cxOFdHTE9lTVp4YVBZTG9GbXItZXZTQ01zNS1vRTBaZzJKam01LV9EcFA5VFpSR2FGTkhwWDlNNEM2bGZHSm1FM3U4Vms5eHRMRS1QWm8?oc=5"
-    },
-    {
-      "id": 590977759,
+      "id": 121915013,
       "type": "news",
       "player": "Süper Lig'de ayın golü de Dia Saba'dan - Diken",
       "player_tr": "Süper Lig'de ayın golü de Dia Saba'dan - Diken",
@@ -1458,7 +1444,7 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Mekppb204U2psaGpRX2RDVVpCZkFGNlhNTUxfOTcydHo3WW54eS1ONkFoN05RejRMMW52UGxxUzEyTzZEZnlXN3JqXzZ5X3BKeEpZVXRKdnRFUUlTcUtFN0ExaVZXSElwdFQ3M2pnOA?oc=5"
     },
     {
-      "id": 222494515,
+      "id": 870311714,
       "type": "news",
       "player": "UEFA Uluslar Ligi: İspanya, Futbol Federasyonu'nun 12 aylık FIFA sıralamasında zirvede; Japonya 18. - 懂球帝",
       "player_tr": "UEFA Uluslar Ligi: İspanya, Futbol Federasyonu'nun 12 aylık FIFA sıralamasında zirvede; Japonya 18. - 懂球帝",
@@ -1472,7 +1458,7 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLcG5Qam91bkx5VXFlUjlOcXY1dkFqZXliTk5TandGTTVxa2U1M0FfLVVDUG12T3BaY0xhT3RIb2FDRmVIWDBYR2g5cHZrNDdIdm83WnVDSQ?oc=5"
     },
     {
-      "id": 795820909,
+      "id": 555609842,
       "type": "news",
       "player": "Türk basını: Osimhen, 19 Ocak'ta Feyenoord'a karşı Şampiyonlar Ligi maçına dönebilir - 懂球帝",
       "player_tr": "Türk basını: Osimhen, 19 Ocak'ta Feyenoord'a karşı Şampiyonlar Ligi maçına dönebilir - 懂球帝",
@@ -1484,20 +1470,6 @@
       "source": "Avrupa Futbolu",
       "time": "29.12 05:38",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaQjBEV0ljZnpSOWdlSm0ySDBlT3h0MmdoRzdlYTVWREpnMEdyUEc5bVNHTE82TV9YM09PaUVNNEJ2d1gzY2t1cXRTVlFRTXBrbllMaEhxNA?oc=5"
-    },
-    {
-      "id": 863153944,
-      "type": "news",
-      "player": "Cristiano Ronaldo: 1.000 gol, ilk Şampiyonlar Ligi ve Ballon d'Or'umu gölgede bırakabilir - 懂球帝",
-      "player_tr": "Cristiano Ronaldo: 1.000 gol, ilk Şampiyonlar Ligi ve Ballon d'Or'umu gölgede bırakabilir - 懂球帝",
-      "from": "Basın / RSS",
-      "to": "Genel",
-      "team": "Genel",
-      "tier": "rumor",
-      "fee": "Kulüp haberi",
-      "source": "Avrupa Futbolu",
-      "time": "29.12 02:13",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjdkZmeDNlYWxneDNpSFJ3VzRrZmxaV2NVX0wzSWFWN1hydkpQN2N4V1VxVXNkVnZib2NOR0lETGtVUGtPempZRVNsZllaYUxXdERPSDhPVQ?oc=5"
     }
   ]
 }
